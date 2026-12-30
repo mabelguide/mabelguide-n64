@@ -1,5 +1,5 @@
-import type { GamePhase, GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GamePhase, GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, SYMBOLS } from './addresses.js';
 import { readBattle, type Battle, type BattlePokemon } from './battle.js';
 import type { PlaceId } from './places.js';

@@ -1,4 +1,4 @@
-import { evaluate, findCounterChecklist, progressCountProblems, type CollectibleEntry, type GameState } from '@gameslate/sdk';
+import { evaluate, findCounterChecklist, progressCountProblems, type CollectibleEntry, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CHAPTERS, chapterProgress, SEEN_TEXT_BYTES, TASK_BYTES } from './chapters.js';
 import { conkerPack } from './pack.js';

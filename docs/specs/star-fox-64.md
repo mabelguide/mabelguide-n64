@@ -3,10 +3,10 @@
 - **SF64MEDAL-01** Medals and Expert medals count the 15 planets the game's own map marks, so a
   finished file reads finished. Venom is one planet, whichever way Fox came: cleared by a finish
   with or without the medal, and its mission done with it. _(a shared save compared with the game's
-  map, gameslate-n64#3, 2026-12-23)_
+  map, mabelguide-n64#3, 2026-12-23)_
 - **SF64REF-01** Ref reads like the game's manual, after the pack's own Medals and Routes and in
   a manual's order: Backstory, The Story So Far, Characters and How to Play, in our own words from
-  sources that agree (`gameslate-plugin overlap` passes on the text before it is committed);
+  sources that agree (`mabel-plugin overlap` passes on the text before it is committed);
   each character titled "Name, the description", with a Where line and a one-line summary.
   _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like the manuals
   that used to come with some games")_

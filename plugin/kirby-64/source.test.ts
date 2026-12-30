@@ -1,4 +1,4 @@
-import { evaluate } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { ADDRESSES as A, kirby64Source, kirby64State, levelId, STAGES, STATE, type Kirby64Raw } from './source.js';
 import fs from 'node:fs';

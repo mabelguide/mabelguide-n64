@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { AssetOutputSchema, evaluate, LocationMetaSchema, type GameState } from '@gameslate/sdk';
+import { AssetOutputSchema, evaluate, LocationMetaSchema, type GameState } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { readRom } from '../rom.js';
 import { SIZES, OFFSETS as O, SYMBOLS as S } from './addresses.js';

@@ -1,5 +1,5 @@
-import type { Bytes, EnemyActor, GamePhase, GameState, NpcActor, Position3D } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { Bytes, EnemyActor, GamePhase, GameState, NpcActor, Position3D } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS, SIZES, SYMBOLS } from './addresses.js';
 import { ALIEN_TYPE_COUNT, healthOf, readFullHitPoints } from './alien-health.js';
 import { CARRIED_SLOTS, carriedItemIn, readCarried } from './carried.js';

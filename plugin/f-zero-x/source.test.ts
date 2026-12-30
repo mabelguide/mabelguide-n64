@@ -1,4 +1,4 @@
-import { evaluate } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { courseId, fzxSource, fzxState, headingOf, machineId, type FzxRaw, type FzxRival } from './source.js';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';

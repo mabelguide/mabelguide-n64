@@ -1,5 +1,5 @@
-import type { Bytes, EnemyActor } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import type { Bytes, EnemyActor } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { ENEMY_ACTOR as EA, ENEMY_BODY_JOINTS, ENEMY_LIST as EL, ENEMY_TYPES, MODEL_NODE as MN, PLAYER_MODEL as PM } from './addresses.js';
 import { COORD_MAX, hex, RAM_END, RAM_START } from './ram.js';
 

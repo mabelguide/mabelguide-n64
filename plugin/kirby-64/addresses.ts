@@ -1,10 +1,10 @@
 /*
  * Addresses from the kirby64 decompilation (commit 2844cea), by
- * gameslate-plugin addresses k64-addresses.json:
+ * mabel-plugin addresses k64-addresses.json:
  * - symbols from tools/symbol_addrs.txt, datatodo.txt;
  * - offsets, sizes and constants from a probe of PR/ultratypes.h, PR/os_message.h, PR/sptask.h, types.h, stages.h, level_settings_structs.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -D_LANGUAGE_C -D_ULTRA64_H_ -DTARGET_N64 -DF3DEX_GBI_2 -D_MIPS_SZLONG=32 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

@@ -2,7 +2,7 @@
 
 - **CBFD-01** Ref reads like the game's manual, after the pack's own Chapters and in a manual's
   order: Backstory, The Story So Far, Characters and How to Play, in our own words from sources
-  that agree (`gameslate-plugin overlap` passes on the text before it is committed); each
+  that agree (`mabel-plugin overlap` passes on the text before it is committed); each
   character with a Where line and a one-line summary. _(the maintainer's Ref trial, 2026-12-21:
   "think of [the Ref page] a little like the manuals that used to come with some games")_
 - **CBFD-02** The Story So Far tells one part per chapter, in the order the story is played (the
@@ -21,4 +21,4 @@
 - **CBFD-06** Items' Chapters reached opens a list of the chapters and Scenes reached one of the
   scenes under their chapters, each scene with the level it starts in, ticked as the counts count
   them; a chapter not reached yet is named in neither, and nothing is ticked or counted as left
-  while no save slot is in play. _(gameslate-n64#3, item 13)_
+  while no save slot is in play. _(mabelguide-n64#3, item 13)_

@@ -1,11 +1,11 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 import { FRUITS_PER_LEVEL, LEVELS_PER_PAGE, PAGES, ROM_TABLES } from './addresses.js';
 import { FRUIT_NAMES, LUCKY_FRUIT_DISPLAY, YOSHI_COLOURS, YOSHI_DISPLAY, goneSet } from './courses.js';
 import { GAME_ID } from './source.js';
 
 /*
- * What Yoshi's Story means to GameSlate: the active Yoshi colour, Lucky Fruit, Special Hearts
+ * What Yoshi's Story means to Mabel: the active Yoshi colour, Lucky Fruit, Special Hearts
  * (`0..3`), fruit eaten out of 30, melons, petals, score, and storybook levels cleared. Every
  * condition names an id this file declares.
  */

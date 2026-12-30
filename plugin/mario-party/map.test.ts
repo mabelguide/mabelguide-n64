@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { AssetOutputSchema, isPinHidden, LocationMetaSchema, worldToMapPoint, type GameState, type LocationMapConfig, type MapLayer } from '@gameslate/sdk';
+import { AssetOutputSchema, isPinHidden, LocationMetaSchema, worldToMapPoint, type GameState, type LocationMapConfig, type MapLayer } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { mp1Extractor } from './assets.js';
 import { BOARDS, getBoard } from './data.js';

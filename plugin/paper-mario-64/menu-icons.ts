@@ -1,4 +1,4 @@
-import type { AssetOutput } from '@gameslate/sdk';
+import type { AssetOutput } from '@mabelguide/sdk';
 import { ci4ToRgba, iconOutput } from '../n64-texture.js';
 import type { Rom } from '../rom.js';
 import { PM64_ICON_TABLE, PM64_ITEM_ICONS } from './icon-table.js';

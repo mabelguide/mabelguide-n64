@@ -1,9 +1,9 @@
 /*
  * The Ref manual's text (manual.ts wires when each entry shows), in our own words from the
- * sources the commit names; `gameslate-plugin overlap` finds no run of 6 or more words shared with
+ * sources the commit names; `mabel-plugin overlap` finds no run of 6 or more words shared with
  * them. Names of characters, places, moves and enemies only; no game text.
  */
-import type { ReferenceRow } from '@gameslate/sdk';
+import type { ReferenceRow } from '@mabelguide/sdk';
 
 /**
  * A part of the story: the castle (the start, with Bob-omb Battlefield behind its first door), then

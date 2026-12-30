@@ -1,5 +1,5 @@
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { COURSES, DIFFICULTIES, RIDERS, type ModeId } from './data.js';
 import { isComplete } from '../leads.js';
@@ -8,7 +8,7 @@ import { keyedItemId, rawKeyName } from '../table-key.js';
 /*
  * Wave Race 64, US rev1 (ROM header NWRE, version 1). The triage-Wave-Race-64 decompilation
  * builds this ROM byte-identical (sha1 508dfc2d…); addresses, offsets and constants come from
- * tools/wr64-addresses.json through `gameslate-plugin addresses` (C89 probe; RiderStruct's size
+ * tools/wr64-addresses.json through `mabel-plugin addresses` (C89 probe; RiderStruct's size
  * checked at 0x378, which compiled code also indexes by: `li 888` in func_80078264).
  *
  * Player 1 is rider slot 0: the game indexes the human's slot by D_800D48DC, which is

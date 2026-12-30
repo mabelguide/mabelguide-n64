@@ -1,11 +1,11 @@
 import { n64Theme } from '../n64-theme.js';
 import { rawKeyName, rawValueOf } from '../table-key.js';
-import type { GamePack, GameState } from '@gameslate/sdk';
+import type { GamePack, GameState } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { CLUBS, COURSES, GAME_ID, GOLFERS, holeStrokesId, LIES, MODES, RAW_CLUB_INDEX, RAW_CLUB_SLOT, RAW_COURSE_INDEX, RAW_HOLE_INDEX } from './data.js';
 
 /*
- * What Mario Golf means to GameSlate: the course, the hole, its par and wind, the golfer on the tee,
+ * What Mario Golf means to Mabel: the course, the hole, its par and wind, the golfer on the tee,
  * their strokes, lie and club, and their score card (source.ts). Every condition names an id this
  * file declares.
  */

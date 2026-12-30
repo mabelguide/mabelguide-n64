@@ -1,4 +1,4 @@
-import type { CatalogueMission } from '@gameslate/sdk';
+import type { CatalogueMission } from '@mabelguide/sdk';
 import { MISSION_SETS, missionBit } from './mission-sets.js';
 import { isLevelId, PLACE_IDS, PLACES, type LevelId } from './places.js';
 

@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
-import { extent, isValidAssetOutput, LocationMetaSchema, selectMapLayer, worldToMapPoint, type AssetOutput } from '@gameslate/sdk';
+import { extent, isValidAssetOutput, LocationMetaSchema, selectMapLayer, worldToMapPoint, type AssetOutput } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { readRom } from '../rom.js';
 import { flatLayers, shadedHeights } from '../shaded-drawing.testing.js';

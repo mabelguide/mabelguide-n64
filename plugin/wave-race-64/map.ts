@@ -1,8 +1,8 @@
-import type { Condition, FloorplanDrawingOutput, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { Condition, FloorplanDrawingOutput, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import { buoyColour, isStart, type CourseNode, type DifficultyId } from './course.js';
 import { DIFFICULTIES } from './data.js';
 import type { CourseTerrain } from './terrain.js';
-import { extent } from '@gameslate/sdk';
+import { extent } from '@mabelguide/sdk';
 import { PIN_CATEGORIES } from './pin-categories.js';
 
 /*

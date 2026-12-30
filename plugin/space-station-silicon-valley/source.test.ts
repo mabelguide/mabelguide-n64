@@ -1,4 +1,4 @@
-import { evaluate } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { console64 } from '../fake-console.js';
 import { ADDRESSES as A, LEVELS_OPEN_BYTES } from './addresses.js';

@@ -1,4 +1,4 @@
-import type { Condition } from '@gameslate/sdk';
+import type { Condition } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './decomp.js';
 import { levelId } from './levels.js';
 

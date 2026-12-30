@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { DK64_CHECKLISTS } from './checklists.js';
 import { LEVEL_CHIPS, LEVEL_COUNTERS, LEVEL_LAYOUTS, LEVEL_MISSIONS, LEVEL_REFERENCE } from './levels.js';
@@ -12,7 +12,7 @@ import { GAME_ID } from './source.js';
 import type { Dk64IconId } from './hud-icons.js';
 
 /*
- * What Donkey Kong 64 means to GameSlate: where the kong is, which kong, the melons (health) and
+ * What Donkey Kong 64 means to Mabel: where the kong is, which kong, the melons (health) and
  * the HUD's counts: coins, ammo, oranges, crystal coconuts, film and the golden bananas; and the
  * save file's totals as the pause menu shows them (save.ts), its golden and coloured bananas per
  * level and kong, its blueprints and medals, and each level as a mission (levels.ts). Every

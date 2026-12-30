@@ -1,10 +1,10 @@
 /*
  * Addresses from the sssv decompilation (commit d2690ef), by
- * gameslate-plugin addresses sssv-addresses.json:
+ * mabel-plugin addresses sssv-addresses.json:
  * - symbols from symbol_addrs.us.txt;
  * - offsets, sizes and constants from a probe of ultra64.h, common.h, animals.h, levels.h, objects.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -fsigned-char -D_LANGUAGE_C -D_FINALROM -DF3DEX_GBI -DWIN32 -DSSSV -DNDEBUG -DVERSION_US -D_MIPS_SZLONG=32 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

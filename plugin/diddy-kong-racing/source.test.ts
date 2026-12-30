@@ -1,4 +1,4 @@
-import { checkCatalogue, evaluate, type GameState } from '@gameslate/sdk';
+import { checkCatalogue, evaluate, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SYMBOLS as S } from './addresses.js';
 import { dkrPack, placeName } from './pack.js';

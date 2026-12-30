@@ -1,5 +1,5 @@
-import type { GameState, NpcActor } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState, NpcActor } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { HM64_NPC_NAMES } from './exits.js';
 import { ownedOf, TOOL_IDS } from './inventory.js';
@@ -10,7 +10,7 @@ import { isComplete } from '../leads.js';
 /*
  * Harvest Moon 64, US (ROM header NYWE, version 0). The harvestwhisperer/hm64-decomp
  * decompilation builds this ROM (sha1 90631460…); addresses, offsets and constants come from
- * tools/hm64-addresses.json through `gameslate-plugin addresses` (C89 probe, Player's size checked
+ * tools/hm64-addresses.json through `mabel-plugin addresses` (C89 probe, Player's size checked
  * against the symbol file's 0x78); map names from tools/gen-hm64-maps.mjs. The opening logos,
  * the funeral intro and the title's demos run as cutscenes in the main game, so they read as the
  * title.

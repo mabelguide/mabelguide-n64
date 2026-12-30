@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { AssetOutputSchema, Bytes, evaluate, declaredPinCategories, LocationMetaSchema, undeclaredPinCategories, type FloorplanDrawingOutput } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { AssetOutputSchema, Bytes, evaluate, declaredPinCategories, LocationMetaSchema, undeclaredPinCategories, type FloorplanDrawingOutput } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS, SYMBOLS } from './addresses.js';
 import { bhExtractor } from './assets.js';
@@ -177,7 +177,7 @@ function rdramMemory(bytes: Uint8Array): GameMemory {
 
 /*
  * Against the player's own ROM and a TAS replay's snapshots, when given: BH_ROM=<US .z64>,
- * BH_SNAPSHOTS=<a `gameslate drive tas` snapshot folder>. Nothing from either is committed. Every
+ * BH_SNAPSHOTS=<a `mabel drive tas` snapshot folder>. Nothing from either is committed. Every
  * level builds, and in every snapshot the plugin places Adam or his vehicle, the point lands on the
  * drawing, and while he's on the ground his height lies between the heights of the cell's corners
  * the drawing puts him on (or the water table): the drawing's x and z are the game's.

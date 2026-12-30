@@ -1,7 +1,7 @@
 import { ADDRESSES as A, DATA_RAM_TO_ROM, MAP_COUNT, MAP_FILES, MAP_RECORD, NO_LAYER, PLACEMENT } from './addresses.js';
 import type { Placement } from './placements.js';
-import { Bytes } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { Bytes } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import type { Vec3 } from '../topdown.js';
 
 /*

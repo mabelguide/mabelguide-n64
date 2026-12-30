@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { worldToMapPoint, type AssetOutput, type GameState } from '@gameslate/sdk';
+import { worldToMapPoint, type AssetOutput, type GameState } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { readRom } from '../rom.js';
 import { conkerExtractor } from './assets.js';
@@ -15,7 +15,7 @@ import { conkerSource } from './source.js';
 
 /*
  * The projection check on the game itself: the player's US ROM and a BizHawk run's snapshots, when
- * given: CONKER_ROM=<.z64>, CONKER_SNAPSHOTS=<a `gameslate drive attract` folder of <frame>/rdram.bin>.
+ * given: CONKER_ROM=<.z64>, CONKER_SNAPSHOTS=<a `mabel drive attract` folder of <frame>/rdram.bin>.
  * Nothing from either is committed. The run: power-on with empty EEPROM, then the boot recipe
  * verify/conkers-bad-fur-day-new-game.steps (GAME 1, a new game) and no input after it, so the
  * game plays its opening on its own. Each snapshot is polled through the pack's own source (the

@@ -1,4 +1,4 @@
-import type { CollectibleEntry, CollectibleSet, Condition } from '@gameslate/sdk';
+import type { CollectibleEntry, CollectibleSet, Condition } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { PLACE_HOLDINGS } from './collectible-places.js';
 import { HONEYCOMBS, honeycombFlag, JIGGIES, jiggyFlag, MUMBO_TOKEN_SET, scoreBitAt, type BkCollectible } from './collectibles.js';

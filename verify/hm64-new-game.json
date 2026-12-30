@@ -1,6 +1,6 @@
 {
   "game": "harvest-moon-64",
-  "gameslate": "${GAMESLATE}",
+  "mabel": "${MABEL}",
   "emulator": {
     "command": [
       "${GOPHER64}",
@@ -42,7 +42,7 @@
       "frame": "hm64-new-game.png"
     }
   ],
-  "ui": "http://localhost:4310/#token=${GAMESLATE_TOKEN}",
+  "ui": "http://localhost:4310/#token=${MABEL_TOKEN}",
   "settleMs": 0,
   "expect": {
     "phase": "in_stage",

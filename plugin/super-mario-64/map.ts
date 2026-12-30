@@ -1,9 +1,9 @@
-import type { FloorplanDrawingOutput, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import type { EnvironmentRegion, Surface, Vec3 } from './collision.js';
 import type { VisualTriangle } from './display-lists.js';
 import { floorLayers } from './floors.js';
 import { roomOf, type Sm64Level } from './levels.js';
-import { extent } from '@gameslate/sdk';
+import { extent } from '@mabelguide/sdk';
 
 /*
  * A Super Mario 64 place's maps: one layer per area of each of its levels, chosen by the

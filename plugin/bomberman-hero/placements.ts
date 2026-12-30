@@ -1,4 +1,4 @@
-import type { MapLandmark } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
 import { ADDRESSES as A, DATA_RAM_TO_ROM, MAP_COUNT, OBJECT_TYPE, PLACEMENT, SAVE_SLOT } from './addresses.js';
 import { goldBombTaken, TREASURES_PLACED, treasureTaken } from './collectibles.js';
 import { PIN_CATEGORIES } from './pin-categories.js';

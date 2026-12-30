@@ -1,4 +1,4 @@
-import type { Condition } from '@gameslate/sdk';
+import type { Condition } from '@mabelguide/sdk';
 import { CONSTANTS as C, OFFSETS as O, SIZES } from './addresses.js';
 import { scanSetupAiLists } from './ai.js';
 import { DIFFICULTIES, HELD_ITEMS } from './data.js';

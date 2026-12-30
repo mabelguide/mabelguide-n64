@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { evaluate, type GameState } from '@gameslate/sdk';
+import { evaluate, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { ADDRESSES as A, PLAYER_MODEL } from './addresses.js';
 import { exitLabel, exitPin, exitPins, LOADING_ZONE_ACTOR, readZoneRow, type ZoneRow } from './exits.js';

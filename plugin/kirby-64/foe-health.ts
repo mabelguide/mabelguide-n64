@@ -1,5 +1,5 @@
-import { guardNotNull, type Bytes, type EnemyActor } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { guardNotNull, type Bytes, type EnemyActor } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 
 /*
  * Where a foe's full health is. A spawn (func_80198DBC_ovl7, ovl7/enelib.c) sets its health from the

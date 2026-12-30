@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { AssetOutputSchema, Bytes, evaluate, LocationMetaSchema, type FloorplanDrawingOutput } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { AssetOutputSchema, Bytes, evaluate, LocationMetaSchema, type FloorplanDrawingOutput } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { ssvExtractor } from './assets.js';
 import { OFFSETS as O, SYMBOLS as S } from './decomp.js';
@@ -168,7 +168,7 @@ function rdramMemory(bytes: Uint8Array): GameMemory {
 
 /*
  * Against the player's own ROM and a TAS replay's snapshots, when given: SSSV_ROM=<US .z64>,
- * SSSV_SNAPSHOTS=<a `gameslate drive tas` snapshot folder>. Nothing from either is committed. Every
+ * SSSV_SNAPSHOTS=<a `mabel drive tas` snapshot folder>. Nothing from either is committed. Every
  * level builds; in every snapshot the plugin places Evo, the point and every other animal land on
  * the drawing, and nothing stands under the ground the map reads there. Most places sit exactly on
  * it (an animal walking): that only holds if the drawing's x and z are the game's.

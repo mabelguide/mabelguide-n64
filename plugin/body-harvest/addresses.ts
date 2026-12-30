@@ -1,10 +1,10 @@
 /*
  * Addresses from the bodyharvest-decomp decompilation (commit 6e67d4a), by
- * gameslate-plugin addresses bodyharvest-addresses.json:
+ * mabel-plugin addresses bodyharvest-addresses.json:
  * - symbols from symbol_addrs.us.txt, undefined_syms.us.txt;
  * - offsets, sizes and constants from a probe of structs.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -fsigned-char -D_LANGUAGE_C -DF3DEX_GBI_2 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

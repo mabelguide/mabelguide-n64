@@ -1,5 +1,5 @@
-import { Bytes, evaluate, getCounterView } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { Bytes, evaluate, getCounterView } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { describe, expect, it } from 'vitest';
 import { console64 } from '../fake-console.js';
 import { ADDRESSES as A, LEVEL_TOTALS, MOBJ as M, MOBJ_READ_BYTES, PLAYER as P, SECTOR } from './addresses.js';

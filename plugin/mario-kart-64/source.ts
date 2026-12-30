@@ -1,5 +1,5 @@
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { isComplete, readField, readVec3f, symbol, type Field } from '../leads.js';
 import { keyedItemId, rawKeyName } from '../table-key.js';
 import { CLASSES, COURSES, CUPS, DRIVERS, ITEMS, MODES, TROPHIES } from './data.js';

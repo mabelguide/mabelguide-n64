@@ -1,12 +1,12 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 import { bestTimeCounter, GAME_ID } from './source.js';
 import { DIFFICULTIES, HELD_ITEMS, STAGES } from './data.js';
 import { UNTRACKED_COUNTER } from './objectives.js';
 import { GE_MANUAL } from './manual.js';
 
 /*
- * What GoldenEye 007 means to GameSlate: Bond's health, body armour and weapon with its ammo, the
+ * What GoldenEye 007 means to Mabel: Bond's health, body armour and weapon with its ammo, the
  * stage's objectives, and the 20 missions as missions from the selected folder's save (a step
  * per difficulty: the save keeps a best time for Agent, Secret Agent and 00 Agent, and 007 isn't
  * kept per mission). Every condition names an id this file declares (the contract test checks).

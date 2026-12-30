@@ -1,6 +1,6 @@
-import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import type { ObjectInit, Vec3 } from './level.js';
-import { extent } from '@gameslate/sdk';
+import { extent } from '@mabelguide/sdk';
 import { PIN_CATEGORIES, type Sf64PinCategory } from './pin-categories.js';
 
 /*

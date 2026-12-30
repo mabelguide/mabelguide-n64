@@ -6,7 +6,7 @@ import { PM64_ITEMS } from './items.js';
  * MapConfig's DMA range loads at dmaDest). An EVT command is three or more big-endian words:
  * opcode, argc, then argc arguments (EVT_CMD, script_api/macros.h); a call's first argument is the
  * API function's address. Every value here is a fact from the decomp (addresses.ts); the reading
- * is written for GameSlate.
+ * is written for Mabel.
  *
  * What places a collectible, and the save's record of it (all game flags, SaveData.globalFlags):
  *

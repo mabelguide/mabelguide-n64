@@ -11,7 +11,7 @@ import { placeByMapId } from './maps.js';
  * it only for one transformation or after an event, and two choose between two maps. Entries
  * whose function moves nobody (pads, signs, empty functions) are NOT_A_WARP; those that go to
  * the cut test maps (MAP_*_STUB_*) are CUT. The ids are enums.h values through
- * `gameslate-plugin addresses`; the words (spots, needs) are ours.
+ * `mabel-plugin addresses`; the words (spots, needs) are ours.
  */
 
 export interface BkWarpTo {

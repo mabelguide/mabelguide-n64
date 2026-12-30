@@ -1,5 +1,5 @@
-import type { AssetList, AssetOutput, InputFile } from '@gameslate/sdk';
-import type { AssetExtractor } from '@gameslate/sdk/plugin';
+import type { AssetList, AssetOutput, InputFile } from '@mabelguide/sdk';
+import type { AssetExtractor } from '@mabelguide/sdk/plugin';
 import { PLAYABLE_AREAS, readAreaRooms, readAssetOffsets } from './hit.js';
 import { areaToLocation } from './map.js';
 import { buildMenuIcons } from './menu-icons.js';

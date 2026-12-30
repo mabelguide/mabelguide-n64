@@ -1,5 +1,5 @@
-import type { AssetList, AssetOutput, InputFile } from '@gameslate/sdk';
-import type { AssetExtractor } from '@gameslate/sdk/plugin';
+import type { AssetList, AssetOutput, InputFile } from '@mabelguide/sdk';
+import type { AssetExtractor } from '@mabelguide/sdk/plugin';
 import { peekBuildId, readRom } from '../rom.js';
 import { findAssetTable } from './asset-table.js';
 import { buildHudIcons } from './hud-icons.js';

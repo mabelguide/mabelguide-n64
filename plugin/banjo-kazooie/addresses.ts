@@ -1,10 +1,10 @@
 /*
  * Addresses from the banjo-kazooie decompilation (commit 7b6a4c4), by
- * gameslate-plugin addresses bk-addresses.json:
+ * mabel-plugin addresses bk-addresses.json:
  * - symbols from build/us.v10/banjo.us.v10.map, rzip_dummy_addrs.us.v10.txt;
  * - offsets, sizes and constants from a probe of ultra64.h, enums.h, core2/abilityprogress.h, assets.h, core2/model.h, prop.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -D_LANGUAGE_C -D_MIPS_SZLONG=32 -DVERSION=VERSION_USA -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

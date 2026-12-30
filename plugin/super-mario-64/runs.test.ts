@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { evaluate, type GameState, type MapLandmark } from '@gameslate/sdk';
+import { evaluate, type GameState, type MapLandmark } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { rdramMemory } from '../rdram-memory.js';
 import { SM64_US, sm64Extractor } from './assets.js';
@@ -11,7 +11,7 @@ import { ACTS_PER_COURSE, castleStarFlag, CASTLE_STARS, SM64_COURSES, starFlag }
 
 /*
  * The stars and the pins over a running game, when given: SM64_ROM=<US .z64> and SM64_SNAPSHOTS=<a
- * `gameslate drive tas` snapshot folder, with the save file and the red coin count watched>
+ * `mabel drive tas` snapshot folder, with the save file and the red coin count watched>
  * (README, Verification). Nothing from either is committed.
  */
 const ROM_PATH = process.env.SM64_ROM;

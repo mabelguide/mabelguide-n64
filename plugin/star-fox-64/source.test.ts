@@ -1,4 +1,4 @@
-import { evaluate } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { EXPERT_UNLOCKED, sf64Pack } from './pack.js';
 import { SF64_LEADS, sf64Source, sf64State } from './source.js';

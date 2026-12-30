@@ -1,12 +1,12 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 import { GAME_ID, SSB_UNLOCKS } from './data.js';
 import { SSB_MANUAL } from './manual.js';
 import { RECORD_COUNTERS, RECORD_MISSIONS } from './records.js';
 import { fighterName } from './source.js';
 
 /*
- * What Super Smash Bros. means to GameSlate: each port's fighter, damage, stocks, falls and KOs
+ * What Super Smash Bros. means to Mabel: each port's fighter, damage, stocks, falls and KOs
  * during a battle, the time left, the stage and kind of battle, where every fighter and item is on
  * the stage map, and the save's unlocks (the four secret fighters, Mushroom Kingdom, Sound Test
  * and Item Switch). Every condition names an id this file declares.

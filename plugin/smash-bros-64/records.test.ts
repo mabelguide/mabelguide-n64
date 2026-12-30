@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { evaluate } from '@gameslate/sdk';
-import type { GameState } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
+import type { GameState } from '@mabelguide/sdk';
 import { FIGHTERS } from './data.js';
 import { RECORD_COUNTERS, RECORD_MISSIONS, recordState, type SsbRecord } from './records.js';
 

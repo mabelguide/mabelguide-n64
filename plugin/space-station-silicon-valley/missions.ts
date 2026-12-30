@@ -1,4 +1,4 @@
-import type { CatalogueMission, Condition } from '@gameslate/sdk';
+import type { CatalogueMission, Condition } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './decomp.js';
 import { OPEN_SET, progressBit, taskDone } from './flag-sets.js';
 import { LEVELS, levelId } from './levels.js';

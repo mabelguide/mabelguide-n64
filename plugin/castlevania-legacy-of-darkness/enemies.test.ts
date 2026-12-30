@@ -199,7 +199,7 @@ describe("Legacy of Darkness's enemy list", () => {
 });
 
 /*
- * Gated: CVLOD_SNAPSHOTS=<TAS 10360S's `gameslate drive tas` folder> and CVLOD_ENEMY_SNAPSHOTS=<the
+ * Gated: CVLOD_SNAPSHOTS=<TAS 10360S's `mabel drive tas` folder> and CVLOD_ENEMY_SNAPSHOTS=<the
  * same movie's enemy windows, replayed with snapshots every 30 or 60 frames (README, Verification)>.
  */
 const SNAPSHOTS = process.env.CVLOD_SNAPSHOTS;

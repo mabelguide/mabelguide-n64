@@ -1,6 +1,6 @@
-# gameslate-n64
+# mabelguide-n64
 
-A [GameSlate](https://www.npmjs.com/package/@gameslate/sdk) plugin for N64 games in an emulator.
+A [Mabel](https://www.npmjs.com/package/@mabelguide/sdk) plugin for N64 games in an emulator.
 Each game's folder under `plugin/<game-id>/` carries its own `README.md` with YAML frontmatter
 validated against `GameSupportSchema` (builds, map geometry/layers/controls/actors/pins, vitals,
 inventory, missions, reference, AI, known gaps, and verification).
@@ -11,7 +11,7 @@ yarn run check # typecheck, tests (in the core's own sandbox), build, validate
 yarn check-and-commit -m "type(scope): description" <path>...   # the check, then a commit of only those paths, on exit 0
 ```
 
-Built against `@gameslate/sdk` ^0.36.0.
+Built against `@mabelguide/sdk` ^0.36.0.
 
 Each game's registry entry (title, capabilities, location and item names, hints) is committed in
 `plugin/registry/games/<game-id>/` and ships in the build; the core serves it at
@@ -22,7 +22,7 @@ are built from the player's own ROM.
 
 ## Support Matrix
 
-<!-- gameslate:support-table:start -->
+<!-- mabel:support-table:start -->
 
 | Game | Builds | Map & Layers | Camera | Live on Map | Pins & Wayfind | Inventory & Missions | Ref & AI |
 |---|---|---|---|---|---|---|---|
@@ -55,7 +55,7 @@ are built from the player's own ROM.
 | [Pokémon Stadium](plugin/pokemon-stadium/README.md) | `NPOE.0` (TAS) | puzzle (n/a) | — | — | — | counters; no missions | ref (1), chips |
 | [Body Harvest](plugin/body-harvest/README.md) | `NBHE.0` (TAS) | 2D surfaces · single | pan/zoom | player (heading), enemies (dots), NPCs (dots) | POIs | items (partial); missions (main) | ref (3), chips |
 
-<!-- gameslate:support-table:end -->
+<!-- mabel:support-table:end -->
 
 ## Themes
 
@@ -76,7 +76,7 @@ team portraits (`plugin/star-fox-64/hud-icons.ts`), all through the shared decod
 ## Maps & Local Extraction
 
 Map floorplans and location manifests are extracted on the player's PC from their own US ROMs (via
-the cog's build button or `gameslate extract-assets <game-id>`) inside GameSlate's QuickJS asset
+the cog's build button or `mabel extract-assets <game-id>`) inside Mabel's QuickJS asset
 sandbox. Nothing from a ROM is committed to this repository.
 
 Optional real-ROM decoder tests run when the corresponding ROM path is set:
@@ -99,21 +99,21 @@ PM64_ROM="/path/to/Paper Mario (U).z64" yarn test
   and unchanged for 32 bits (`raToGuest` in the SDK; `plugin/leads.test.ts` pins it against the
   MK64 decomp).
 - **Sizes & Meanings.** Sizes and struct offsets come from byte-identical decompilations wherever
-  one exists (`gameslate-plugin addresses tools/<game>-addresses.json`, compiled with a C89 MIPS
+  one exists (`mabel-plugin addresses tools/<game>-addresses.json`, compiled with a C89 MIPS
   probe and checked against symbol sizes). Leads from [RetroAchievements](https://retroachievements.org)
   community code notes are verified live before shipping; no note text is copied.
 
 ## Running Verify Routes
 
-`verify/*.json` specs drive a game from boot to a known moment and check both GameSlate's live
+`verify/*.json` specs drive a game from boot to a known moment and check both Mabel's live
 state and raw memory reads:
 
 ```sh
-export GAMESLATE=/path/to/gameslate/dist/gameslate.mjs
+export MABEL=/path/to/mabelguide/dist/mabel.mjs
 export GOPHER64=/path/to/gopher64
 export N64_ROMS=/path/to/your/roms
-GAMESLATE_PLUGINS_DIR=$PWD/dist node "$GAMESLATE" &
-yarn dlx -p @gameslate/sdk gameslate-plugin verify verify/mk64-gp-start.json
+MABEL_PLUGINS_DIR=$PWD/dist node "$MABEL" &
+yarn dlx -p @mabelguide/sdk mabel-plugin verify verify/mk64-gp-start.json
 ```
 
 The variables (and every other machine path the repo's tests and tools read: each game's
@@ -124,18 +124,18 @@ and fill in what you have. `verify/README.md` describes the route files.
 
 Bump the version in `package.json` and `plugin/manifest.json`, then push a `vX.Y.Z` tag. The release
 workflow runs the whole check, then uploads `n64-X.Y.Z.zip`, its `.sha256` and `manifest.json`.
-Players add the plugin in GameSlate's settings (the cog, "Add plugin") with
-`https://github.com/Ryandev/gameslate-n64/releases/latest/download/manifest.json`, and GameSlate
+Players add the plugin in Mabel's settings (the cog, "Add plugin") with
+`https://github.com/mabelguide/mabelguide-n64/releases/latest/download/manifest.json`, and Mabel
 checks that URL for updates.
 
 ## Disclaimer
 
-GameSlate is an unofficial, free, open source project. It is not made, endorsed or sponsored by, or
+Mabel is an unofficial, free, open source project. It is not made, endorsed or sponsored by, or
 affiliated with, any game's publisher or developer, or any console maker. Game and console names
-are trademarks of their owners and are used only to say what GameSlate works with. This repository
+are trademarks of their owners and are used only to say what Mabel works with. This repository
 contains no games, ROMs, or artwork or audio copied from them: maps and pictures are built on your
 own PC from your own copy of the game.
 
 If you hold rights in something you think this repository contains, please
-[open an issue](https://github.com/Ryandev/gameslate-n64/issues/new) saying what and where, and
+[open an issue](https://github.com/mabelguide/mabelguide-n64/issues/new) saying what and where, and
 it will be looked at promptly.

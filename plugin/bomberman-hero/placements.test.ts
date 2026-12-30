@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { AssetOutputSchema, evaluate, type GameState } from '@gameslate/sdk';
+import { AssetOutputSchema, evaluate, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { ADDRESSES as A, CAMERA, CODE_RAM_TO_ROM, DATA_RAM_TO_ROM, MAP_KIND, MAP_RECORD, OBJECT, OBJECT_INFO, OBJECT_TYPE, PICKUP_SWITCH, PLACEMENT } from './addresses.js';
 import { bmhExtractor } from './assets.js';

@@ -1,10 +1,10 @@
 /*
  * Addresses from the triage-Wave-Race-64 decompilation (commit 28f6c6a), by
- * gameslate-plugin addresses wr64-addresses.json:
+ * mabel-plugin addresses wr64-addresses.json:
  * - symbols from build/waverace64.us.rev1.map;
  * - offsets, sizes and constants from a probe of global.h, wr64dma.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -funsigned-char -D_LANGUAGE_C -DLANGUAGE_C -D_FINALROM -DTARGET_N64 -DVERSION_US=1 -D_MIPS_SZINT=32 -D_MIPS_SZLONG=32 -D_MIPS_SZPTR=32 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

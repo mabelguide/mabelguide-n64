@@ -1,4 +1,4 @@
-import { guard, isPlaced, type EnemyActor, type PlacedActor } from '@gameslate/sdk';
+import { guard, isPlaced, type EnemyActor, type PlacedActor } from '@mabelguide/sdk';
 
 /** An actor with its position, which every actor these packs send has; one without fails the test. */
 export function placed<T extends EnemyActor>(actor: T): T & PlacedActor {

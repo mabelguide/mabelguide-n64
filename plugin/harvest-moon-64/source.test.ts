@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { directionToHeadingDeg, hm64Source, hm64State, type Hm64Raw } from './source.js';
 import { HM64_ITEMS, KEY_ITEM_IDS, ownedOf, TOOL_IDS } from './inventory.js';
 import { hm64Pack } from './pack.js';
-import { evaluate } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
 import { HM64_MILESTONES } from './milestones.js';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { console64 } from '../fake-console.js';

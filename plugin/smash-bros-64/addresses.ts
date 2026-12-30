@@ -1,10 +1,10 @@
 /*
  * Addresses from the ssb64 decompilation (commit 572a747), by
- * gameslate-plugin addresses ssb64-addresses.json:
+ * mabel-plugin addresses ssb64-addresses.json:
  * - symbols from symbols/symbols_us.txt;
  * - offsets, sizes and constants from a probe of ssb_types.h, sys/obj.h, mp/mptypes.h, sc/sctypes.h, ft/ftdef.h, gr/grdef.h, lb/lbtypes.h, it/ittypes.h, ft/fttypes.h, sc/scdef.h, gm/gmdef.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -D_LANGUAGE_C -DF3DEX_GBI_2 -D_MIPS_SZLONG=32 -DNDEBUG -DN_MICRO -D_FINALROM -DREGION_US -DdFTMarioMotionDescs=*dFTMarioMotionDescs -DdFTMarioSpecialStatusDescs=*dFTMarioSpecialStatusDescs -DdFTFoxSpecialStatusDescs=*dFTFoxSpecialStatusDescs -DdFTDonkeySpecialStatusDescs=*dFTDonkeySpecialStatusDescs -DdFTSamusSpecialStatusDescs=*dFTSamusSpecialStatusDescs -DdFTLuigiSpecialStatusDescs=*dFTLuigiSpecialStatusDescs -DdFTLinkSpecialStatusDescs=*dFTLinkSpecialStatusDescs -DdFTYoshiSpecialStatusDescs=*dFTYoshiSpecialStatusDescs -DdFTCaptainSpecialStatusDescs=*dFTCaptainSpecialStatusDescs -DdFTKirbySpecialStatusDescs=*dFTKirbySpecialStatusDescs -DdFTPikachuSpecialStatusDescs=*dFTPikachuSpecialStatusDescs -DdFTPurinSpecialStatusDescs=*dFTPurinSpecialStatusDescs -DdFTNessSpecialStatusDescs=*dFTNessSpecialStatusDescs -DdFTBossSpecialStatusDescs=*dFTBossSpecialStatusDescs -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

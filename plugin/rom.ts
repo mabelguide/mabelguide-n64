@@ -1,4 +1,4 @@
-import type { InputFile } from '@gameslate/sdk';
+import type { InputFile } from '@mabelguide/sdk';
 
 /*
  * An N64 ROM as the player dumped it. Dumps come in three byte orders, told apart by the first

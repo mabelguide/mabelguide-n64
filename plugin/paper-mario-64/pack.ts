@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import { guardNotNull, type CatalogueMission, type CollectibleEntry, type Condition, type GamePack } from '@gameslate/sdk';
+import { guardNotNull, type CatalogueMission, type CollectibleEntry, type Condition, type GamePack } from '@mabelguide/sdk';
 import { chapterCounter, GAME_ID, itemId } from './source.js';
 import { AREAS, CHAPTERS, GEAR, PARTNERS } from './data.js';
 import { PM64_ITEMS, PM64_OBTAINABLE_BADGES } from './items.js';
@@ -11,7 +11,7 @@ import { PM64_MANUAL, PM64_STAR_SPIRITS, spiritFreed } from './manual.js';
 import { PM64_PEOPLE } from './manual-text.js';
 
 /*
- * What Paper Mario means to GameSlate: Mario's stats and gear, partners, the items, key items
+ * What Paper Mario means to Mabel: Mario's stats and gear, partners, the items, key items
  * and badges he carries, and the story as missions (a chapter is done once the save's story
  * progress passes its end). Every condition names an id this file declares.
  */

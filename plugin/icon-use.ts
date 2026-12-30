@@ -1,4 +1,4 @@
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 
 /* For tests: which picture each tab and counter shows, so a criterion naming them is held by the pack. */
 export const iconUse = (pack: GamePack) => ({

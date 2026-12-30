@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import { noLabelsContext, type GamePack, type GameState, type PackViewContext, type StatusStripView } from '@gameslate/sdk';
+import { noLabelsContext, type GamePack, type GameState, type PackViewContext, type StatusStripView } from '@mabelguide/sdk';
 import { CARRIED_GRID_SLOTS, CARRIED_ITEMS, carriedItemId, FUEL_REFILL, LEVEL_WEAPON_ITEMS } from './carried.js';
 import { LEVEL_MISSIONS, MISSION_COUNTS, missionId } from './level-missions.js';
 import { MISSION_SETS, missionsSet, type MissionSet } from './mission-sets.js';
@@ -9,7 +9,7 @@ import { isLevelId, PLACES, type PlaceId } from './places.js';
 import { FUEL_GAUGE_FULL, GAME_ID, LOW_FUEL } from './source.js';
 
 /*
- * What Body Harvest means to GameSlate: the level, what the game is doing, the hit points of Adam
+ * What Body Harvest means to Mabel: the level, what the game is doing, the hit points of Adam
  * or the vehicle he's in and the vehicle's fuel, and what Adam carries (source.ts, carried.ts).
  * Every condition names an id this file declares.
  */

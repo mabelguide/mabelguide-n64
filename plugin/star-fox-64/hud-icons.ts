@@ -1,5 +1,5 @@
 /*! Derived from sonicdcer/sf64 (CC0 1.0, its contributors); see THIRD_PARTY_NOTICES.md */
-import type { AssetOutput } from '@gameslate/sdk';
+import type { AssetOutput } from '@mabelguide/sdk';
 import { ci4ToRgba, iconOutput, rgba16ToRgba } from '../n64-texture.js';
 import type { Rom } from '../rom.js';
 import { type AssetFile, readAssetFile } from './level.js';

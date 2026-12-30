@@ -1,4 +1,4 @@
-import type { CollectibleSet, Condition } from '@gameslate/sdk';
+import type { CollectibleSet, Condition } from '@mabelguide/sdk';
 import { SAVE_SLOT } from './addresses.js';
 import { mapLocationId } from './places.js';
 import type { StageId } from './stages.js';

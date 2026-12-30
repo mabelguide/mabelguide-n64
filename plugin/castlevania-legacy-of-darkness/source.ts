@@ -1,5 +1,5 @@
-import type { GamePhase, GameState, Position3D } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GamePhase, GameState, Position3D } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { ADDRESSES as A, GAME_STATE_MANAGER as GSM, PLAYER_MODEL as PM } from './addresses.js';
 import { type CvlodEnemy, enemyDots, readEnemies } from './enemies.js';
 import { COORD_MAX, hex, RAM_END, RAM_START } from './ram.js';

@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import zlib from 'node:zlib';
-import { isValidAssetOutput, LocationMetaSchema, selectMapLayer, worldToMapPoint, type AssetOutput, type MapLandmark } from '@gameslate/sdk';
+import { isValidAssetOutput, LocationMetaSchema, selectMapLayer, worldToMapPoint, type AssetOutput, type MapLandmark } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { readRom } from '../rom.js';
 import { flatLayers, shadedHeights } from '../shaded-drawing.testing.js';

@@ -1,4 +1,4 @@
-import type { CollectibleEntry, CollectibleSet, Condition } from '@gameslate/sdk';
+import type { CollectibleEntry, CollectibleSet, Condition } from '@mabelguide/sdk';
 import { STAGE_STATE, stageCleared, stageIndex, STAGES, STAGES_CLEARED, STAGE_STATES, stageId, type StageId } from './stages.js';
 
 /*

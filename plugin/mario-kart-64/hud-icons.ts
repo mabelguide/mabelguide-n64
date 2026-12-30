@@ -1,4 +1,4 @@
-import type { AssetOutput } from '@gameslate/sdk';
+import type { AssetOutput } from '@mabelguide/sdk';
 import { mio0Decode } from '../mio0.js';
 import { ci8ToRgba, iconOutput } from '../n64-texture.js';
 import type { Rom } from '../rom.js';

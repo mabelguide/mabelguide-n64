@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { guardNotNull } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { guardNotNull } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { describe, expect, it } from 'vitest';
 import { console64 } from '../fake-console.js';
 import { rdramMemory } from '../rdram-memory.js';
@@ -126,7 +126,7 @@ describe('a failed read', () => {
     });
 });
 
-/* D64_SNAPSHOTS=<a `gameslate drive` snapshot folder with frames in a level>, as in map.test.ts */
+/* D64_SNAPSHOTS=<a `mabel drive` snapshot folder with frames in a level>, as in map.test.ts */
 const SNAPSHOTS = process.env.D64_SNAPSHOTS;
 describe.runIf(SNAPSHOTS)('against the running game', () => {
     it('reads no monster over what its kind begins with, in every snapshot', () => {

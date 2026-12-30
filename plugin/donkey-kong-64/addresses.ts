@@ -1,6 +1,6 @@
 /*
  * Addresses from the dk64 decompilation (commit e4e5d28), by
- * gameslate-plugin addresses dk64-addresses.json:
+ * mabel-plugin addresses dk64-addresses.json:
  * - symbols from symbol_addrs.us.txt, undefined_syms.us.txt;
  * - offsets, sizes and constants from a probe of common.h, actor.h, map.h, water.h, model.h, cutscene.h,
  *   with CollisionStaticTri, enum SurfaceKind lifted from src/global/6AD90_collision.c,
@@ -14,7 +14,7 @@
  *   with CamSplineKeyPosLook, CamSplineKeyPos, CamPathSeg, CamZoneWeightLinks, CamZoneFixedEye, CamZoneRail, CamZoneTether, CamZoneFollowOverride, CamZoneEntryFull, enum CamPathPointType lifted from src/global/201B0_camera.c,
  *   with enum CamPathCommand lifted from src/global/2C910.c,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -fsigned-char -D_LANGUAGE_C -D_FINALROM -DF3DEX_GBI_2 -DTARGET_N64 -D_MIPS_SZLONG=32 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

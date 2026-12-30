@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack, GameState } from '@gameslate/sdk';
+import type { GamePack, GameState } from '@mabelguide/sdk';
 import { CLEAR_POINTS_CHECKLIST, STAGE_CHECKLISTS } from './checklists.js';
 import { GOLD_BOMB_COUNT, GOLD_BOMB_SET, GOLD_BOMBS_SET, TREASURE_COUNT, TREASURE_SET, TREASURES_SET } from './collectibles.js';
 import { PIN_CATEGORIES } from './pin-categories.js';
@@ -8,7 +8,7 @@ import { GAME_ID } from './source.js';
 import { STAGE_MISSIONS, STAGE_STATE, STAGE_STATES, STAGES, STAGES_CLEARED } from './stages.js';
 
 /*
- * What Bomberman Hero means to GameSlate: the HUD's health bar, bombs, fire, gems and score, and
+ * What Bomberman Hero means to Mabel: the HUD's health bar, bombs, fire, gems and score, and
  * the planet, area and stage the map belongs to, and each stage's clear (source.ts, stages.ts); the
  * planets, clear points and pickups for the Ref panel (reference.ts); the save slot's gold bombs and
  * treasures, with their pins (collectibles.ts, placements.ts).

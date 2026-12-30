@@ -1,4 +1,4 @@
-import type { CollectibleEntry } from '@gameslate/sdk';
+import type { CollectibleEntry } from '@mabelguide/sdk';
 import { AREAS } from './data.js';
 import { GAME_FLAGS_SET } from './pin-categories.js';
 import { itemPinId } from './pins.js';

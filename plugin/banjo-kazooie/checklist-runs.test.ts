@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { evaluate, type GameState } from '@gameslate/sdk';
+import { evaluate, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { rdramMemory } from '../rdram-memory.js';
 import { CONSTANTS as C, SYMBOLS as S } from './addresses.js';
@@ -12,7 +12,7 @@ import { bkSource } from './source.js';
 
 /*
  * The checklists over running games, when given: BK_CHECKLIST_SNAPSHOTS=<a folder with one
- * `gameslate drive` snapshot folder for each run: saves loaded, a replay> (README, Verification).
+ * `mabel drive` snapshot folder for each run: saves loaded, a replay> (README, Verification).
  * Nothing from it is committed.
  */
 const RUNS = process.env.BK_CHECKLIST_SNAPSHOTS;

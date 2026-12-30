@@ -1,5 +1,5 @@
-import { createPackViewContext, evaluate, checkCatalogue, type GameState } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { createPackViewContext, evaluate, checkCatalogue, type GameState } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { SM64_LEVELS } from './levels.js';

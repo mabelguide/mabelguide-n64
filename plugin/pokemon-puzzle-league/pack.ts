@@ -1,11 +1,11 @@
 import { n64Theme } from '../n64-theme.js';
 import { rawKeyName } from '../table-key.js';
-import type { GamePack, GameState } from '@gameslate/sdk';
+import type { GamePack, GameState } from '@mabelguide/sdk';
 import { MODES, PLACES } from './places.js';
 import { DIFFICULTIES, GAME_ID, isMatchPlace } from './source.js';
 
 /*
- * What Pokémon Puzzle League means to GameSlate: the round being played (score, speed level, the
+ * What Pokémon Puzzle League means to Mabel: the round being played (score, speed level, the
  * clock, the difficulty, Line Clear's stage and 1P VS's opponent), the match against player 2 or
  * the computer (rounds and matches won), its mode and 2D or 3D, and the rules. Every condition
  * names an id this file declares.

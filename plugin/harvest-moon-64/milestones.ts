@@ -1,4 +1,4 @@
-import type { CatalogueMission } from '@gameslate/sdk';
+import type { CatalogueMission } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 
 /*

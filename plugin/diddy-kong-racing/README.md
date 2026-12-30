@@ -54,7 +54,7 @@ panels:
 
 ## Builds & Asset Extraction
 
-- **Supported Build (`NDYE.1`)**: US N64 ROM 1.1 (`sha1 6d96743d46f8c0cd0edb0ec5600b003c89b93755`, from `gameslate drive sha1` on the local ROM, 2026-12-13), the ROM the triage `Diddy-Kong-Racing` decomp rebuilds byte for byte (`make REGION=us VERSION=v80`). Every address comes from that build's linker map (`build/dkr.us.v80.map`), and every offset, size and constant from a clang probe of the decomp's headers (`tools/dkr-addresses.json`, with the build's own `-D` flags; `Settings` is checked at 0x118). The map ids are the decomp's committed `ASSET_LEVEL_*` enum (`include/asset_enums.h`), so no level table is read from the ROM.
+- **Supported Build (`NDYE.1`)**: US N64 ROM 1.1 (`sha1 6d96743d46f8c0cd0edb0ec5600b003c89b93755`, from `mabel drive sha1` on the local ROM, 2026-12-13), the ROM the triage `Diddy-Kong-Racing` decomp rebuilds byte for byte (`make REGION=us VERSION=v80`). Every address comes from that build's linker map (`build/dkr.us.v80.map`), and every offset, size and constant from a clang probe of the decomp's headers (`tools/dkr-addresses.json`, with the build's own `-D` flags; `Settings` is checked at 0x118). The map ids are the decomp's committed `ASSET_LEVEL_*` enum (`include/asset_enums.h`), so no level table is read from the ROM.
 - **Asset Extraction**: `diddy-kong-racing/assets.ts` builds the maps from the player's US 1.1 ROM (`.z64`, `.v64` or `.n64`) on their PC: 41 places (every level but the cutscene ones), one floorplan each. Nothing derived from the ROM is committed. The levels are read the way the game loads them: the asset lookup table (found by its shape, since no symbol names it), each level header (by map id) naming its model (`geometry`) and its two object maps (`unkBA` and `collectables`), all DEFLATE-packed, and the object headers and object models the maps' objects name. The decomp (DavidSM64/Diddy-Kong-Racing) is CC0; the readers follow its `asset_loading.c`, `tracks.c`, `objects.c`, `object_models.c` and `object_functions.c` (`THIRD_PARTY_NOTICES.md`).
 
 ## Icons
@@ -95,7 +95,7 @@ their odd rows' word pairs swapped and are put back as the decomp's tool does.
 - **Not shown:** the map is flat, seen from above (no 3D tilt), and items have no icons.
 - **Not shown:** no hints of our own or wayfinding: the chat answers from the live state and the chips.
 - **Not shown:** Smokey's two races' object maps hold a golden balloon each, which no pin or checklist row shows: the game's 47 don't count them. Taking one, if it can be reached, would raise the count with no row to tick.
-- **Not shown:** the checklists' rows read "?" until Spoilers is raised: they have no rule for when to show (gameslate#256).
+- **Not shown:** the checklists' rows read "?" until Spoilers is raised: they have no rule for when to show (mabelguide#256).
 - **Not shown:** the Ref's story stops before the last race: what happens there and after is told nowhere. The T.T. amulet, Taj's challenges and the keys open no part of the story.
 - **Can be wrong:** the map has been seen live only in the title's attract races, which read as `menu`, so the app showed no position there, and in Central Area, where the car stood by two balloons' pins (Verification). The solid objects (Boulder Canyon's bridge and logs, Dino Domain's doors) haven't been crossed live: the attract races never drove over them.
 - **Can be wrong:** a mirrored race (Adventure Two, the mirror code) is shown on the course as built, as Mario Kart 64 does: the screen is mirrored, the map isn't.

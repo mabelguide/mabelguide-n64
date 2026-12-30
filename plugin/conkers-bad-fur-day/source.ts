@@ -1,5 +1,5 @@
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { actorReader, conkerActors, type ActorReader, type ConkerActorSlot } from './actors.js';
 import { OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { getLevel } from './levels.js';
@@ -18,7 +18,7 @@ import {
 /*
  * Conker's Bad Fur Day, US (ROM header NFUE, version 0). The sholdee/conker-decomp decompilation
  * builds this ROM byte for byte (sha1 4cbadd3c…); addresses, offsets, sizes and the level ids come
- * from tools/conker-addresses.json through `gameslate-plugin addresses`. The other actors come from
+ * from tools/conker-addresses.json through `mabel-plugin addresses`. The other actors come from
  * movement_obj (actors.ts), read only while Conker is placed in a level; the save's progress and the
  * HUD's cash adjustments from the task bits (progress.ts).
  */

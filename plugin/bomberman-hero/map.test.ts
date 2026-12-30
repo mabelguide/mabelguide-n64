@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { AssetOutputSchema, LocationMetaSchema } from '@gameslate/sdk';
+import { AssetOutputSchema, LocationMetaSchema } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { ADDRESSES as A, DATA_RAM_TO_ROM, MAP_FILES, MAP_KIND, NO_LAYER, STRAY_LAYERS } from './addresses.js';
 import { bmhExtractor } from './assets.js';
@@ -206,7 +206,7 @@ function heightOver([a, b, c]: Triangle, x: number, z: number): number | null {
 
 /*
  * Against the player's own ROM and a TAS replay's snapshots, when given: BMH_ROM=<US .z64>,
- * BMH_SNAPSHOTS=<a `gameslate drive tas` snapshot folder of TASVideos 8700S>. Nothing from either
+ * BMH_SNAPSHOTS=<a `mabel drive tas` snapshot folder of TASVideos 8700S>. Nothing from either
  * is committed. Every play map builds; in every snapshot in play the plugin places the player on
  * that map's drawing; and in the snapshots below, where the player stood on the ground, a drawn
  * floor lies exactly under the position: the drawing's x and z are the game's, and so is y.

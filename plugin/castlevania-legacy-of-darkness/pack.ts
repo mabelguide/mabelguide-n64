@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack, GameState } from '@gameslate/sdk';
+import type { GamePack, GameState } from '@mabelguide/sdk';
 import { CATALOGUE_ITEMS, countId, ITEMS, SUB_WEAPON_NAMES } from './items.js';
 import { CVLOD_MANUAL } from './manual.js';
 import { PIN_CATEGORIES } from './pin-categories.js';
@@ -8,7 +8,7 @@ import { PLACES, STAGES } from './places.js';
 import { CHARACTERS, characterName, GAME_ID, HEALTH_MAX, NO_SUB_WEAPON, POWER_UP_MAX, STATUS_POISON, STATUS_VAMP } from './source.js';
 
 /*
- * What Castlevania: Legacy of Darkness means to GameSlate: the stage, the character, health, the status, red jewels, gold, the
+ * What Castlevania: Legacy of Darkness means to Mabel: the stage, the character, health, the status, red jewels, gold, the
  * sub-weapon and its power-up, the clock and the items the runs named (source.ts, items.ts). Every condition names an id this file declares.
  */
 
@@ -77,7 +77,7 @@ function describeItems(state: GameState): string {
         if (count === undefined) throw new Error(`${item.label} is carried without a count`);
         return `${item.label} ×${count}`;
     });
-    return held.length === 0 ? 'carrying none of the items GameSlate reads' : `carrying ${held.join(', ')}`;
+    return held.length === 0 ? 'carrying none of the items Mabel reads' : `carrying ${held.join(', ')}`;
 }
 
 function describeSubWeapon(state: GameState): string {
@@ -126,7 +126,7 @@ export const cvlodPack: GamePack = {
                 entries: [
                     {
                         id: 'names',
-                        title: 'Stages GameSlate names',
+                        title: 'Stages Mabel names',
                         notes: [...new Set(STAGES.values())],
                     },
                 ],

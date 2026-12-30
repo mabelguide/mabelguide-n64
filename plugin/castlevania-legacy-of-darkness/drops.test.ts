@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { evaluate, type GameState } from '@gameslate/sdk';
+import { evaluate, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { BREAKABLE_ACTOR, dropPin, dropPins, readDropRow, type DropRow } from './drops.js';
 import { EVENT_FLAGS_SET, eventFlagBit, ITEM_KINDS, SAVE_FLAGS_SET } from './pins.js';
@@ -231,7 +231,7 @@ describe.runIf(ROM_PATH)('the drop pins on a Legacy of Darkness US ROM', () => {
 
 /*
  * The drop poke runs of 2026-12-08 (nothing from them is committed): CVLOD_DROP_POKE_SNAPSHOTS=<the
- * folders of TAS 10360S replayed in BizHawk 2.9.1 from 105000 by `gameslate drive tas --poke-file`,
+ * folders of TAS 10360S replayed in BizHawk 2.9.1 from 105000 by `mabel drive tas --poke-file`,
  * each run's file `verify/castlevania-legacy-of-darkness-drop-<name>.pokes` (its plan in the
  * header), split by the path delimiter, in the order of DROP_POKE_RUNS>. Each held the kind of the
  * row the TAS's Clocktower Key D breakable reads; what it gave instead is read at the seen frame.

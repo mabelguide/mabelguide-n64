@@ -1,5 +1,5 @@
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { CLASSES, COURSES, CUPS, PILOTS, SUPER_MACHINES } from './data.js';
 import type { MODES } from './data.js';
@@ -11,7 +11,7 @@ import { loadedRecords, recordCounters, recordFlags, type FzxRecord } from './re
 /*
  * F-Zero X, US (ROM header CFZE, version 0). The fzerox decompilation builds this ROM
  * byte-identical (md5 753437d0…); addresses, offsets and constants come from
- * tools/fzx-addresses.json through `gameslate-plugin addresses` (C89 probe, Racer's size checked
+ * tools/fzx-addresses.json through `mabel-plugin addresses` (C89 probe, Racer's size checked
  * against the decomp's 0x3A8). gRacers is a linker-script symbol (symbol_addrs.txt), so the
  * generator reads it from there; Racer_UpdateRacePositions loads it as lui 0x802C / addiu 0x4920.
  * Player 1 is gRacers[0] (the HUD draws gRacers[playerIndex]). A machine's world position is

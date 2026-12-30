@@ -16,7 +16,7 @@ import type { DIFFICULTIES } from './data.js';
  */
 
 /* main_segment runs at 0x80046850 from ROM 0x1050: the map's `.main_segment 0x80046850 … load
- * address 0x00001050` (linker-script symbols, which `gameslate-plugin addresses` doesn't read) */
+ * address 0x00001050` (linker-script symbols, which `mabel-plugin addresses` doesn't read) */
 const MAIN_VRAM = 0x80046850;
 const MAIN_ROM = 0x1050;
 const MAIN_BYTES = 0xa8580;

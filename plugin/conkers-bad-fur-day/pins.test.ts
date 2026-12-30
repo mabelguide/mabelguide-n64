@@ -1,4 +1,4 @@
-import { worldToMapPoint } from '@gameslate/sdk';
+import { worldToMapPoint } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SIZES } from './addresses.js';
 import type { ConkerTriangle } from './collision.js';

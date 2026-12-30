@@ -1,4 +1,4 @@
-import type { PackTheme } from '@gameslate/sdk';
+import type { PackTheme } from '@mabelguide/sdk';
 
 /*
  * Every N64 game's look from four seed colours, so 28 themes stay one design (docs/game-skins.md

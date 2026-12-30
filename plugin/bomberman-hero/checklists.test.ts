@@ -1,4 +1,4 @@
-import { evaluate, findCounterChecklist, progressCountProblems, type CollectibleEntry, type GameState } from '@gameslate/sdk';
+import { evaluate, findCounterChecklist, progressCountProblems, type CollectibleEntry, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { bhPack } from './pack.js';
 import { STAGE_STATE, STAGE_STATES, STAGE_TABLE_BYTES, STAGES, STAGES_CLEARED, stageIndex } from './stages.js';

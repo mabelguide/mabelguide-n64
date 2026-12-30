@@ -1,5 +1,5 @@
-import type { GameMemory } from '@gameslate/sdk/plugin';
-import type { PlacedActor } from '@gameslate/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
+import type { PlacedActor } from '@mabelguide/sdk';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { enemyFight, type GeFighter } from './enemy-health.js';
 

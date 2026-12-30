@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import type { MapLandmark } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { readLevelTables, type LevelTables, type VehicleStart } from './level-tables.js';
 import { DRAWING_SIZE, affine, project } from './map.js';

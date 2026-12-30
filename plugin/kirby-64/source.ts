@@ -1,6 +1,6 @@
-import type { Bytes, EnemyActor, GameState, NpcActor, PlacedActor } from '@gameslate/sdk';
+import type { Bytes, EnemyActor, GameState, NpcActor, PlacedActor } from '@mabelguide/sdk';
 import { foeHealth, gaugeHealth } from './foe-health.js';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { ABILITY_BY_ID, isAbilityValue } from './abilities.js';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { buildRoomPath, projectToRoomMap, type RawPathNode, type RoomPath } from './path.js';
@@ -12,7 +12,7 @@ export { LEVEL_NAMES, levelId, SHARD_BYTES, SHARDS_PER_STAGE, STAGES, WORLDS };
 /*
  * Kirby 64: The Crystal Shards, US (ROM header NK4E, version 0). The farisawan-2000/kirby64
  * decompilation builds this ROM (sha1 6cea2d46…). Named symbols and struct offsets come from
- * tools/k64-addresses.json through `gameslate-plugin addresses`; splat `D_<address>` globals cite
+ * tools/k64-addresses.json through `mabel-plugin addresses`; splat `D_<address>` globals cite
  * the exact decomp file and line where the game reads or writes them.
  */
 

@@ -1,4 +1,4 @@
-import { createEvaluationContext, evaluate, referenceFound, spoilerView, type GameState, type ReferenceEntry } from '@gameslate/sdk';
+import { createEvaluationContext, evaluate, referenceFound, spoilerView, type GameState, type ReferenceEntry } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { PATHS } from './data.js';
 import { SF64_BACKSTORY, SF64_HOW_TO_PLAY, SF64_PEOPLE, SF64_STORY, type Sf64StoryPart } from './manual-text.js';

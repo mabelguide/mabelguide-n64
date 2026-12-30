@@ -1,4 +1,4 @@
-import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import type { K64ShardSource } from './given-shards.js';
 import type { K64Room, K64ShardPin, K64Triangle } from './level.js';
@@ -6,7 +6,7 @@ import { projectToRoomMap } from './path.js';
 import { shardBit, shardCollectedBy } from './shards.js';
 import { levelId, STAGES, type K64StageSpec } from './stages.js';
 import type { Vec3 } from '../topdown.js';
-import { append } from '@gameslate/sdk';
+import { append } from '@mabelguide/sdk';
 
 /*
  * Vector room floorplans for Kirby 64 (`NK4E.0`):

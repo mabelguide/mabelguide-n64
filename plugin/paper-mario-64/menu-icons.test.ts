@@ -1,4 +1,4 @@
-import { AssetIdSchema } from '@gameslate/sdk';
+import { AssetIdSchema } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { iconUse } from '../icon-use.js';
 import type { Rom } from '../rom.js';

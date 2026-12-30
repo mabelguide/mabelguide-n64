@@ -1,4 +1,4 @@
-import { evaluate, fillChipText, getCounterView, layoutCounterIds } from '@gameslate/sdk';
+import { evaluate, fillChipText, getCounterView, layoutCounterIds } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS, SIZES, SYMBOLS } from './addresses.js';
 import { MISSION_SETS } from './mission-sets.js';

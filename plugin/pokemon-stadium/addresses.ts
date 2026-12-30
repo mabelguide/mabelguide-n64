@@ -1,11 +1,11 @@
 /*
  * Addresses from the triage-pokestadium decompilation (commit 6995f32), by
- * gameslate-plugin addresses pokestadium-addresses.json:
+ * mabel-plugin addresses pokestadium-addresses.json:
  * - symbols from build/pokestadium-us.map;
  * - offsets, sizes and constants from a probe of variables.h, src/memmap.h, src/29BA0.h,
  *   with struct MemoryMap lifted from src/memmap.c,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -fsigned-char -D_LANGUAGE_C -D_FINALROM -DF3DEX_GBI_2 -DTARGET_N64 -D_MIPS_SZLONG=32 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

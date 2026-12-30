@@ -10,7 +10,7 @@
  * (labels.ts, pickups.ts).
  */
 
-import { guardNotNull } from '@gameslate/sdk';
+import { guardNotNull } from '@mabelguide/sdk';
 import type { ManualText } from '../manual-entry.js';
 import { AMMO_LABELS, LABELS, SKILL_NAMES } from './labels.js';
 import { PICKUPS } from './pickups.js';

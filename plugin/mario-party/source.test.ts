@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { Bytes } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { Bytes } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { describe, expect, it } from 'vitest';
 import { BOARD_OVERLAY_TABLE, BOARD_SPACES_LOADED, BOARD_SPACES_PTR, CURRENT_OVERLAY, mp1Source, mp1State, overlayKind, type Mp1Player, type Mp1Raw } from './source.js';
 import { OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
@@ -407,7 +407,7 @@ describe('Mario Party', () => {
 
 /*
  * Against the TAS's snapshots, when given (nothing from them is committed): MP1_SNAPSHOTS=<the
- * `gameslate drive tas` folder of TASVideos 6114S, as kept on 2026-12-07: frames 23, 4600, 10500,
+ * `mabel drive tas` folder of TASVideos 6114S, as kept on 2026-12-07: frames 23, 4600, 10500,
  * 63348 and 63648>.
  */
 const SNAPSHOTS = process.env['MP1_SNAPSHOTS'];

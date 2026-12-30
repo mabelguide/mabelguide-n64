@@ -1,5 +1,5 @@
-import type { EnemyActor, GamePhase, GameState, Position3D } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { EnemyActor, GamePhase, GameState, Position3D } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { ADDRESSES as A, DATA_RAM_END, DATA_RAM_START, MAP_COUNT, MAP_KIND, MAP_RECORD, OBJECT, OBJECT_TYPE, SAVE_SLOT, SAVE_SLOTS_WRITTEN, TREASURE_MODE_MAX, type MapRecord } from './addresses.js';
 import { countBits, GOLD_BOMBS_SET, TREASURES_PLACED, TREASURES_SET } from './collectibles.js';
 import { mapLocationId, TITLE_LOCATION } from './places.js';

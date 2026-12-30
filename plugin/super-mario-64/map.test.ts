@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { AssetOutputSchema, LocationMetaSchema, selectMapLayer, worldToMapPoint, type AssetOutput, type FloorplanDrawingOutput } from '@gameslate/sdk';
+import { AssetOutputSchema, LocationMetaSchema, selectMapLayer, worldToMapPoint, type AssetOutput, type FloorplanDrawingOutput } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { readRom } from '../rom.js';
 import { CONSTANTS as C, SYMBOLS as S } from './addresses.js';

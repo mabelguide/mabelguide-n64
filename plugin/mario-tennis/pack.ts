@@ -1,12 +1,12 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack, GameState } from '@gameslate/sdk';
+import type { GamePack, GameState } from '@mabelguide/sdk';
 import { CHARACTER_NAMES, characterName } from './characters.js';
 import { UNITS_PER_METRE } from './court.js';
 import { PLACES } from './places.js';
 import { GAME_ID } from './source.js';
 
 /*
- * What Mario Tennis means to GameSlate in its first cut: the player's match (source.ts). Every
+ * What Mario Tennis means to Mabel in its first cut: the player's match (source.ts). Every
  * condition names an id this file declares.
  */
 

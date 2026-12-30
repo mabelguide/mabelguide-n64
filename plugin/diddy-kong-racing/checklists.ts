@@ -1,4 +1,4 @@
-import type { CollectibleEntry, CollectibleSet, Condition } from '@gameslate/sdk';
+import type { CollectibleEntry, CollectibleSet, Condition } from '@mabelguide/sdk';
 import { arenaFlag, balloonFlag, HUB_BALLOONS, raceFlag, rematchFlag, silverFlag, TAJ_CHALLENGES } from './source.js';
 import { BOSSES, DKR_ARENAS, DKR_PLACES, DKR_RACES, DOOR_WORLDS, TROPHY_WORLDS, WORLD_NAMES, type DkrWorld } from './tracks.js';
 

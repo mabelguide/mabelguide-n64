@@ -1,4 +1,4 @@
-import { createEvaluationContext, createPackViewContext, getMissionStatus, isMissionAvailable, type GameState } from '@gameslate/sdk';
+import { createEvaluationContext, createPackViewContext, getMissionStatus, isMissionAvailable, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { LEVEL_MISSIONS, MISSION_COUNTS, missionId } from './level-missions.js';
 import { MISSION_SETS, missionsSet, wordToFlagSet } from './mission-sets.js';

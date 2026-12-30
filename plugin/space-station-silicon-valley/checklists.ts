@@ -1,4 +1,4 @@
-import type { CollectibleEntry, CollectibleSet, Condition } from '@gameslate/sdk';
+import type { CollectibleEntry, CollectibleSet, Condition } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './decomp.js';
 import { progressBit } from './flag-sets.js';
 import { LEVELS, levelId } from './levels.js';

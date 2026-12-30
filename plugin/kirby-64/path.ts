@@ -1,12 +1,12 @@
 import type { Vec3 } from '../topdown.js';
-import { append, extent } from '@gameslate/sdk';
+import { append, extent } from '@mabelguide/sdk';
 
 /*
  * Shared 2.5D room-path unwrapping for Kirby 64 (`NK4E.0`), used identically by ROM floorplan
  * extraction (`level.ts` / `map.ts`) and live RAM actor projection (`source.ts`).
  *
  * Most of Kirby 64's 174 rooms run along a 2.5D path spline (`NodeHeader`) in `(X, Z)` while
- * gameplay height is `Y` (`Z` is often 0, or curves around towers and castles). Because GameSlate
+ * gameplay height is `Y` (`Z` is often 0, or curves around towers and castles). Because Mabel
  * maps project `(world.x, world.z)` to `(u, v)`, side-scrolling and curved 2.5D rooms unwrap
  * horizontal distance `s` along the room's connected `PathNodeHeader` spline onto `world.x` and
  * map vertical height `-Y` onto `world.z` (so higher platforms appear higher on screen). Flat 3D
@@ -181,7 +181,7 @@ function closestOnSegments(
     return best;
 }
 
-/** Projects a 3D Kirby world point `(x, y, z)` into GameSlate's `(world.x, world.y, world.z)` map frame. */
+/** Projects a 3D Kirby world point `(x, y, z)` into Mabel's `(world.x, world.y, world.z)` map frame. */
 export function projectToRoomMap(path: RoomPath, x: number, y: number, z: number, nodeHint?: number): Vec3 {
     if (path.topDown || path.segments.length === 0) return [x, y, z];
     const mapZ = y === 0 ? 0 : -y;

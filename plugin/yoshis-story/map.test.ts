@@ -6,7 +6,7 @@ import {
     selectMapLayer,
     worldToMapPoint,
     type LocationMapConfig,
-} from '@gameslate/sdk';
+} from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { ACTOR, SCENES, YS } from './addresses.js';
 import { ysExtractor } from './assets.js';

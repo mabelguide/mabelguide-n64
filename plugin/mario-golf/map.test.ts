@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { AssetOutputSchema, LocationMetaSchema } from '@gameslate/sdk';
+import { AssetOutputSchema, LocationMetaSchema } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SYMBOLS as S } from './addresses.js';
 import { FACE_ICON_ASSET, mgExtractor, readCourseHoles } from './assets.js';

@@ -1,5 +1,5 @@
 /*! Derived from sholdee/conker-decomp (MIT, Copyright (c) 2026 sholdee); see THIRD_PARTY_NOTICES.md */
-import type { Condition } from '@gameslate/sdk';
+import type { Condition } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { taskDone } from './chapters.js';
 

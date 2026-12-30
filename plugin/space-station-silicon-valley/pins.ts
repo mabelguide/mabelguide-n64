@@ -1,4 +1,4 @@
-import type { MapLandmark } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './decomp.js';
 import { cellTaken, placementSlot } from './flag-sets.js';
 import type { Placement } from './level.js';

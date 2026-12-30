@@ -1,5 +1,5 @@
-import { raToGuest, type N64ValueBytes } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { raToGuest, type N64ValueBytes } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 
 /*
  * A value in the console's memory: its guest address (0x80…, big-endian), size and sign. Fields

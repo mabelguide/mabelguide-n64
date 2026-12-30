@@ -1,4 +1,4 @@
-import type { PluginAssetsModule } from '@gameslate/sdk/plugin';
+import type { PluginAssetsModule } from '@mabelguide/sdk/plugin';
 import { bkExtractor } from './banjo-kazooie/assets.js';
 import { bhExtractor } from './body-harvest/assets.js';
 import { bmhExtractor } from './bomberman-hero/assets.js';

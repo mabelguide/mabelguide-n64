@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import zlib from 'node:zlib';
-import { Bytes, GameStateSchema } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { Bytes, GameStateSchema } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { ACTOR_TABLE_CAPACITY, ACTOR_TYPE_COUNT, ENEMIES, NPCS, dk64Actors, readActorSlots, type Dk64ActorSlot } from './actors.js';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';

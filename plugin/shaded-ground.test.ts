@@ -1,4 +1,4 @@
-import { decodeHeights } from '@gameslate/sdk';
+import { decodeHeights } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { heightsOf, looseSides, outlineLayers, type Polygon } from './shaded-ground.js';
 import { projectionFor, type Vec3 } from './topdown.js';

@@ -1,13 +1,13 @@
 import { n64Theme } from '../n64-theme.js';
 import { findHeldName, keyedIdName } from '../table-key.js';
-import { formatDuration, type GamePack } from '@gameslate/sdk';
+import { formatDuration, type GamePack } from '@mabelguide/sdk';
 import { GAME_ID } from './source.js';
 import { CLASSES, COURSES, CUPS, MODES, PILOTS, RACES_PER_CUP, SUPER_MACHINES } from './data.js';
 import { RECORDS_CHECKLIST } from './checklists.js';
 import { lapRecordCounter, raceRecordCounter, RECORDS_SET } from './records.js';
 
 /*
- * What F-Zero X means to GameSlate: the pilot and machine, race counters, the four cups as
+ * What F-Zero X means to Mabel: the pilot and machine, race counters, the four cups as
  * missions (a step per class, from gCupNumDifficultiesCleared), and a reference to the cups and
  * classes. Every condition names an id this file declares (the contract test checks).
  */

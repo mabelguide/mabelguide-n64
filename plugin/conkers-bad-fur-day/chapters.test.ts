@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { checkCatalogue, evaluate, getActiveChips, type GameState } from '@gameslate/sdk';
+import { checkCatalogue, evaluate, getActiveChips, type GameState } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { readRom } from '../rom.js';
 import { CONSTANTS as C, SIZES, SYMBOLS } from './addresses.js';

@@ -1,5 +1,5 @@
 /*! Derived from monde-lointain/mariogolf64 (MIT, Copyright (c) 2023 monde-lointain); see THIRD_PARTY_NOTICES.md */
-import type { AssetOutput } from '@gameslate/sdk';
+import type { AssetOutput } from '@mabelguide/sdk';
 import { ci8ToRgba, iconOutput } from '../n64-texture.js';
 import type { Rom } from '../rom.js';
 import { GOLFERS } from './data.js';

@@ -1,4 +1,4 @@
-import { evaluate, type GameState } from '@gameslate/sdk';
+import { evaluate, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { GAME_FLAGS_SET, PIN_CATEGORIES } from './pin-categories.js';
 import { itemPinId, itemPins, placementLabel } from './pins.js';

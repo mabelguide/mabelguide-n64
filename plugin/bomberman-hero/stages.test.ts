@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { evaluate } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { ADDRESSES as A, AREA_STAGES, DATA_RAM_TO_ROM } from './addresses.js';
 import { bhSource } from './source.js';
@@ -72,7 +72,7 @@ describe('Bomberman Hero stages', () => {
 });
 
 /*
- * The save run of 2026-12-07 (BMH_SAVE_SNAPSHOTS: the `gameslate drive attract` folder of run 5,
+ * The save run of 2026-12-07 (BMH_SAVE_SNAPSHOTS: the `mabel drive attract` folder of run 5,
  * verify/bomberman-hero-load-save.steps): file 1 of a save shared on GameFAQs (1148) on the Score
  * pages, which show each stage's clear-point medal and the planet's total. The pack reads these
  * screens as the title (no game set up), so the table is read here by its layout alone.

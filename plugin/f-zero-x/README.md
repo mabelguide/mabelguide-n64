@@ -54,8 +54,8 @@ panels:
 
 ## Builds & Asset Extraction
 
-- **Supported Build (`CFZE.0`)**: US N64 ROM (`sha1 5f658e88ffa9de23cba6986a8fd3d3a90d7b4340`, from `gameslate drive sha1` on the local ROM, 2026-12-13; `md5 753437d0…`), built byte-identically by the `fzerox` decomp (`tools/fzx-addresses.json`, `Racer` `0x3A8`).
-- **Asset Extraction (`gameslate extract-assets f-zero-x`)**: Evaluates each course's cardinal spline control points, per-point tensions, left/right track radii, banking, and shape (`course.c`, `plugin/f-zero-x/course.ts`) across all 24 cup courses + Death Race.
+- **Supported Build (`CFZE.0`)**: US N64 ROM (`sha1 5f658e88ffa9de23cba6986a8fd3d3a90d7b4340`, from `mabel drive sha1` on the local ROM, 2026-12-13; `md5 753437d0…`), built byte-identically by the `fzerox` decomp (`tools/fzx-addresses.json`, `Racer` `0x3A8`).
+- **Asset Extraction (`mabel extract-assets f-zero-x`)**: Evaluates each course's cardinal spline control points, per-point tensions, left/right track radii, banking, and shape (`course.c`, `plugin/f-zero-x/course.ts`) across all 24 cup courses + Death Race.
 - **Icons (`hud-icons.ts`)**: the 30 pilots' portraits and the race HUD's "1st" marker, RGBA16 pictures at the offsets `fzerox`'s `assets/yaml/us/rev0/hud_gfx.yaml` gives in the uncompressed HUD block at `0x1B8550`. They show on the Pilot slots and the Items and Missions tabs (the "1st" marker is kept off the Place counter, where it would read as a place beside the one read); the app's own icons stand in until the player's assets are built. Checked on 2026-12-10 by decoding all 31 from the US ROM and comparing them by eye, then running the real sandboxed job (26 built, none failed). Each portrait is drawn in the ROM with a 1-px white frame, which read as a box round every pilot on the slots: the extractor cuts it off (`cropFrame`, `PORTRAIT_FRAME_PX`), so a portrait is 30 game pixels square, not 32 (ICONS-13, the maintainer, 2026-12-12). Checked on 2026-12-12 by building all 30 from the US ROM again and looking at them side by side on a dark background: no white edge left.
 
 ## Map
@@ -81,7 +81,7 @@ panels:
 - **Not shown:** which pilots have won each cup (the machine select's cup marks): it lives only in the save (`CupSave.cupCompletion`) and in menu object buffers while a menu is open (`Save_UpdateCupSave`), never in fixed RAM, so it isn't read.
 - **Not shown:** the map is flat, seen from above (no 3D tilt), and the machines have no icons: they're 3D models, not pictures.
 - **Not shown:** no hints of our own or wayfinding: the chat answers from the live state and the chips.
-- **Not shown:** at the default spoiler level a course with no record reads "?" in the list, and Ask tells more (gameslate#256).
+- **Not shown:** at the default spoiler level a course with no record reads "?" in the list, and Ask tells more (mabelguide#256).
 - **Can be wrong:** no run has watched a Time Attack record being set; records already in a save match the game's Records screen (Verification). Live check: set a record in Time Attack, then see it in Inventory's "Time Attack records".
 - **Not supported:** any build but the US ROM (`CFZE.0`).
 

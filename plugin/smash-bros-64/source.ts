@@ -1,5 +1,5 @@
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { recordState, type SsbRecord } from './records.js';
 import { FIGHTERS, GAME_ID, PLATFORMS_FIRST, SSB_ITEMS, SSB_UNLOCKS, STAGES, TARGETS_FIRST } from './data.js';
@@ -7,7 +7,7 @@ import { FIGHTERS, GAME_ID, PLATFORMS_FIRST, SSB_ITEMS, SSB_UNLOCKS, STAGES, TAR
 /*
  * Super Smash Bros., US (ROM header NALE, version 0). The VetriTheRetri/ssb-decomp-re decomp
  * builds this ROM (sha1 e2929e10…); addresses, offsets and constants come from
- * tools/ssb64-addresses.json through `gameslate-plugin addresses` (US symbol table, C89 probe,
+ * tools/ssb64-addresses.json through `mabel-plugin addresses` (US symbol table, C89 probe,
  * sizes checked against the symbol table's spacing). gSCManagerBattleState is a pointer to the
  * battle being played, which the opening movies also set: only a battle scene is play.
  */

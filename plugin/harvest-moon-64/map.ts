@@ -1,4 +1,4 @@
-import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import { COLLISION_STEP, type GridCell, type Hm64Grid } from './grid.js';
 
 /*

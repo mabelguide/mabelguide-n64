@@ -2,7 +2,7 @@
 
 - **DK64-01** Ref reads like the game's manual, after the pack's own Levels list and in a
   manual's order: Backstory, The Story So Far, Characters, How to Play, Bosses and Enemies, in
-  our own words from three sources or more (`gameslate-plugin overlap` passes on the text before
+  our own words from three sources or more (`mabel-plugin overlap` passes on the text before
   it is committed); each person, boss and enemy with a Where line and a one-line summary.
   _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like the manuals
   that used to come with some games")_
@@ -28,4 +28,4 @@
   beaten, how the Blast-o-Matic is stopped).
 - **DK64-06** Items shows what each kong has bought (three potions, a shooter, an instrument) and
   the upgrades all five share, each lit once the save holds it and by nothing else; a caged
-  kong's are kept back until they are freed. No price is told. _(gameslate-n64#3, item 11)_
+  kong's are kept back until they are freed. No price is told. _(mabelguide-n64#3, item 11)_

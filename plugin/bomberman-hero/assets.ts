@@ -1,5 +1,5 @@
-import type { AssetList, AssetOutput, InputFile } from '@gameslate/sdk';
-import type { AssetExtractor } from '@gameslate/sdk/plugin';
+import type { AssetList, AssetOutput, InputFile } from '@mabelguide/sdk';
+import type { AssetExtractor } from '@mabelguide/sdk/plugin';
 import { mapToLocation } from './map.js';
 import type { MapRecord } from './addresses.js';
 import { isPlayMap, readMapRecords, readMapTriangles } from './maps.js';

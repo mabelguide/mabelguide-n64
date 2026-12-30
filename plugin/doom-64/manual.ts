@@ -1,4 +1,4 @@
-import type { ReferenceSection } from '@gameslate/sdk';
+import type { ReferenceSection } from '@mabelguide/sdk';
 import { manualEntry } from '../manual-entry.js';
 import { D64_BACKSTORY, D64_HOW_TO_PLAY } from './manual-text.js';
 

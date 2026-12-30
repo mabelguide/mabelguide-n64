@@ -1,10 +1,10 @@
 /*
  * The Ref manual's text (manual.ts wires when each part of the story shows), in our own words,
  * written from a list of facts two or more of the sources the commit names agree on;
- * `gameslate-plugin overlap` finds no run of 6 or more words shared with them. Names of people
+ * `mabel-plugin overlap` finds no run of 6 or more words shared with them. Names of people
  * and places only; no game text (no line of dialogue, no sign, no booklet sentence).
  */
-import type { ReferenceRow } from '@gameslate/sdk';
+import type { ReferenceRow } from '@mabelguide/sdk';
 import type { DkrWorld } from './tracks.js';
 
 type DoorWorld = Exclude<DkrWorld, 'central' | 'future'>;

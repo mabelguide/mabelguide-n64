@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 import assets from './assets.js';
 import plugin from './live.js';
 
@@ -87,7 +87,7 @@ describe('plugin manifest', () => {
 
     it('ships a schema-aligned per-game README and summary row for every game', () => {
         const tableMatch =
-            /<!-- gameslate:support-table:start -->([\s\S]*?)<!-- gameslate:support-table:end -->/.exec(repoReadme);
+            /<!-- mabel:support-table:start -->([\s\S]*?)<!-- mabel:support-table:end -->/.exec(repoReadme);
         expect(tableMatch).not.toBeNull();
         const tableBlock = tableMatch?.[1] ?? '';
 

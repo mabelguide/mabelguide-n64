@@ -1,10 +1,10 @@
 /*
  * The Ref manual's text (manual.ts lays it out), in our own words from the sources the commit
- * names, written from a list of facts two or more of them agree on; `gameslate-plugin overlap`
+ * names, written from a list of facts two or more of them agree on; `mabel-plugin overlap`
  * finds no run of 6 or more words shared with them. Names of drivers, courses, items and the
  * game's hazards only; no game text (no menu line, no booklet sentence).
  */
-import type { ReferenceRow } from '@gameslate/sdk';
+import type { ReferenceRow } from '@mabelguide/sdk';
 import type { CUPS, DRIVERS } from './data.js';
 
 export type Mk64Driver = (typeof DRIVERS)[number]['id'];

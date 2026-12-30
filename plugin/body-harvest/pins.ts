@@ -1,4 +1,4 @@
-import type { MapLandmark } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
 import type { LevelTables } from './level-tables.js';
 import { missionFinished } from './mission-sets.js';
 import type { MissionMap, MissionObject } from './missions.js';

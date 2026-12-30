@@ -1,4 +1,4 @@
-import type { Bytes } from '@gameslate/sdk';
+import type { Bytes } from '@mabelguide/sdk';
 import { WORLDS } from './maps.js';
 
 /*

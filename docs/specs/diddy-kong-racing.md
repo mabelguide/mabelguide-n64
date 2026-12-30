@@ -2,7 +2,7 @@
 
 - **DKRREF-01** Ref reads like the game's manual, after the pack's own Balloon doors and in a
   manual's order: Backstory, The Story So Far, Characters and How to Play, in our own words from
-  sources that agree (`gameslate-plugin overlap` passes on the text before it is committed);
+  sources that agree (`mabel-plugin overlap` passes on the text before it is committed);
   each character with a Where line and a one-line summary. _(the maintainer's Ref trial,
   2026-12-21: "think of [the Ref page] a little like the manuals that used to come with some
   games")_
@@ -25,4 +25,4 @@
   taken, and a text once shown stays shown; no text, gated or not, tells how the game ends.
 - **DKRREF-06** The Map of Central Area pins the four golden balloons that stand there, each until
   the save says it is picked up, and no other place's; Items' balloon list ticks each by its own
-  bit. _(gameslate-n64#3, item 8)_
+  bit. _(mabelguide-n64#3, item 8)_

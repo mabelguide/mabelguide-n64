@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { AssetOutputSchema, evaluate, LocationMetaSchema } from '@gameslate/sdk';
+import { AssetOutputSchema, evaluate, LocationMetaSchema } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { d64Extractor, ICON_ASSET } from './assets.js';
 import { LISTS_ASSET } from './checklists.js';
@@ -322,7 +322,7 @@ describe('the extractor', () => {
 
 /*
  * Against the player's own ROM and a TAS replay's snapshots, when given: D64_ROM=<US 1.0 .z64>,
- * D64_SNAPSHOTS=<a `gameslate drive tas` snapshot folder>. Nothing from either is committed. Every
+ * D64_SNAPSHOTS=<a `mabel drive tas` snapshot folder>. Nothing from either is committed. Every
  * level unpacks and draws, and the player and every live monster, read from each snapshot taken in
  * a level by the plugin's own reader, stand on a floor the map draws.
  */

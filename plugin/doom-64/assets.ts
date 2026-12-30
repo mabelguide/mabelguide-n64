@@ -1,5 +1,5 @@
-import type { AssetList, AssetOutput, InputFile } from '@gameslate/sdk';
-import type { AssetExtractor } from '@gameslate/sdk/plugin';
+import type { AssetList, AssetOutput, InputFile } from '@mabelguide/sdk';
+import type { AssetExtractor } from '@mabelguide/sdk/plugin';
 import { levelLists, LISTS_ASSET, type LevelLists } from './checklists.js';
 import { readLevel, type Level } from './level.js';
 import { levelToLocation } from './map.js';

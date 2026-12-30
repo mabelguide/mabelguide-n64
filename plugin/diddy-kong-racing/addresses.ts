@@ -1,10 +1,10 @@
 /*
  * Addresses from the triage-Diddy-Kong-Racing decompilation (commit a5eb080), by
- * gameslate-plugin addresses dkr-addresses.json:
+ * mabel-plugin addresses dkr-addresses.json:
  * - symbols from build/dkr.us.v80.map;
  * - offsets, sizes and constants from a probe of ultra64.h, types.h, structs.h, enums.h, asset_enums.h, src/thread3_main.h, src/menu.h, level_object_entries.h, object_behaviors.h, src/textures_sprites.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -D_LANGUAGE_C -D_MIPS_SZLONG=32 -D_FINALROM -DNDEBUG -DTARGET_N64 -DF3DDKR_GBI -DVERSION_us_v80 -DANTI_TAMPER=1 -DCIC_ID=6103 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

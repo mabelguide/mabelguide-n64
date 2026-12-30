@@ -1,4 +1,4 @@
-import { guard, guardNotNull, type Condition, type ReferenceSection } from '@gameslate/sdk';
+import { guard, guardNotNull, type Condition, type ReferenceSection } from '@mabelguide/sdk';
 import { clearSlots, PATHS, SAVE_SLOTS, type SaveSlotId } from './data.js';
 import { SF64_BACKSTORY, SF64_HOW_TO_PLAY, SF64_PEOPLE, SF64_STORY, type Sf64Meeting, type Sf64StoryPart, type Sf64StoryPlanet } from './manual-text.js';
 import { planetFlag } from './source.js';

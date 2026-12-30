@@ -1,4 +1,4 @@
-import { extent, type FloorplanDrawingOutput, type FloorplanLayer, type LocalManifest, type MapLandmark } from '@gameslate/sdk';
+import { extent, type FloorplanDrawingOutput, type FloorplanLayer, type LocalManifest, type MapLandmark } from '@mabelguide/sdk';
 import type { Triangle } from './dlist.js';
 import { padWithCorners, type Vec3 } from '../topdown.js';
 

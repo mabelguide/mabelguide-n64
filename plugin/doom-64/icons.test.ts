@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { MIN_ICON_CONTRAST, slotIconContrast, type AssetOutput } from '@gameslate/sdk';
+import { MIN_ICON_CONTRAST, slotIconContrast, type AssetOutput } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { buildIcons, d64Extractor, ICON_ASSET } from './assets.js';
 import { packedSpriteLump } from './synthetic-sprite.js';

@@ -1,5 +1,5 @@
 /*! Derived from banjo.decomp/banjo-kazooie (CC0 1.0, its contributors); see THIRD_PARTY_NOTICES.md */
-import type { Condition, MapLandmark } from '@gameslate/sdk';
+import type { Condition, MapLandmark } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { getCauldronStep, getRouteMission } from './lair-missions.js';
 import { placeByMapId } from './maps.js';

@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { AssetOutputSchema, type AssetOutput } from '@gameslate/sdk';
+import { AssetOutputSchema, type AssetOutput } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { readRom, type Rom } from '../rom.js';
 import { readActNames, SEGMENT2_ROM_START } from './act-names.js';

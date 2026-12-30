@@ -1,4 +1,4 @@
-import type { MapLandmark } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
 import type { Rom } from '../rom.js';
 import { hiddenWhenOf, notesOf } from './pins.js';
 import { PIN_CATEGORIES } from './pin-categories.js';

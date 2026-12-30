@@ -1,5 +1,5 @@
-import { guardNotNull, type EnemyActor } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { guardNotNull, type EnemyActor } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS, SIZES, SYMBOLS } from './addresses.js';
 
 /* alienTypes[0x30] (overlay_gameplay/outside/linker_symbols.h): a slot's typeIndex indexes it */

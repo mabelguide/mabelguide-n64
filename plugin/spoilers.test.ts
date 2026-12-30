@@ -1,4 +1,4 @@
-import { spoilerProblems } from '@gameslate/sdk';
+import { spoilerProblems } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import plugin from './live.js';
 

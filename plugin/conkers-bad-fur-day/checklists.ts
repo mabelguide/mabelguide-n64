@@ -1,4 +1,4 @@
-import type { CollectibleEntry, CollectibleSet, Condition } from '@gameslate/sdk';
+import type { CollectibleEntry, CollectibleSet, Condition } from '@mabelguide/sdk';
 import { chapterListed, chapterReveal, CHAPTERS, sceneListed, type ConkerChapter, type ConkerScene } from './chapters.js';
 import { getLevel } from './levels.js';
 

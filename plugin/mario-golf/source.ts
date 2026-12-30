@@ -1,6 +1,6 @@
 /*! Derived from monde-lointain/mariogolf64 (MIT, Copyright (c) 2023 monde-lointain); see THIRD_PARTY_NOTICES.md */
-import type { Bytes, GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { Bytes, GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { COURSES, courseRecordIndex, GAME_ID, GOLFERS, holeStrokesId, MODES, RAW_CLUB_INDEX, RAW_CLUB_SLOT, RAW_COURSE_INDEX, RAW_HOLE_INDEX } from './data.js';
 import type { Vec3 } from './hole.js';
@@ -10,7 +10,7 @@ import { keyedItemId, rawKeyName } from '../table-key.js';
 /*
  * Mario Golf, US (ROM header NMFE, version 0). The monde-lointain/mariogolf64 decomp builds this ROM
  * (sha1 e2c4e7a9… once padded to 32 MB with 0xFF, as the cart dumps are 24 MB); addresses, offsets and
- * constants come from tools/mg64-addresses.json through `gameslate-plugin addresses`, and all four
+ * constants come from tools/mg64-addresses.json through `mabel-plugin addresses`, and all four
  * globals sit in the main segment, so they are fixed. g_GameState is the round: its mode, course, hole
  * and whose turn it is; g_Players[currentPlayerIndex] is the golfer on the tee; the hole's par is the
  * course record's (g_CourseRecords), which the game keeps in RAM, so no table is copied here.

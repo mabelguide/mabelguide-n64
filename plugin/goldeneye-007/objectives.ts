@@ -1,4 +1,4 @@
-import type { Condition, GameState, ObjectiveMeta } from '@gameslate/sdk';
+import type { Condition, GameState, ObjectiveMeta } from '@mabelguide/sdk';
 import { CONSTANTS as C, OFFSETS as O, SIZES } from './addresses.js';
 import { DIFFICULTIES } from './data.js';
 

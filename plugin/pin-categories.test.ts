@@ -83,7 +83,7 @@ async function sharedPinCategories(dir: string): Promise<Readonly<Record<string,
 }
 
 describe('reading pin code', () => {
-    const pins = (body: string) => scanPinSource('x.ts', `import type { MapLandmark } from '@gameslate/sdk';\nconst pin = ${body};`);
+    const pins = (body: string) => scanPinSource('x.ts', `import type { MapLandmark } from '@mabelguide/sdk';\nconst pin = ${body};`);
 
     it.each([
         ["{ category: 'buoys' }", { literals: ['buoys'], sharedKeys: [] }],
@@ -100,7 +100,7 @@ describe('reading pin code', () => {
     });
 
     it('counts only the files that import MapLandmark as pin code', () => {
-        expect(importsMapLandmark(parse('a.ts', "import { type MapLandmark, extent } from '@gameslate/sdk';"))).toBe(true);
+        expect(importsMapLandmark(parse('a.ts', "import { type MapLandmark, extent } from '@mabelguide/sdk';"))).toBe(true);
         expect(importsMapLandmark(parse('b.ts', "/* MapLandmark */ const items = [{ category: 'Rider' }];"))).toBe(false);
     });
 });

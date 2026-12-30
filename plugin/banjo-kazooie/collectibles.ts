@@ -3,7 +3,7 @@ import { CONSTANTS as C } from './addresses.ts';
 
 /*
  * Banjo-Kazooie's jiggies and empty honeycomb pieces: each id is its enums.h value (jiggy_e,
- * honeycomb_e, through `gameslate-plugin addresses`), each level the one the enum's name gives
+ * honeycomb_e, through `mabel-plugin addresses`), each level the one the enum's name gives
  * it. Titles are written from the enum names for players.
  */
 

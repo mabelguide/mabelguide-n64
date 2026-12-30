@@ -1,4 +1,4 @@
-import { createEvaluationContext, evaluate, referenceFound, spoilerProblems, spoilerView, type GameState, type ReferenceEntry } from '@gameslate/sdk';
+import { createEvaluationContext, evaluate, referenceFound, spoilerProblems, spoilerView, type GameState, type ReferenceEntry } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { SM64_CAPS, SM64_ENEMIES, SM64_PEOPLE, type Sm64StoryStage } from './manual-text.js';
 import { SM64_STORY_ORDER, SM64_STORY_SECTION_ID, storyEntryId } from './manual.js';

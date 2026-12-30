@@ -1,12 +1,12 @@
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { BOARDS, CHARACTERS, MINIGAME_NAMES, OVERLAYS } from './data.js';
 
 /*
  * Mario Party 3, US (ROM header NMVE, version 0). The mariopartyrd/marioparty3 decompilation
  * builds this ROM (sha1 6beb80ff…); addresses, offsets and struct sizes come from
- * tools/mp3-addresses.json through `gameslate-plugin addresses`, names from tools/gen-mp3-data.mjs.
+ * tools/mp3-addresses.json through `mabel-plugin addresses`, names from tools/gen-mp3-data.mjs.
  *
  * Live board positions:
  * - In `ovl_80_shared_board` (`gTotalSpaces` @ 0x80105210: u16 totalSpaces, u16 totalChains,

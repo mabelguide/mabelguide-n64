@@ -1,4 +1,4 @@
-import type { ReferenceSection } from '@gameslate/sdk';
+import type { ReferenceSection } from '@mabelguide/sdk';
 
 /* The Reference panel: what each mode asks of the player, in our own words (data-licensing.md:
  * game rules stated as text). */

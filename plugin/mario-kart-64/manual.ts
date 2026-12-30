@@ -1,4 +1,4 @@
-import type { ReferenceEntry, ReferenceSection } from '@gameslate/sdk';
+import type { ReferenceEntry, ReferenceSection } from '@mabelguide/sdk';
 import { courseName, CUPS, DRIVERS } from './data.js';
 import { MK64_BATTLE, MK64_COURSE_NOTES, MK64_DRIVERS, MK64_HOW_TO_PLAY, MK64_MODES, MK64_WEIGHTS } from './manual-text.js';
 

@@ -2,11 +2,11 @@
  * Castlevania: Legacy of Darkness, US (ROM header ND4E, version 0; sha1 879ead98…). No
  * decompilation covers this game (README, the dated decomp search), so every address was found
  * from a TAS replay (`memory-offsets.md`, "addresses found from TAS runs"): TASVideos 10360S, zggzdydp's "Cornell"
- * run (BizHawk 2.9.1, the same ROM), replayed on 2026-12-04 by `gameslate drive tas --emulator
+ * run (BizHawk 2.9.1, the same ROM), replayed on 2026-12-04 by `mabel drive tas --emulator
  * bizhawk`, with snapshots every 3000 frames, at each change of the map id, and 240 frames after
  * each change (when the stage's title card shows). The leads came from the GameShark codes at
  * https://almarsguides.com/retro/walkthroughs/N64/Games/CastlevaniaLegacyOfDarkness/Gameshark/
- * (read with `gameslate drive codes`); each value below was then checked against BizHawk's
+ * (read with `mabel drive codes`); each value below was then checked against BizHawk's
  * screenshot of the frame. Hand-written: each address carries its evidence.
  *
  * The live run (2026-12-07): the maintainer played the US ROM on the gaming PC in RetroArch

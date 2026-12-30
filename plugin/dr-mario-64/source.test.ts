@@ -1,4 +1,4 @@
-import { layoutCounterIds } from '@gameslate/sdk';
+import { layoutCounterIds } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { dm64Pack } from './pack.js';

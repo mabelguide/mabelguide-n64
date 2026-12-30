@@ -1,7 +1,7 @@
 /*! Derived from Unstripped/decomp_dk64 (CC0 1.0, its contributors); see THIRD_PARTY_NOTICES.md */
 import { assetReader, gunzipAsset, type AssetSegment } from './asset-table.js';
 import { readFloors, readMapHeader, readSpawnPoints, readWalls, readWaterSurfaces, type FloorSurface, type SpawnPoint, type Surface } from './collision.js';
-import type { MapLandmark } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
 import { collectiblePins, type MapPlacements } from './collectibles.js';
 import { checkMaplessGivenOnce } from './scripted.js';
 import { exitLabels, loadingZones, type LoadingZone } from './exits.js';

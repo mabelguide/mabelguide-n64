@@ -1,5 +1,5 @@
-import type { AssetList, AssetOutput, InputFile } from '@gameslate/sdk';
-import type { AssetExtractor } from '@gameslate/sdk/plugin';
+import type { AssetList, AssetOutput, InputFile } from '@mabelguide/sdk';
+import type { AssetExtractor } from '@mabelguide/sdk/plugin';
 import { peekBuildId, readRom, romOrder, toBigEndian } from '../rom.js';
 import { hasLevelModels, levelReader, type ConkerLevelData } from './level-reader.js';
 import { LEVELS, type ConkerLevel } from './levels.js';

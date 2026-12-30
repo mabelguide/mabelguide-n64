@@ -1,4 +1,4 @@
-import { getCounterView, type GameState } from '@gameslate/sdk';
+import { getCounterView, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { kirby64Pack } from './pack.js';
 

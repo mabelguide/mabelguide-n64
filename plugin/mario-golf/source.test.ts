@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { isPinHidden, type GameState } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { isPinHidden, type GameState } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { courseRecordIndex } from './data.js';
@@ -646,7 +646,7 @@ describe("Mario Golf's console", () => {
 });
 
 
-/* A blank-movie boot's snapshots (BizHawk 2.9.1, Start at frame 600), as `gameslate drive tas` files them */
+/* A blank-movie boot's snapshots (BizHawk 2.9.1, Start at frame 600), as `mabel drive tas` files them */
 const SNAPSHOTS = process.env.MG64_SNAPSHOTS;
 
 const rdramMemory = (bytes: Uint8Array) => sharedRdramMemory(bytes, 'NMFE.0');
@@ -687,7 +687,7 @@ describe.skipIf(!SNAPSHOTS)("Mario Golf's boot, from snapshots", () => {
 });
 
 /*
- * A tournament's first two holes on Toad Highlands from an empty save (BizHawk 2.9.1, `gameslate drive attract
+ * A tournament's first two holes on Toad Highlands from an empty save (BizHawk 2.9.1, `mabel drive attract
  * <rom> 16500 --every 120 --steps-file verify/mario-golf-tournament.steps`): Plum swings blind every 13 s, takes
  * 12 strokes on the 1st (par 4, put out by the stroke limit at frame 12513) and 3 on the 2nd. Each row is what
  * the frame's screen.png shows: the stroke count and the to-par beside her face, the wind, the club (1W 208Y,

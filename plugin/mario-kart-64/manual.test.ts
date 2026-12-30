@@ -1,4 +1,4 @@
-import { spoilerProblems, type ReferenceEntry } from '@gameslate/sdk';
+import { spoilerProblems, type ReferenceEntry } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { COURSES, courseName, CUPS, DRIVERS } from './data.js';
 import { MK64_ICONS } from './hud-icons.js';

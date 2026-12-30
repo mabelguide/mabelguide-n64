@@ -1,4 +1,4 @@
-import { evaluate, type Condition } from '@gameslate/sdk';
+import { evaluate, type Condition } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, SYMBOLS as S } from './addresses.js';
 import type { Placement } from './level-script.js';

@@ -1,10 +1,10 @@
 /*
  * The Ref manual's text (manual.ts wires when each entry shows), in our own words from the
- * sources the commit names; `gameslate-plugin overlap` finds no run of 6 or more words shared with
+ * sources the commit names; `mabel-plugin overlap` finds no run of 6 or more words shared with
  * them. Names of characters, places, moves and enemies only; no game text, and none of the game's
  * costs (what B. Locker, Scoff and the shops ask: data-licensing.md, ruled 2026-12-06).
  */
-import type { ReferenceRow } from '@gameslate/sdk';
+import type { ReferenceRow } from '@mabelguide/sdk';
 
 /** A part of the story: DK Isles (the start), the seven levels and Hideout Helm, then the last battle. */
 export type Dk64StoryStage =

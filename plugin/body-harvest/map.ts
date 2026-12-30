@@ -1,4 +1,4 @@
-import type { FloorplanDrawingOutput, LocalManifest, MapLandmark, MapLayer } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, LocalManifest, MapLandmark, MapLayer } from '@mabelguide/sdk';
 import { CELL_WORLD_UNITS, cellWordAt, GRID_CELLS, heightAt, TERRAIN_OBJECT_BIT, type LevelGround } from './terrain.js';
 import { padWithCorners, type Vec3 } from '../topdown.js';
 

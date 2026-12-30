@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { AssetOutputSchema, FloorplanDrawingSchema, floorplanToSvg, LocationMetaSchema } from '@gameslate/sdk';
+import { AssetOutputSchema, FloorplanDrawingSchema, floorplanToSvg, LocationMetaSchema } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SIZES } from './addresses.js';
 import { fzxExtractor, HUD_ICON_ASSET } from './assets.js';

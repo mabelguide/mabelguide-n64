@@ -1,5 +1,5 @@
 /*! Derived from n64decomp/sm64 (CC0 1.0, n64decomp contributors) */
-import type { Condition, MapLandmark } from '@gameslate/sdk';
+import type { Condition, MapLandmark } from '@mabelguide/sdk';
 import { CONSTANTS as C, SYMBOLS as S } from './addresses.js';
 import { ACT_BITS, type Placement } from './level-script.js';
 import { recordsTaken, takenFlag } from './levels.js';

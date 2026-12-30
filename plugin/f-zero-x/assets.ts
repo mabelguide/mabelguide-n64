@@ -1,5 +1,5 @@
-import type { AssetList, AssetOutput, InputFile } from '@gameslate/sdk';
-import type { AssetExtractor } from '@gameslate/sdk/plugin';
+import type { AssetList, AssetOutput, InputFile } from '@mabelguide/sdk';
+import type { AssetExtractor } from '@mabelguide/sdk/plugin';
 import { courseId } from './source.js';
 import { CONSTANTS as C } from './addresses.js';
 import { COURSE_TABLE_ENTRIES, readCourse, trackOutline } from './course.js';

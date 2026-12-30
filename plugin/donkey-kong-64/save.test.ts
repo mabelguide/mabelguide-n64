@@ -1,4 +1,4 @@
-import { Bytes } from '@gameslate/sdk';
+import { Bytes } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CROWN_FLAGS, fileFlagBit, fileFlags, fileSlot, KEY_FLAGS, KONG_FLAGS, levelCounters, modelBit, saveProgress, SLOT_BUFFER_BYTES, slotBytes, type Dk64SaveRaw } from './save.js';
 

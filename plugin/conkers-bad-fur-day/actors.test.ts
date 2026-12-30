@@ -1,6 +1,6 @@
 import fs from 'node:fs';
-import { GameStateSchema } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { GameStateSchema } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { describe, expect, it } from 'vitest';
 import { readRom } from '../rom.js';
 import { console64 } from '../fake-console.js';

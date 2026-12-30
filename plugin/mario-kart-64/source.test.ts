@@ -1,4 +1,4 @@
-import { evaluate } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { MK64_FIELDS, mk64Source, mk64State, recordAt } from './source.js';
 import { mk64Pack } from './pack.js';

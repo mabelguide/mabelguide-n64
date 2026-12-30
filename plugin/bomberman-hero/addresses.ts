@@ -2,10 +2,10 @@
  * Bomberman Hero, US (ROM header NBDE, version 0; sha1 a36364b7…). Every address was found from a
  * TAS replay (`memory-offsets.md`, "addresses found from TAS runs"): TASVideos 8700S,
  * Captain_Forehead's "100%" run (BizHawk 2.8, the same ROM), replayed on 2026-12-04 by
- * `gameslate drive tas --emulator bizhawk`, with a snapshot every 2500 frames to frame 242500 (of
+ * `mabel drive tas --emulator bizhawk`, with a snapshot every 2500 frames to frame 242500 (of
  * 307110). The leads came from the GameShark codes at
  * https://almarsguides.com/retro/walkthroughs/N64/Games/BombermanHero/Gameshark/ (read with
- * `gameslate drive codes`); each value below was then checked against BizHawk's screenshot of the
+ * `mabel drive codes`); each value below was then checked against BizHawk's screenshot of the
  * frame. Hand-written: each address carries its evidence.
  *
  * Decomp cross-check (2026-12-07): https://github.com/Bomberhackers/bmhero (commit a07c57e) is a

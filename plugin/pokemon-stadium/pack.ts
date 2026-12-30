@@ -1,13 +1,13 @@
 import { n64Theme } from '../n64-theme.js';
 import { rawKeyName } from '../table-key.js';
-import type { GamePack, GameState } from '@gameslate/sdk';
+import type { GamePack, GameState } from '@mabelguide/sdk';
 import { PLACES, type PlaceId } from './places.js';
 import { STADIUM_REFERENCE } from './reference.js';
 import { GAME_ID, SIDE_PREFIXES, type SidePrefix } from './source.js';
 import { SPECIES_DISPLAY } from './species.js';
 
 /*
- * What Pokémon Stadium means to GameSlate: the mode the player is in, and in a battle each side's
+ * What Pokémon Stadium means to Mabel: the mode the player is in, and in a battle each side's
  * Pokémon out now (source.ts, battle.ts). Every condition names an id this file declares.
  */
 

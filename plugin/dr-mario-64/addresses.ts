@@ -1,10 +1,10 @@
 /*
  * Addresses from the drmario64 decompilation (commit b552609), by
- * gameslate-plugin addresses dm64-addresses.json:
+ * mabel-plugin addresses dm64-addresses.json:
  * - symbols from config/us/symbol_addrs/symbol_addrs_main_segment.txt;
  * - offsets, sizes and constants from a probe of ultra64.h, main.h, main1x.h, dm_game_main.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -D_LANGUAGE_C -D_MIPS_SZLONG=32 -DVERSION_US -DBUILD_VERSION=VERSION_I -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

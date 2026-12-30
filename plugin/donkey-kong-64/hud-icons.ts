@@ -1,4 +1,4 @@
-import type { AssetOutput } from '@gameslate/sdk';
+import type { AssetOutput } from '@mabelguide/sdk';
 import { iconOutput, rgba16ToRgba, rgba32ToRgba } from '../n64-texture.js';
 import { assetReader, gunzipAsset, type AssetSegment } from './asset-table.js';
 

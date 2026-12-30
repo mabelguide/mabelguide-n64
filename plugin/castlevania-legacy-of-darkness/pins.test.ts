@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { evaluate, type Condition, type GameState } from '@gameslate/sdk';
+import { evaluate, type Condition, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { ADDRESSES as A, GAME_STATE_MANAGER as GSM } from './addresses.js';
 import { ITEMS, OTHER_PICKUPS } from './items.js';
@@ -374,7 +374,7 @@ describe.runIf(ROM_PATH)('the item pins on a Legacy of Darkness US ROM', () => {
 
 /*
  * The pickup poke runs of 2026-12-08 (nothing from them is committed): CVLOD_PICKUP_POKE_SNAPSHOTS=<the
- * folders of TAS 10360S replayed in BizHawk 2.9.1 by `gameslate drive tas --poke-file`, each run's
+ * folders of TAS 10360S replayed in BizHawk 2.9.1 by `mabel drive tas --poke-file`, each run's
  * file `verify/castlevania-legacy-of-darkness-pickup-<name>.pokes` (its plan in the header), split by
  * the path delimiter, in the order of PICKUP_POKE_RUNS (18, the plain `-powerup.pokes` run last)>. These frames are poked on purpose: the
  * interactable the TAS takes was given another kind just before it did, and the label is the

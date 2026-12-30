@@ -1,6 +1,6 @@
 # Banjo-Kazooie (US 1.0, NBKE.0): power-on to the pause menu's View Totals in file 1, then a page
 # a world. Proven 2026-12-23 on BizHawk 2.9.1
-# (`gameslate drive attract <rom> 7200 --every 120 --save <file>.eep --steps-file <this>`).
+# (`mabel drive attract <rom> 7200 --every 120 --save <file>.eep --steps-file <this>`).
 # The save: a 512-byte EEPROM a player shared online, kept outside the repo.
 # For file 2 or 3, put "Stick Right" and "wait 8s" once or twice before the A at the file screen.
 wait 28s

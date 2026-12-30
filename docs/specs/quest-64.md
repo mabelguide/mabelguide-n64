@@ -2,7 +2,7 @@
 
 - **Q64REF-01** Ref reads like the game's manual, after the pack's own Places and in a manual's
   order: Backstory, The Story So Far, People and How to Play, in our own words from sources that
-  agree (`gameslate-plugin overlap` passes on the text before it is committed); each person
+  agree (`mabel-plugin overlap` passes on the text before it is committed); each person
   titled "Name, the description", with a Where line and a one-line summary.
   _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like the manuals
   that used to come with some games")_

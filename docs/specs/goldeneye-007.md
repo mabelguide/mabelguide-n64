@@ -2,7 +2,7 @@
 
 - **GE-01** Ref reads like the game's manual, after the pack's own Missions and Difficulties and
   in a manual's order: Backstory, The Story So Far, Characters, Villains, Hidden Villains and How
-  to Play, in our own words from three sources or more (`gameslate-plugin overlap` passes on the
+  to Play, in our own words from three sources or more (`mabel-plugin overlap` passes on the
   text before it is committed); each person and villain with a Where line and a one-line summary.
   _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like the manuals
   that used to come with some games")_
@@ -25,7 +25,7 @@
   (whole seconds, shown as 1'23"000), mission by mission in the folder's order. A mission not
   completed on a difficulty shows no time there, nor one completed with no time kept (the save's
   0x3FF, which a harder difficulty's completion leaves on the easier ones). No 007 time: the save
-  keeps none. _(gameslate-n64#3, item 4)_
+  keeps none. _(mabelguide-n64#3, item 4)_
 - **GE-07** No best time is shown while no folder is chosen, or from the attract demo's own save.
 - **GE-08** An enemy on the Map has the health they have left and their full health, on the scale
   of Bond's own health bar: 100 is what he has. Armour isn't health and isn't in it, so a guard who

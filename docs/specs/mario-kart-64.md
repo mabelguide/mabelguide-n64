@@ -2,7 +2,7 @@
 
 - **MK64REF-01** Ref reads like the game's manual, in a manual's order: How to Play, Drivers,
   Cups and courses, Classes and modes, then Items, in our own words from sources that agree (a
-  step before the commit, `gameslate-plugin overlap`, recorded in its message). Nothing in it is held
+  step before the commit, `mabel-plugin overlap`, recorded in its message). Nothing in it is held
   back: a racer has no story, and Extra is listed from the start (decided 2026-12-01).
   _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like the manuals
   that used to come with some games")_

@@ -1,12 +1,12 @@
 import { n64Theme } from '../n64-theme.js';
 import { findHeldName, keyedIdName } from '../table-key.js';
-import type { CollectibleEntry, GamePack } from '@gameslate/sdk';
+import type { CollectibleEntry, GamePack } from '@mabelguide/sdk';
 import { GAME_ID, trophyFlag } from './source.js';
 import { CLASSES, COURSES, courseName, CUPS, DRIVERS, ITEMS, MODES, TROPHIES } from './data.js';
 import { MK64_MANUAL } from './manual.js';
 
 /*
- * What Mario Kart 64 means to GameSlate: drivers and items, race and record counters, the Grand
+ * What Mario Kart 64 means to Mabel: drivers and items, race and record counters, the Grand
  * Prix as missions (a trophy per cup and class, from the save), and a reference to the cups,
  * courses, drivers, items and how to play (manual.ts). Every condition names an id this file
  * declares (the contract test checks).

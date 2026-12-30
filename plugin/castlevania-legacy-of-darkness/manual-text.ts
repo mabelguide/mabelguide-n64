@@ -1,7 +1,7 @@
 /*
  * The Ref manual's text (manual.ts wires when each entry shows), in our own words, written from a
  * list of bare facts two or more of the sources the commit names agree on, with the sources shut;
- * `gameslate-plugin overlap` finds no run of 6 or more words shared with them. Names of people,
+ * `mabel-plugin overlap` finds no run of 6 or more words shared with them. Names of people,
  * places and items only; no game text (no line of dialogue, no booklet sentence). The pack reads
  * no story progress (README, Limitations), so there is no story so far here: nothing tells a turn
  * past the opening.

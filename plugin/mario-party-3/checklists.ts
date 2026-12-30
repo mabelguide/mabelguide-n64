@@ -1,4 +1,4 @@
-import type { CollectibleEntry, CollectibleSet } from '@gameslate/sdk';
+import type { CollectibleEntry, CollectibleSet } from '@mabelguide/sdk';
 import { BOARDS } from './data.js';
 import { findDuelMapName } from './duel-maps.js';
 import { STAGE_KIND_DUEL, STAGE_KIND_FINAL, STORY_STAGE_KINDS, STORY_STAGE_MAPS } from './source.js';

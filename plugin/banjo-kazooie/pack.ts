@@ -1,6 +1,6 @@
 import { n64Theme } from '../n64-theme.js';
 import { rawKeyName } from '../table-key.js';
-import type { CatalogueMission, GamePack } from '@gameslate/sdk';
+import type { CatalogueMission, GamePack } from '@mabelguide/sdk';
 import { BK_CHECKLISTS, JINJOS_CHECKLIST, NOTES_CHECKLIST, puzzleDone, PUZZLES_CHECKLIST } from './checklists.js';
 import { HONEYCOMBS, JIGGIES, MUMBO_TOKEN_SET } from './collectibles.js';
 import { PIN_CATEGORIES } from './pin-categories.js';
@@ -41,7 +41,7 @@ import {
 } from './source.js';
 
 /*
- * What Banjo-Kazooie means to GameSlate: every jiggy and empty honeycomb piece as a mission under
+ * What Banjo-Kazooie means to Mabel: every jiggy and empty honeycomb piece as a mission under
  * its world, each world's 100 notes, the lair's note doors, puzzles, world entrances, switches,
  * grates and warp cauldrons, Cheato's codes, the moves learned, and what Banjo carries and which
  * form he is in. Every condition names an id this file or source.ts declares.

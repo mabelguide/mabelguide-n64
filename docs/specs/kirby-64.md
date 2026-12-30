@@ -2,7 +2,7 @@
 
 - **K64-01** Ref reads like the game's manual, after the pack's own Power Combos and Worlds and in
   a manual's order: Backstory, The Story So Far, Characters, How to Play, Bosses and Enemies, in
-  our own words from three sources or more (`gameslate-plugin overlap` passes on the text before
+  our own words from three sources or more (`mabel-plugin overlap` passes on the text before
   it is committed); each person, boss and enemy with a Where line and a one-line summary.
   _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like the manuals
   that used to come with some games")_
@@ -23,7 +23,7 @@
   Queen's part in it.
 - **K64-06** Items' File complete opens a list of what the percentage still wants: each planet's
   boss, ticked once the save says it is beaten, and each planet's Crystal Shards, ticked once all
-  of them are found. A later planet's rows wait as its shards do. _(gameslate-n64#3, item 9)_
+  of them are found. A later planet's rows wait as its shards do. _(mabelguide-n64#3, item 9)_
 - **K64FIGHT-01** Each live foe on the Map has the health it has left and what its kind begins with,
   from the game's own record, so the Map draws a bar under a hurt one (whole numbers: one with a
   single point shows none); a beaten one has none. A read

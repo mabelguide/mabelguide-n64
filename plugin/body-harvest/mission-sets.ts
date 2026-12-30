@@ -1,4 +1,4 @@
-import type { Condition } from '@gameslate/sdk';
+import type { Condition } from '@mabelguide/sdk';
 
 /*
  * The level's mission words as flag sets: D_8004D150 (active), missionCompleteSet (D_8004D154) and

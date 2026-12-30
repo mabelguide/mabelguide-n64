@@ -1,4 +1,4 @@
-import { evaluate } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { ADDRESSES as A, CONSTANTS as C, RAM_ANCHOR } from './addresses.js';
 import { characterName, mtPack, placeName } from './pack.js';

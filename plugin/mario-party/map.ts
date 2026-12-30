@@ -1,4 +1,4 @@
-import type { Condition, FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { Condition, FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import type { Mp1Board } from './data.js';
 import { LIVE_SPACE_TYPES, SPACE_TYPE, type Mp1BoardSpaces, type Mp1Space } from './spaces.js';
 import { affineOf, padWithCalibration, projectionFor, pxAt, svgAt, type Projection, type Vec3 } from '../topdown.js';

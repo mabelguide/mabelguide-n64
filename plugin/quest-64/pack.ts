@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 import { bossFlag, bossTitle, Q64_BOSSES } from './bosses.js';
 import { getItemLabel, heldCounter, Q64_ITEMS } from './items.js';
 import { Q64_MANUAL } from './manual.js';
@@ -7,7 +7,7 @@ import { Q64_MAPS } from './maps.js';
 import { GAME_ID } from './source.js';
 
 /*
- * What Quest 64 means to GameSlate: Brian's health, magic, agility, defence, experience and spirit
+ * What Quest 64 means to Mabel: Brian's health, magic, agility, defence, experience and spirit
  * total, what his pouch holds, where he is and the day. Every condition names an id this file declares.
  */
 

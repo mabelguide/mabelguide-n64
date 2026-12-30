@@ -1,11 +1,11 @@
 /*
  * The Ref manual's text (manual.ts wires when each entry shows), in our own words, written from a
- * list of facts two or more of the sources the commit names agree on; `gameslate-plugin overlap`
+ * list of facts two or more of the sources the commit names agree on; `mabel-plugin overlap`
  * finds no run of 6 or more words shared with them. Names of people and places only; no game text
  * (no line of dialogue, no sign, no booklet sentence). The game is for adults: this says what
  * happens, plainly.
  */
-import type { ReferenceRow } from '@gameslate/sdk';
+import type { ReferenceRow } from '@mabelguide/sdk';
 import type { ChapterSlug } from './chapters.js';
 
 export interface ConkerManualText {
@@ -220,7 +220,7 @@ export const CONKER_HOW_TO_PLAY: readonly ConkerHowTo[] = [
         summary: 'The game starts in a pub, the Cock and Plucker, which holds the menus.',
         notes: [
             'Pick a save slot by walking through one of its three doors. Play is saved automatically.',
-            'Its Chapters menu replays any part already reached, and nothing done there changes the save. GameSlate follows only a game played from a save slot.',
+            'Its Chapters menu replays any part already reached, and nothing done there changes the save. Mabel follows only a game played from a save slot.',
         ],
     },
 ];

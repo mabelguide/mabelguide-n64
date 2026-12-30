@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import { noLabelsContext, type CatalogueItem, type CatalogueMission, type GamePack } from '@gameslate/sdk';
+import { noLabelsContext, type CatalogueItem, type CatalogueMission, type GamePack } from '@mabelguide/sdk';
 import { DOORS } from './doors.js';
 import { CAP_DISPLAY, CAP_WITH_MARIO } from './lost-cap.js';
 import { SM64_MANUAL } from './manual.js';
@@ -8,7 +8,7 @@ import { GAME_ID, MAX_WEDGES } from './source.js';
 import { ACTS_PER_COURSE, CASTLE_STARS, castleStarFlag, MAIN_COURSE_COUNT, SM64_COURSES, starFlag, TOTAL_STARS } from './stars.js';
 
 /*
- * What Super Mario 64 means to GameSlate: Mario's power meter, lives, coins and stars, the course
+ * What Super Mario 64 means to Mabel: Mario's power meter, lives, coins and stars, the course
  * and act he's in, the 120 Power Stars as missions (one per star, under its course), the cap
  * switches and castle keys, and the doors stars open. Every condition names an id this file or
  * source.ts declares.

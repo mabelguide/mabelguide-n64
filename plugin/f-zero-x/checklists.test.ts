@@ -1,4 +1,4 @@
-import { evaluate, findCounterChecklist, progressCountProblems, type GameState } from '@gameslate/sdk';
+import { evaluate, findCounterChecklist, progressCountProblems, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C } from './addresses.js';
 import { COURSES } from './data.js';

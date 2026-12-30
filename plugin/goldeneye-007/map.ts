@@ -1,8 +1,8 @@
-import type { Condition, FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark, ObjectiveMeta } from '@gameslate/sdk';
+import type { Condition, FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark, ObjectiveMeta } from '@mabelguide/sdk';
 import type { GeSetupPin } from './setup.js';
 import type { StanTile, Vec3 } from './stan.js';
 import { affineOf, lighten, padWithCalibration, projectionFor, svgAt as at, type Projection } from '../topdown.js';
-import { extent } from '@gameslate/sdk';
+import { extent } from '@mabelguide/sdk';
 import { fanOf, heightsOf, looseSides, outlineLayers } from '../shaded-ground.js';
 import { shownOnFloors, type Shown } from './surface.js';
 

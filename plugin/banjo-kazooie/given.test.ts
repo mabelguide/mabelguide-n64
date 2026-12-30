@@ -1,4 +1,4 @@
-import { evaluate, type GameState, type MapLandmark } from '@gameslate/sdk';
+import { evaluate, type GameState, type MapLandmark } from '@mabelguide/sdk';
 import fs from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { readRom } from '../rom.js';

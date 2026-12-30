@@ -1,12 +1,12 @@
 import { n64Theme } from '../n64-theme.js';
-import type { CollectibleEntry, Condition, GamePack } from '@gameslate/sdk';
+import type { CollectibleEntry, Condition, GamePack } from '@mabelguide/sdk';
 import { PIN_CATEGORIES } from './pin-categories.js';
 import { GAME_ID, planetFlag } from './source.js';
 import { clearSlots, LASERS, MEDAL_LEVELS, MEDAL_SLOTS, PATHS } from './data.js';
 import { SF64_MANUAL } from './manual.js';
 
 /*
- * What Star Fox 64 means to GameSlate: Fox's and the team's shields, the run's stage and
+ * What Star Fox 64 means to Mabel: Fox's and the team's shields, the run's stage and
  * medals, a mission per planet from the save (clear, medal, and the same in Expert), the live
  * medal target for the level being flown, and a reference to medals and the map's routes. Every
  * condition names an id this file declares (the contract test checks).

@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { LocationMetaSchema, worldToMapPoint, type GameState } from '@gameslate/sdk';
+import { LocationMetaSchema, worldToMapPoint, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { COURT, COURT_AFFINE, courtMap, courtSvg, DRAWN, METRES, UNITS_PER_METRE } from './court.js';
 import { mtSource } from './source.js';
@@ -71,7 +71,7 @@ describe("Mario Tennis's court", () => {
 });
 
 /*
- * The attract run (`gameslate drive attract <rom> 18600 --video angrylion`, resumed at 9600 with
+ * The attract run (`mabel drive attract <rom> 18600 --video angrylion`, resumed at 9600 with
  * `--every 10`): a snapshot every 10 frames through the singles and doubles demos (addresses.ts).
  * Run with MT_SNAPSHOTS=<its snapshot dir>.
  */

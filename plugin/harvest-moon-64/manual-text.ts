@@ -1,7 +1,7 @@
 /*
  * The Ref manual's text (manual.ts wires when each entry shows), in our own words, written from a
  * list of bare facts, each backed by two of the sources the commit names or by the decomp (the
- * buttons, dates and numbers), with the sources shut; `gameslate-plugin overlap` finds no run of 6
+ * buttons, dates and numbers), with the sources shut; `mabel-plugin overlap` finds no run of 6
  * or more words shared with them. Names of people, places, items and festivals only; no game text.
  * Nothing here tells how a festival, a rival or the father's visit turns out.
  */

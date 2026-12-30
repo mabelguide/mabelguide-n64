@@ -1,4 +1,4 @@
-import type { MapLandmark } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
 import { assetReader, type AssetSegment } from './asset-table.js';
 import { readModelBounds, readModelCollision, type BkSurface } from './collision.js';
 import { cubeGrid, MAP_MODELS } from './map-models.js';

@@ -1,4 +1,4 @@
-import { AssetOutputSchema } from '@gameslate/sdk';
+import { AssetOutputSchema } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { sf64Extractor } from './assets.js';
 

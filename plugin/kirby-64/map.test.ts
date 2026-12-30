@@ -7,7 +7,7 @@ import {
     worldToMapPoint,
     type GameState,
     type LocationMapConfig,
-} from '@gameslate/sdk';
+} from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O } from './addresses.js';
 import { k64Extractor } from './assets.js';

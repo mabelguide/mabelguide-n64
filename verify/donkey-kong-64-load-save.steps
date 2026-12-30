@@ -1,6 +1,6 @@
 # Donkey Kong 64 (US, NDOE.0): power-on to file 1 in play in DK Isles, paused, on the third page
 # of the pause menu (a level's crowns, fairies and golden bananas), then level by level.
-# Proven 2026-12-23 on BizHawk 2.9.1 (`gameslate drive attract <rom> 8000 --every 60
+# Proven 2026-12-23 on BizHawk 2.9.1 (`mabel drive attract <rom> 8000 --every 60
 # --save <file>.eep --steps-file <this>`). The save: a 2 KB EEPROM a player shared online, kept
 # outside the repo. R turns the page (four of them, the totals last), the stick turns a page's
 # wheel, C Up and C Down change the level.

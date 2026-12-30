@@ -1,4 +1,4 @@
-import type { Condition, MapLandmark } from '@gameslate/sdk';
+import type { Condition, MapLandmark } from '@mabelguide/sdk';
 import { MS_SECRET } from './addresses.js';
 import { itemAt, type Level, type Thing, type Vertex } from './level.js';
 import { itemHereFlag, PICKUPS, secretSectorsSet } from './pickups.js';

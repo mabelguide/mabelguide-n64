@@ -1,4 +1,4 @@
-import type { Condition } from '@gameslate/sdk';
+import type { Condition } from '@mabelguide/sdk';
 
 /*
  * The file's Crystal Shards: `D_800D6BC8`, u8[24], byte `world * 4 + level`, bit n for a shard.

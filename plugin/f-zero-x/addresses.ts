@@ -1,10 +1,10 @@
 /*
  * Addresses from the fzerox decompilation (commit 4b00f36), by
- * gameslate-plugin addresses fzx-addresses.json:
+ * mabel-plugin addresses fzx-addresses.json:
  * - symbols from build/us/rev0/fzerox.us.rev0.map, linker_scripts/us/rev0/symbol_addrs.txt;
  * - offsets, sizes and constants from a probe of global.h, fzx_racer.h, fzx_game.h, fzx_course.h, fzx_machine.h, unk_structs.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -funsigned-char -D_LANGUAGE_C -DLANGUAGE_C -DNDEBUG -DF3DEX_GBI_2 -D_MIPS_SZLONG=32 -DVERSION_US=1 -DBUILD_REVISION=REVISION_B -DLANGUAGE=LANGUAGE_ENG -DOS_TV_TYPE=OS_TV_TYPE_NTSC -DBUILD_VERSION=VERSION_I -DASSET_VERSION=us -DASSET_REVISION=rev0 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

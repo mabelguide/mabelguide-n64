@@ -1,12 +1,12 @@
 import { n64Theme } from '../n64-theme.js';
 import { rawKeyName } from '../table-key.js';
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 import { ALL_MINIGAMES, BOARD_EVENT_NAMES, BOARDS, CHARACTERS } from './data.js';
 import { GAME_ID } from './source.js';
 import { LIVE_SPACE_TYPES } from './spaces.js';
 
 /*
- * What Mario Party means to GameSlate: on a board, the turn, whose go it is, and each player's
+ * What Mario Party means to Mabel: on a board, the turn, whose go it is, and each player's
  * character, coins and stars, with the tallies behind the three bonus stars; in a mini-game,
  * which one. Every condition names an id this file declares.
  */

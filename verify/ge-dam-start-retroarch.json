@@ -1,6 +1,6 @@
 {
   "game": "goldeneye-007",
-  "gameslate": "${GAMESLATE}",
+  "mabel": "${MABEL}",
   "emulator": {
     "command": [
       "${RETROARCH}",

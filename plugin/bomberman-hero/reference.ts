@@ -1,4 +1,4 @@
-import type { ReferenceSection } from '@gameslate/sdk';
+import type { ReferenceSection } from '@mabelguide/sdk';
 import { STAGE_COUNTS, STAGE_STATE } from './stages.js';
 
 /*

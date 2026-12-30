@@ -1,8 +1,8 @@
-import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { courseGadgets, type Course, type DashPad, type TrackSample } from './course.js';
 import { affineOf, lighten, padWithCalibration, projectionFor, svgAt, type Projection, type Vec3 } from '../topdown.js';
-import { extent } from '@gameslate/sdk';
+import { extent } from '@mabelguide/sdk';
 
 /*
  * A course's floorplan: the track ribbon from above (centre line, edges at each control point's

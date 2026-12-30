@@ -1,5 +1,5 @@
 /*! Derived from n64decomp/sm64 (CC0 1.0, n64decomp contributors) */
-import type { FloorplanLayer } from '@gameslate/sdk';
+import type { FloorplanLayer } from '@mabelguide/sdk';
 import { gasLevelAt, surfaceKind, waterLevelAt, type EnvironmentRegion, type Surface, type Vec3 } from './collision.js';
 import type { Rgb, VisualTriangle } from './display-lists.js';
 

@@ -1,4 +1,4 @@
-import type { CatalogueMission, Condition } from '@gameslate/sdk';
+import type { CatalogueMission, Condition } from '@mabelguide/sdk';
 
 /*
  * The stages, and each one's state in the game's stage table (addresses.ts, stageTable): one byte a

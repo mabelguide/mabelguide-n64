@@ -1,4 +1,4 @@
-import type { Condition, ReferenceEntry, ReferenceSection } from '@gameslate/sdk';
+import type { Condition, ReferenceEntry, ReferenceSection } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { STAGES } from './data.js';
 import { GE_BACKSTORY, GE_HIDDEN, GE_HOW_TO_PLAY, GE_PEOPLE, GE_STORY, GE_VILLAINS, type GePerson, type GeStage } from './manual-text.js';

@@ -1,5 +1,5 @@
 /*! Derived from Unstripped/decomp_dk64 (CC0 1.0, its contributors); see THIRD_PARTY_NOTICES.md */
-import type { MapLandmark } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import type { Vec3 } from './collision.js';
 import type { GlobalTables } from './global-data.js';

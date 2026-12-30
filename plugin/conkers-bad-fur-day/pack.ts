@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import type { CatalogueMission, Condition, GamePack, ReferenceEntry } from '@gameslate/sdk';
+import type { CatalogueMission, Condition, GamePack, ReferenceEntry } from '@mabelguide/sdk';
 import { chapterReveal, CHAPTERS, SCENE_COUNT, SEEN_TEXT_FLAG_SET, sceneListed, TASKS_FLAG_SET, type ChapterSlug, type ConkerChapter } from './chapters.js';
 import { CONKER_CHECKLISTS } from './checklists.js';
 import { getLevel, PLACES } from './levels.js';
@@ -8,7 +8,7 @@ import { PIN_CATEGORIES } from './pin-categories.js';
 import { GAME_ID } from './source.js';
 
 /*
- * What Conker's Bad Fur Day means to GameSlate: where Conker is, his chocolate (health), his tails
+ * What Conker's Bad Fur Day means to Mabel: where Conker is, his chocolate (health), his tails
  * (lives) and his cash as the HUD draws it; the save slot's chapters and scenes as the Chapters menu
  * lists them (chapters.ts), with a reference entry per chapter in our own words; and the map's cash
  * and context pad pins. Every condition names an id this file declares.

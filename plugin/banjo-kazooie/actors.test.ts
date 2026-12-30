@@ -1,5 +1,5 @@
-import { GameStateSchema } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { GameStateSchema } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { describe, expect, it } from 'vitest';
 import { ACTOR_CAPACITY, ENEMIES, NPCS, bkActors, readActorSlots, type BkActorSlot } from './actors.js';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';

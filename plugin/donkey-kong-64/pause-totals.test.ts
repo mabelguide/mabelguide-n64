@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { evaluate, type GameState } from '@gameslate/sdk';
+import { evaluate, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { rdramMemory } from '../rdram-memory.js';
 import { DK64_US } from './assets.js';
@@ -11,7 +11,7 @@ import { dk64Source } from './source.js';
 
 /*
  * The checklists against the totals the game's own pause menu works out, when given:
- * DK64_PAUSE_SNAPSHOTS=<a folder with one `gameslate drive attract` snapshot folder for each save
+ * DK64_PAUSE_SNAPSHOTS=<a folder with one `mabel drive attract` snapshot folder for each save
  * paused> (README, Verification). Nothing from it is committed.
  */
 const RUNS = process.env.DK64_PAUSE_SNAPSHOTS;

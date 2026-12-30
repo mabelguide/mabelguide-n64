@@ -1,4 +1,4 @@
-import { evaluate } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { itemId, pm64Source, pm64State, type Pm64Player, type Pm64Raw } from './source.js';
 import { CONSTANTS as C, OFFSETS as O, SYMBOLS as S } from './addresses.js';

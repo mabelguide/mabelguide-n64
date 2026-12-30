@@ -1,12 +1,12 @@
-import type { Bytes, GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { Bytes, GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import type { PplSlug } from './places.js';
 
 /*
  * Pokémon Puzzle League, US (ROM header NPNE, version 0), the ROM the puzzleleague64 decomp
  * builds. Every address, offset and constant comes from tools/ppl-addresses.json through
- * `gameslate-plugin addresses`. The phase comes from `gMain`, the state pon_main's loop switches
+ * `mabel-plugin addresses`. The phase comes from `gMain`, the state pon_main's loop switches
  * on (src/main/boot_main.c); the mode from `gSelection` (places.ts); the numbers from the wells,
  * `gTheGame.tetrisWell[0]` and `[1]`, and the game clock, as the HUD draws them (src/main/text.c).
  */

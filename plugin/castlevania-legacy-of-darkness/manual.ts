@@ -1,5 +1,5 @@
 import { manualEntry } from '../manual-entry.js';
-import type { Condition, ReferenceSection } from '@gameslate/sdk';
+import type { Condition, ReferenceSection } from '@mabelguide/sdk';
 import { CVLOD_BACKSTORY, CVLOD_HOW_TO_PLAY, CVLOD_LATER_PEOPLE, CVLOD_PEOPLE } from './manual-text.js';
 
 /*

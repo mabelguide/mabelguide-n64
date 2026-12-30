@@ -1,5 +1,5 @@
-import type { AssetList, AssetOutput, InputFile } from '@gameslate/sdk';
-import type { AssetExtractor } from '@gameslate/sdk/plugin';
+import type { AssetList, AssetOutput, InputFile } from '@mabelguide/sdk';
+import type { AssetExtractor } from '@mabelguide/sdk/plugin';
 import { MP3_BOARD_SPECS, readMp3Board } from './masu.js';
 import { boardToLocation } from './map.js';
 import { peekBuildId, readRom, type Rom } from '../rom.js';

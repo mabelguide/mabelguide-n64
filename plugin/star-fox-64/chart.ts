@@ -1,4 +1,4 @@
-import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import { planetFlag } from './source.js';
 import { LEVELS, PATHS, SAVE_SLOTS, type SaveSlotId } from './data.js';
 import { LEVEL_MAPS } from './level.js';

@@ -1,4 +1,4 @@
-import type { CatalogueMission, Condition } from '@gameslate/sdk';
+import type { CatalogueMission, Condition } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { getLevel } from './maps.js';
 import { CAULDRON_PAIRS, cauldronFlag, LAIR_ROUTES, lairRouteFlag } from './progress.js';

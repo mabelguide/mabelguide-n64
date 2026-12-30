@@ -54,8 +54,8 @@ panels:
 
 ## Builds & Asset Extraction
 
-- **Supported Build (`NKTE.0`)**: US N64 ROM (`sha1 579c48e211ae952530ffc8738709f078d5dd215e`, from `gameslate drive sha1` on the local ROM, 2026-12-13), matched byte-for-byte by `n64decomp/mk64` (`tools/probe-mk64.c`).
-- **Asset Extraction (`gameslate extract-assets mario-kart-64`)**: Unpacks `gCourseTable` MIO0 segments and packed display lists (`displaylist_unpack`) to extract the exact collision mesh (`course_generate_collision_mesh`) for all 20 courses (16 Grand Prix + 4 Battle).
+- **Supported Build (`NKTE.0`)**: US N64 ROM (`sha1 579c48e211ae952530ffc8738709f078d5dd215e`, from `mabel drive sha1` on the local ROM, 2026-12-13), matched byte-for-byte by `n64decomp/mk64` (`tools/probe-mk64.c`).
+- **Asset Extraction (`mabel extract-assets mario-kart-64`)**: Unpacks `gCourseTable` MIO0 segments and packed display lists (`displaylist_unpack`) to extract the exact collision mesh (`course_generate_collision_mesh`) for all 20 courses (16 Grand Prix + 4 Battle).
 
 ## Icons
 
@@ -83,7 +83,7 @@ checked against their names.
 
 ## Limitations
 
-- **Not shown:** at the default spoiler level, the GP trophies and Gold trophies checklists show a cup not yet won as a "?", though Missions names every cup: the core has no way yet for a set to say its names are safe (GameSlate #256).
+- **Not shown:** at the default spoiler level, the GP trophies and Gold trophies checklists show a cup not yet won as a "?", though Missions names every cup: the core has no way yet for a set to say its names are safe (Mabel #256).
 - **Not shown:** in 2P–4P splitscreen, only Player 1's HUD and held item are read; the other players' karts appear only as map markers.
 - **Not supported:** a mirrored map in Extra: its courses are drawn unmirrored, with the karts' positions unmirrored to match, so the map is the mirror image of the screen.
 - **Not supported:** builds other than the US ROM (`NKTE.0`).

@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { evaluate, type GameState, type MapLandmark } from '@gameslate/sdk';
+import { evaluate, type GameState, type MapLandmark } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { rdramMemory } from '../rdram-memory.js';
 import { DKR_US, dkrExtractor } from './assets.js';
@@ -9,7 +9,7 @@ import { dkrSource } from './source.js';
 
 /*
  * Central Area's golden balloons taken in a running game (README, Verification), when given:
- * DKR_ROM=<US 1.1 .z64> and DKR_BALLOON_SNAPSHOTS=<a `gameslate drive attract` snapshot folder>.
+ * DKR_ROM=<US 1.1 .z64> and DKR_BALLOON_SNAPSHOTS=<a `mabel drive attract` snapshot folder>.
  * Nothing from either is committed. The run loads a shared save and drives into the balloons.
  */
 const ROM_PATH = process.env.DKR_ROM;

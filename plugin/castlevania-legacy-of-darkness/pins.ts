@@ -1,4 +1,4 @@
-import type { Condition, MapLandmark } from '@gameslate/sdk';
+import type { Condition, MapLandmark } from '@mabelguide/sdk';
 import { ITEMS, OTHER_PICKUPS } from './items.js';
 import { PIN_CATEGORIES } from './pin-categories.js';
 import type { SpawnEntry } from './rooms.js';

@@ -1,6 +1,6 @@
 {
   "game": "f-zero-x",
-  "gameslate": "${GAMESLATE}",
+  "mabel": "${MABEL}",
   "emulator": {
     "command": [
       "${RETROARCH}",

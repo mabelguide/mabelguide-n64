@@ -1,5 +1,5 @@
-import type { Bytes, GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { Bytes, GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { BOARD_EVENT_NAMES, BOARDS, CHARACTERS, getBoard, ISLAND_SCREENS, MINIGAMES, minigameSlug, OTHER_MINIGAMES } from './data.js';
 import { LIVE_SPACE_TYPES } from './spaces.js';
@@ -8,7 +8,7 @@ import { rawKeyName } from '../table-key.js';
 /*
  * Mario Party, US (ROM header CLBE, version 0). The mariopartyrd/marioparty decompilation builds
  * this ROM (sha1 1159bd56…); addresses, offsets and sizes come from tools/mp1-addresses.json
- * through `gameslate-plugin addresses`.
+ * through `mabel-plugin addresses`.
  */
 
 export const GAME_ID = 'mario-party';

@@ -1,5 +1,5 @@
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { classifyPm64Npcs, readWorldNpcs, type Pm64RawNpc } from './actors.js';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { AREAS, PARTNERS } from './data.js';
@@ -10,7 +10,7 @@ import { GAME_FLAGS_SET } from './pin-categories.js';
 /*
  * Paper Mario, US (ROM header NMQE, version 0). The pmret/papermario decomp builds this ROM
  * byte-identical (sha1 3837f44c…), so its symbols are a source: every address, offset and constant
- * here comes from tools/pm64-addresses.json through `gameslate-plugin addresses`
+ * here comes from tools/pm64-addresses.json through `mabel-plugin addresses`
  * (plugin/paper-mario-64/addresses.ts). The game mode is the step function in gMainGameMode's first slot
  * (set_game_mode_slot copies each mode's functions there).
  */

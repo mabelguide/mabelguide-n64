@@ -1,4 +1,4 @@
-import { guardNotNull, type Condition, type ReferenceSection } from '@gameslate/sdk';
+import { guardNotNull, type Condition, type ReferenceSection } from '@mabelguide/sdk';
 import { FIGHTER_SLUGS, FIGHTERS, SSB_UNLOCKS } from './data.js';
 import { SSB_BACKSTORY, SSB_FIGHTERS, SSB_HOW_TO_PLAY, type SsbFighterSlug } from './manual-text.js';
 

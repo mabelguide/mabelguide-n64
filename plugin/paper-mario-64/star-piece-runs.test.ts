@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import type { MapLandmark } from '@gameslate/sdk';
-import { evaluate, type GameState } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
+import { evaluate, type GameState } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { rdramMemory } from '../rdram-memory.js';
 import { readRom } from '../rom.js';
@@ -12,7 +12,7 @@ import { getAreaOfRoom, PM64_FLAGGED_STAR_PIECES, starPieceCollectibles } from '
 
 /*
  * Star Pieces picked up in the running game (README, Verification), when given: PM64_ROM=<US .z64>
- * and PM64_STAR_PIECE_SNAPSHOTS=<a folder with one `gameslate drive attract` snapshot folder for
+ * and PM64_STAR_PIECE_SNAPSHOTS=<a folder with one `mabel drive attract` snapshot folder for
  * each pickup>. Nothing from either is committed. Each run loads a shared save and picks up one.
  */
 const ROM_PATH = process.env.PM64_ROM;

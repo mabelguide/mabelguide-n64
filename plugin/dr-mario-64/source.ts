@@ -1,11 +1,11 @@
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 
 /*
  * Dr. Mario 64, US (ROM header NN6E, version 0). The AngheloAlf/drmario64 decomp builds this ROM
  * (md5 1a793636…); every address, offset and constant comes from tools/dm64-addresses.json through
- * `gameslate-plugin addresses` (probe compiled as C89, sizes checked against the decomp's). The
+ * `mabel-plugin addresses` (probe compiled as C89, sizes checked against the decomp's). The
  * attract demo plays as MAIN_GAME with evs_gamesel set to a demo, so it reads as the title.
  */
 

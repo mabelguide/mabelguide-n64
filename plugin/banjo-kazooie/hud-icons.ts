@@ -1,5 +1,5 @@
 /*! Derived from banjo.decomp/banjo-kazooie (CC0 1.0, its contributors); see THIRD_PARTY_NOTICES.md */
-import type { AssetOutput } from '@gameslate/sdk';
+import type { AssetOutput } from '@mabelguide/sdk';
 import { ci4ToRgba, ci8ToRgba, iconOutput } from '../n64-texture.js';
 
 /*

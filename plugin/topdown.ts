@@ -1,5 +1,5 @@
-import type { MapLandmark } from '@gameslate/sdk';
-import { extent } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
+import { extent } from '@mabelguide/sdk';
 
 /*
  * A course seen from above, shared by the racing games' maps: world x runs right and z down, scaled

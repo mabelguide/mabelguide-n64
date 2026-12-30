@@ -54,7 +54,7 @@ panels:
 
 ## Builds & Asset Extraction
 
-- **Supported Build (`NPNE.0`)**: US N64 ROM (`sha1 8173866fc8c7652abd44c48efcab85441c6806a1`, from `gameslate drive sha1` on the local ROM, 2026-12-13; `md5 e722576a…`), the ROM the puzzleleague64 decompilation rebuilds byte for byte.
+- **Supported Build (`NPNE.0`)**: US N64 ROM (`sha1 8173866fc8c7652abd44c48efcab85441c6806a1`, from `mabel drive sha1` on the local ROM, 2026-12-13; `md5 e722576a…`), the ROM the puzzleleague64 decompilation rebuilds byte for byte.
   - **Addresses** come from its `config/usa/symbol_addrs/symbol_addrs_main.txt`.
   - **Offsets, sizes and constants** come from a clang probe of `the_game.h`, `main_variables.h`, `unknown_structs.h`, `game_status.h` and `dimension.h` (`tools/ppl-addresses.json`), with `expectSizes` pinning `Game` (0xDA28), `tetWell` (0x4430) and `menu_t` (0x10).
   - **The modes** come from `gSelection` (`selection.h`), the mode the round code switches on. Which menu sets which value is read from the menu's game launcher, `func_80017E18_usa`, which the decomp has only as asm (split from the ROM with the decomp's own splat config), and from the menu table `gaMenuData`, which names each menu type's screen. The decomp's `enum_TypeMenu` names in `menu.c` don't match that table (its type 9 is Time Attack's level screen, 37 is the options page, and there is no 4-player menu), so the pack no longer reads `geTypeMenu`.
@@ -111,7 +111,7 @@ panels:
   - **Endless, 3D**: `dimension` read 2; the HUD's score (150) and speed level (2) matched.
   - **Line Clear (Spa Service)**: `geTypeMenu` 13 in play. The HUD's "Stage 1-1" matched the stage (seen only at 1-1, where `gTheGame.menu[0]` and the well's copy agree), and its speed level (3) matched `currLevel`.
   - **While "STOP" shows**, the HUD draws the stop timer where the speed level goes (`text.c`), so a HUD "01" there isn't the level.
-- **Attract demos on 2026-12-08** (an idle movie, `gameslate drive attract`'s, replayed with `drive tas` in RetroArch 1.22.2 + mupen64plus-next with angrylion on the dev machine; snapshots under `~/.cache/gameslate/snapshots/<rom sha1>/`):
+- **Attract demos on 2026-12-08** (an idle movie, `mabel drive attract`'s, replayed with `drive tas` in RetroArch 1.22.2 + mupen64plus-next with angrylion on the dev machine; snapshots under `~/.cache/mabel/snapshots/<rom sha1>/`):
   - **BizHawk 2.9.1 can't run this ROM's boot**: with the HLE RSP and with the Z64 RSP it sat 30000 frames on the title's eyecatch step (the title data's mode 4, waiting to play `EYECATCH.HVQM`), black screen, before any demo. RetroArch goes past it.
   - **`gSelection`** read 0x64 through the rules demos and 0x8C in the 2D Endless demo, as `title.c` sets them, with `geDemoTitle` 1 and 2.
   - **Endless, 2D, on Easy** (the demo, frame 15600): the HUD's time 0'23, score 264, speed level 3 and the level "Easy" matched the reads (`menu.game` 1, the well's copy too).

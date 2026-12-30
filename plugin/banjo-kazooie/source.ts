@@ -1,5 +1,5 @@
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { bkActors, readActorSlots, type BkActorSlot } from './actors.js';
 import { CONSTANTS as C, SYMBOLS as S } from './addresses.js';
 import { HONEYCOMBS, honeycombFlag, JIGGIES, jiggyFlag, MUMBO_TOKEN_SET, scoreBitAt } from './collectibles.js';
@@ -34,7 +34,7 @@ import {
 /*
  * Banjo-Kazooie, US 1.0 (ROM header NBKE, version 0). The banjo-kazooie decomp builds this ROM
  * byte for byte (`make`, sha1 1fe16320…); every address and constant comes from
- * tools/bk-addresses.json through `gameslate-plugin addresses`, run on that build's linker map.
+ * tools/bk-addresses.json through `mabel-plugin addresses`, run on that build's linker map.
  * The globals' structs are declared inside .c files, so their fields can't be probed; each field
  * read here is the one its accessor's compiled code reads (objdump -dr on the build's objects):
  *

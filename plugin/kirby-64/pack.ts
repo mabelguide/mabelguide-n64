@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 import { FILE_CHECKLIST, K64_CHECKLISTS } from './checklists.js';
 import { K64_MANUAL } from './manual.js';
 import { ABILITY_BY_ID, ABILITY_DISPLAY, abilityLabel, BASES, K64_ABILITIES } from './abilities.js';
@@ -7,7 +7,7 @@ import { SHARD_SET } from './shards.js';
 import { GAME_ID, LEVEL_NAMES, SHARDS_PER_STAGE, STAGES, WORLDS } from './source.js';
 
 /*
- * What Kirby 64 means to GameSlate: Kirby's health, lives, stars, active Copy Ability / Power Combo
+ * What Kirby 64 means to Mabel: Kirby's health, lives, stars, active Copy Ability / Power Combo
  * (`D_800D6E54`), and the Crystal Shards: three in every stage before a world's boss, tracked per
  * stage and per world as missions. Every condition names an id this file declares.
  */

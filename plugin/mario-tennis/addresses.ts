@@ -1,7 +1,7 @@
 /*
  * Mario Tennis, US (ROM header NM8E, version 0; sha1 999047f0…). No decomp names these fields (the
  * README's decomp search), so every address was found from TAS replays (`memory-offsets.md`,
- * "addresses found from TAS runs"), on 2026-12-05 with `gameslate drive tas --emulator bizhawk` on
+ * "addresses found from TAS runs"), on 2026-12-05 with `mabel drive tas --emulator bizhawk` on
  * BizHawk 2.9.1 (the interpreter core and the Angrylion renderer, a copy of the movie's sync
  * settings: its dynarec and Jabo aren't in 2.x):
  * - TASVideos user file 20199781441325454 (BizHawk 1.9.1, the same ROM): an exhibition, Mario
@@ -9,14 +9,14 @@
  *   Snapshots every 100 frames from 1500 to 8300. Mario loses every point, so the replay has
  *   probably desynced from the original; the screens are what the values were checked against.
  * - The same ROM with 36000 neutral frames: the intro, the title and five attract demos.
- * - The same ROM with 18600 neutral frames (`gameslate drive attract <rom> 18600 --video angrylion`,
+ * - The same ROM with 18600 neutral frames (`mabel drive attract <rom> 18600 --video angrylion`,
  *   resumed at 9600 with `--every 10`, 2026-12-08): a snapshot every 10 frames from 9610 to 18600, 901
  *   in all, through the first two demos: Birdo (P1) v Mario (P2), singles on a hard court
  *   (10010-14310), and Wario and character 15 (P1, P3) v Birdo and Luigi (P2, P4), doubles on Bowser's
  *   court (15300 on). Its frame 9600 matches the 36000-frame run's in all but one byte.
  * The leads came from the GameShark codes at
  * https://almarsguides.com/retro/walkthroughs/N64/Games/MarioTennis/Gameshark (and its "other
- * modifier" page for the characters), read with `gameslate drive codes`; each value below was then
+ * modifier" page for the characters), read with `mabel drive codes`; each value below was then
  * checked against BizHawk's screenshot of the frame. Hand-written: each address carries its evidence.
  * P1 and P2 are the two sides' players (P3 and P4 their partners in doubles). P1 starts at the near
  * end (+z, court.ts) and the players change ends with the games: after the TAS match's first game

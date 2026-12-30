@@ -1,4 +1,4 @@
-import { CollectibleEntrySchema, evaluate, type GameState } from '@gameslate/sdk';
+import { CollectibleEntrySchema, evaluate, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { pm64Pack } from './pack.js';
 import { GAME_FLAGS_SET } from './pin-categories.js';

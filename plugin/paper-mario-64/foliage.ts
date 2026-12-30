@@ -3,7 +3,7 @@ import { evtGameFlag, FLAG_CHECKED_MODES, type Pm64Overlay, type Pm64Placement, 
 
 /*
  * The items Paper Mario's trees and bushes drop, read from a room's overlay. Every value here is a
- * fact from the decomp (addresses.ts); the reading is written for GameSlate.
+ * fact from the decomp (addresses.ts); the reading is written for Mabel.
  *
  * A room hands a tree or bush its config in LVar0: Set(LVar0, config), then BindTrigger (hammer,
  * bomb or the A button) or Exec of the room's own copy of the shake or search script, which takes

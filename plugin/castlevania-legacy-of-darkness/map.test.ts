@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
-import { AssetOutputSchema } from '@gameslate/sdk';
+import { AssetOutputSchema } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { cvlodExtractor, MAPS_WITHOUT_FLOORS, stagesWithMaps } from './assets.js';
 import { readDropRow } from './drops.js';
@@ -517,7 +517,7 @@ function heightOver([a, b, c]: Triangle, x: number, z: number): number | null {
 }
 
 /*
- * CVLOD_ROM=<the US .z64>, CVLOD_SNAPSHOTS=<the `gameslate drive tas` snapshot folder of TASVideos
+ * CVLOD_ROM=<the US .z64>, CVLOD_SNAPSHOTS=<the `mabel drive tas` snapshot folder of TASVideos
  * 10360S>. Nothing from either is committed. Every stage builds; in every snapshot in play the
  * map's overlay in RAM is the ROM's, the reader's room has a layer and the point is on it, and
  * it stands on or above a drawn floor of that room bar the frames below, each with what holds

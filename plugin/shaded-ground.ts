@@ -2,7 +2,7 @@
  * Ground the app shades by its height relative to the player (the core's MAP-65 to MAP-92), shared
  * by the games whose maps are drawn from the floors the player stands on: world x right, z down.
  */
-import { encodeHeights, type FloorplanLayer } from '@gameslate/sdk';
+import { encodeHeights, type FloorplanLayer } from '@mabelguide/sdk';
 import { pxAt, svgAt, type Projection, type Vec3 } from './topdown.js';
 
 export type Segment = readonly [from: Vec3, to: Vec3];

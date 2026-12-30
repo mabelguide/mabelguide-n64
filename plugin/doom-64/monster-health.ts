@@ -1,5 +1,5 @@
-import type { EnemyActor } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import type { EnemyActor } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { ADDRESSES as A, LOOK_ACTION, MOBJINFO, STATE } from './addresses.js';
 import type { D64Mobj } from './source.js';
 

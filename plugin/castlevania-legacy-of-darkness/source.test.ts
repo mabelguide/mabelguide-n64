@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { evaluate, getActiveChips } from '@gameslate/sdk';
+import { evaluate, getActiveChips } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { ADDRESSES as A, GAME_STATE_MANAGER as GSM, PLAYER_MODEL as PM } from './addresses.js';
 import { ITEM_READ_BYTES, ITEM_READ_START, ITEMS, SUB_WEAPON_NAMES } from './items.js';
@@ -98,7 +98,7 @@ describe('Castlevania: Legacy of Darkness', () => {
         ],
         /* poked: Clocktower Key A ×40, the key the TAS's text box never named */
         [{ 'clocktower-key-a': 40 }, ['clocktower-key-a'], 'carrying Clocktower Key A ×40'],
-        [{}, [], 'carrying none of the items GameSlate reads'],
+        [{}, [], 'carrying none of the items Mabel reads'],
     ])('reads the items %o as carried %o', (held, inventory, fact) => {
         const items: Record<string, number> = { ...NO_ITEMS, ...held };
         const state = cvlodState(raw({ map: 0x02, items }), 0);
@@ -630,7 +630,7 @@ describe('Castlevania: Legacy of Darkness', () => {
             'health 67%, 77 red jewels, 0 gold',
             'no sub-weapon',
             'time of day 08:00 (day)',
-            'carrying none of the items GameSlate reads',
+            'carrying none of the items Mabel reads',
             'status: good',
         ]);
     });
@@ -674,7 +674,7 @@ describe('Castlevania: Legacy of Darkness', () => {
 
 /*
  * Against the snapshots, when given (nothing from them is committed): CVLOD_SNAPSHOTS=<the
- * `gameslate drive tas` folder of TASVideos 10360S>, CVLOD_ATTRACT_SNAPSHOTS=<the folder of the
+ * `mabel drive tas` folder of TASVideos 10360S>, CVLOD_ATTRACT_SNAPSHOTS=<the folder of the
  * attract run: the ROM left at its title with no input, 2026-12-07, frames 23 to 40000>.
  */
 const TAS = process.env.CVLOD_SNAPSHOTS;
@@ -705,7 +705,7 @@ function expectManagers(all: [string, Uint8Array][]): void {
     }
 }
 
-/* what `gameslate drive tas --poke-file` leaves in a poked run's folder */
+/* what `mabel drive tas --poke-file` leaves in a poked run's folder */
 const POKES_FILE = 'pokes.json';
 
 /* the folders' sizes (2026-12-07): an empty or partial folder fails rather than passes on nothing */
@@ -810,7 +810,7 @@ describe.runIf(ATTRACT)('the attract run, against its snapshots', () => {
 
 /*
  * The four save runs of 2026-12-07 (nothing from them is committed): CVLOD_PICK_SNAPSHOTS=<the
- * `gameslate drive attract` folders, split by the path delimiter, in pick order>. Each loads a save
+ * `mabel drive attract` folders, split by the path delimiter, in pick order>. Each loads a save
  * shared on GameFAQs (22810), takes Normal, and at the player select (Cornell, Reinhardt, Carrie,
  * Henry, the cursor on Cornell) pushes the stick right 0 to 3 times and presses A: Cornell,
  * Reinhardt, Carrie, Henry (verify/castlevania-legacy-of-darkness-load-save.steps). Snapshots
@@ -862,7 +862,7 @@ describe.runIf(PICKS)('the save runs, against their snapshots', () => {
 
 /*
  * The poke runs of 2026-12-08 (nothing from them is committed): CVLOD_POKE_SNAPSHOTS=<the three
- * folders of TAS 10360S replayed in BizHawk 2.9.1 by `gameslate drive tas --poke-file`, on Foggy
+ * folders of TAS 10360S replayed in BizHawk 2.9.1 by `mabel drive tas --poke-file`, on Foggy
  * Lake, split by the path delimiter, in run order>. Each held the status byte (addresses.ts
  * `status`) about 250 frames a value. These frames are poked on purpose: each is what the HUD's
  * status showed on BizHawk's screenshot for the byte set.
@@ -932,7 +932,7 @@ describe.runIf(POKED)('the status poke runs, against their snapshots', () => {
 
 /*
  * The HUD poke runs of 2026-12-08 (nothing from them is committed): CVLOD_HUD_POKE_SNAPSHOTS=<the
- * four folders of TAS 10360S replayed in BizHawk 2.9.1 by `gameslate drive tas --poke-file`, on
+ * four folders of TAS 10360S replayed in BizHawk 2.9.1 by `mabel drive tas --poke-file`, on
  * Foggy Lake, split by the path delimiter, in this order: `verify/castlevania-legacy-of-darkness-hud.pokes`,
  * `-redraw.pokes`, `-redraw-knife.pokes`, `-redraw-holy-water.pokes`>. These frames are poked on
  * purpose: each row is what BizHawk's screenshot showed in the sub-weapon box and on the clock
@@ -1015,7 +1015,7 @@ describe.runIf(HUD_POKED)('the HUD poke runs, against their snapshots', () => {
 
 /*
  * The item poke runs of 2026-12-08 (nothing from them is committed): CVLOD_ITEM_POKE_SNAPSHOTS=<the
- * three folders of TAS 10360S replayed in BizHawk 2.9.1 by `gameslate drive tas --poke-file`, resumed
+ * three folders of TAS 10360S replayed in BizHawk 2.9.1 by `mabel drive tas --poke-file`, resumed
  * at 9000 on Forest of Silence with the recipe in each file's header from 9020, split by the path
  * delimiter, in this order: `verify/castlevania-legacy-of-darkness-items.pokes`, `-items-all.pokes`, `-items-older.pokes`>.
  * These frames are poked on purpose: each row is the item panel's five rows on BizHawk's screenshot,

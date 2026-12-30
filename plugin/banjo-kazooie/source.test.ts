@@ -1,4 +1,4 @@
-import { checkCatalogue, evaluate } from '@gameslate/sdk';
+import { checkCatalogue, evaluate } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, SYMBOLS as S } from './addresses.js';
 import { HONEYCOMBS, JIGGIES, MUMBO_TOKEN_SET, scoreBitAt } from './collectibles.js';

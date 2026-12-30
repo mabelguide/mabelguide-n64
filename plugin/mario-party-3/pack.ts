@@ -1,6 +1,6 @@
 import { n64Theme } from '../n64-theme.js';
 import { rawKeyName } from '../table-key.js';
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { GAME_ID, PLAYERS, STORY_CHARACTERS, STORY_RANK_COUNTERS } from './source.js';
 import { STORY_CHECKLIST } from './checklists.js';
@@ -8,7 +8,7 @@ import { BOARDS, CHARACTERS, ITEMS, MINIGAME_NAMES, PARTNERS } from './data.js';
 import { findDuelMapName } from './duel-maps.js';
 
 /*
- * What Mario Party 3 means to GameSlate: on a board, the turn, whose go it is, and each player's
+ * What Mario Party 3 means to Mabel: on a board, the turn, whose go it is, and each player's
  * character, coins, stars and items; in a minigame, which one. Every condition names an id this
  * file declares.
  */

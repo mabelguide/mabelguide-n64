@@ -1,4 +1,4 @@
-import type { Condition, ReferenceEntry, ReferenceSection } from '@gameslate/sdk';
+import type { Condition, ReferenceEntry, ReferenceSection } from '@mabelguide/sdk';
 import { SM64_BACKSTORY, SM64_CAPS, SM64_ENEMIES, SM64_HOW_TO_PLAY, SM64_PEOPLE, SM64_STORY, type Sm64Person, type Sm64StoryStage } from './manual-text.js';
 import { doorById } from './doors.js';
 import type { Sm64SaveFlag } from './source.js';

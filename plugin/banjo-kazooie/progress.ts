@@ -4,7 +4,7 @@ import { CONSTANTS as C } from './addresses.js';
 /*
  * What the lair keeps in the save's progress bits (gFileProgressFlags, fileProgressFlag_get), and
  * the two live values beside them: the Jinjos found this visit and Mumbo's transformation. Every
- * flag index is its enums.h value (file_progress_e) through `gameslate-plugin addresses`; the
+ * flag index is its enums.h value (file_progress_e) through `mabel-plugin addresses`; the
  * costs and field widths are the decomp's tables, which sit in the lair overlay's .data where no
  * header declares them.
  */

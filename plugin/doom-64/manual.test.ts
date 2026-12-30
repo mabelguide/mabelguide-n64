@@ -10,7 +10,7 @@ import {
     type GameState,
     type ReferenceEntry,
     type ReferenceSection,
-} from '@gameslate/sdk';
+} from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { ADDRESSES as A } from './addresses.js';
 import { readLevel } from './level.js';

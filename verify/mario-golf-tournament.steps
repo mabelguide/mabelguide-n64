@@ -2,7 +2,7 @@
 # (Plum, the first golfer under the cursor), then 16 blind swings: A starts the gauge, A sets the
 # power near full (the gauge fills in 30 frames, GAUGE_FULL_FRAME), A sets the impact (60 frames).
 # Proven 2026-12-07 on BizHawk 2.9.1 (run 2,
-# `gameslate drive attract <rom> 16500 --every 120 --steps-file <this>`): the round was up by frame
+# `mabel drive attract <rom> 16500 --every 120 --steps-file <this>`): the round was up by frame
 # 2400; 12 strokes put Plum out of the 1st at frame 12513 (the stroke limit), 3 more on the 2nd.
 # Between the holes the scorecard showed its leaderboard page (frames 12661-12960).
 wait 10s

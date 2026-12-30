@@ -1,10 +1,10 @@
 /*
  * Addresses from the puzzleleague64 decompilation (commit cd3d731), by
- * gameslate-plugin addresses ppl-addresses.json:
+ * mabel-plugin addresses ppl-addresses.json:
  * - symbols from config/usa/symbol_addrs/symbol_addrs_main.txt;
  * - offsets, sizes and constants from a probe of the_game.h, main_variables.h, unknown_structs.h, game_status.h, dimension.h, selection.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -fsigned-char -DVERSION_USA=1 -D_LANGUAGE_C -DF3DEX_GBI -D_MIPS_SZLONG=32 -D__USE_ISOC99 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

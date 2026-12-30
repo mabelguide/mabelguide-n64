@@ -1,5 +1,5 @@
-import type { EnemyActor, GameState, Position3D } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { EnemyActor, GameState, Position3D } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { ADDRESSES as A, LEVEL_TOTALS as T, MOBJ as M, MOBJ_READ_BYTES, PLAYER as P, PLAYER_READ_BYTES, MS_SECRET, SECTOR } from './addresses.js';
 import { monsterFight, NO_FIGHTS, readFights, type D64Fights } from './monster-health.js';
 import { itemHereFlag, PICKUP_MOBJ_TYPES, secretSectorsSet } from './pickups.js';
@@ -195,7 +195,7 @@ export function presentItems(things: readonly D64Mobj[], levelId: string): strin
 
 /*
  * True while a pickup lies where it was placed, false once one seen this level is gone. One never
- * seen (taken before GameSlate attached, or not spawned yet) stays unknown, not "collected".
+ * seen (taken before Mabel attached, or not spawned yet) stays unknown, not "collected".
  */
 function itemFlags(seen: readonly string[], present: readonly string[]): Record<string, boolean> {
     const here = new Set(present);

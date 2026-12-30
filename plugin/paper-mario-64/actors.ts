@@ -1,5 +1,5 @@
-import type { EnemyActor, NpcActor } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import type { EnemyActor, NpcActor } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { PM64_SPRITES } from './sprites.js';
 

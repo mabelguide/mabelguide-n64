@@ -1,4 +1,4 @@
-import { createEvaluationContext, evaluate, getMissionReach, spoilerView, type GameState } from '@gameslate/sdk';
+import { createEvaluationContext, evaluate, getMissionReach, spoilerView, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CAP_COURSES_SECTION, sm64Pack } from './pack.js';
 

@@ -1,4 +1,4 @@
-import type { ReferenceEntry, ReferenceSection } from '@gameslate/sdk';
+import type { ReferenceEntry, ReferenceSection } from '@mabelguide/sdk';
 import { ALIEN_WEAPONS, CARRIED_NAMES, FUEL_REFILL } from './carried.js';
 import { isLevelId, PLACE_IDS, PLACES, type LevelId } from './places.js';
 

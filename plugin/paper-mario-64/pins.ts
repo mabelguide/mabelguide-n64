@@ -1,4 +1,4 @@
-import type { MapLandmark } from '@gameslate/sdk';
+import type { MapLandmark } from '@mabelguide/sdk';
 import { PM64_ITEMS } from './items.js';
 import { GAME_FLAGS_SET, PIN_CATEGORIES } from './pin-categories.js';
 import { gameFlagBit, STAR_PIECE, type Pm64ItemHolder, type Pm64Placement } from './placements.js';

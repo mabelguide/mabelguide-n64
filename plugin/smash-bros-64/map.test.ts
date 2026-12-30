@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { AssetOutputSchema, floorplanToSvg, LocationMetaSchema, type FloorplanDrawing } from '@gameslate/sdk';
+import { AssetOutputSchema, floorplanToSvg, LocationMetaSchema, type FloorplanDrawing } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { ssbExtractor } from './assets.js';
 import { SSB_LOCATION_SPECS } from './data.js';

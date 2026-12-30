@@ -1,10 +1,10 @@
 /*
  * The Ref manual's text (manual.ts wires when each fighter shows), in our own words, written from
- * a list of facts two or more of the sources the commit names agree on; `gameslate-plugin
+ * a list of facts two or more of the sources the commit names agree on; `mabel-plugin
  * overlap` finds no run of 6 or more words shared with them. Names of fighters, moves, items,
  * modes and series only; no game text (no fighter profile).
  */
-import type { ReferenceRow } from '@gameslate/sdk';
+import type { ReferenceRow } from '@mabelguide/sdk';
 import type { FIGHTER_SLUGS } from './data.js';
 
 export type SsbFighterSlug = (typeof FIGHTER_SLUGS)[number];

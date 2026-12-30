@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { AssetOutputSchema, LocationMetaSchema, worldToMapPoint, type LocationMapConfig } from '@gameslate/sdk';
+import { AssetOutputSchema, LocationMetaSchema, worldToMapPoint, type LocationMapConfig } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { mp3Extractor } from './assets.js';

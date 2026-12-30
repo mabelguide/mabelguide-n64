@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 /*
  * Plugin code runs in the core's QuickJS sandbox, which has no TextDecoder or TextEncoder: decode
  * by hand. Vitest runs on Node, which has both, so only a real job shows the mistake. Why: on
- * 2026-12-10 gameslate-shipofharkinian's icons passed every test and failed their first sandboxed
+ * 2026-12-10 mabelguide-shipofharkinian's icons passed every test and failed their first sandboxed
  * run on `new TextDecoder()` (the sdk template's sandbox-globals.test.ts).
  *
  * Unlike the template's scan of every plugin file, this follows the imports out of the two entry

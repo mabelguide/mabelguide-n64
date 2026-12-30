@@ -1,10 +1,10 @@
 /*
  * Addresses from the triage-marioparty3 decompilation (commit 00e1059), by
- * gameslate-plugin addresses mp3-addresses.json:
+ * mabel-plugin addresses mp3-addresses.json:
  * - symbols from symbol_addrs.txt;
  * - offsets, sizes and constants from a probe of common.h, game/gamework_data.h, enums.h, game/board.h, game/data.h, decode.h, game/object.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -fsigned-char -D_LANGUAGE_C -DF3DEX_GBI_2 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

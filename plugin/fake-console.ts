@@ -1,4 +1,4 @@
-import { fakeN64Memory } from '@gameslate/sdk/host';
+import { fakeN64Memory } from '@mabelguide/sdk/host';
 
 /*
  * A blank 8 MB N64 RDRAM read at guest addresses (0x80…), and a big-endian writer: the sdk's fake,

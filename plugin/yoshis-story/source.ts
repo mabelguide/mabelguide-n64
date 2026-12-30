@@ -1,5 +1,5 @@
-import type { Bytes, EnemyActor, GameState, NpcActor, PlacedActor } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { Bytes, EnemyActor, GameState, NpcActor, PlacedActor } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import {
     ACTOR,
     ACTOR_KILLED,

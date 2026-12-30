@@ -2,7 +2,7 @@
  * Space Station Silicon Valley, US (ROM header NSVE, version 0; sha1 e5e09205…). Every address was
  * checked on a TAS replay (`memory-offsets.md`, "addresses found from TAS runs"): TASVideos 4012M
  * (submission 6256S, BizHawk 1.11.3, the same ROM), replayed on 2026-12-04 by
- * `gameslate drive tas --emulator bizhawk` on 2.2.1 to its end (frame 204987, in sync), with a
+ * `mabel drive tas --emulator bizhawk` on 2.2.1 to its end (frame 204987, in sync), with a
  * snapshot every 2500 frames and at each change of `level`: 116 in all.
  * The leads are the GameShark codes at
  * https://almarsguides.com/retro/walkthroughs/N64/Games/SpaceStationSiliconValley/Gameshark/ and

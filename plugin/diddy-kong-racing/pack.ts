@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import type { CatalogueMission, GamePack } from '@gameslate/sdk';
+import type { CatalogueMission, GamePack } from '@mabelguide/sdk';
 import {
     AMULET_PIECES,
     bossFlag,
@@ -20,7 +20,7 @@ import { PIN_CATEGORIES } from './pin-categories.js';
 import { BOSSES, DKR_PLACES, DKR_RACES, DOOR_WORLDS, TROPHY_WORLDS, WORLD_NAMES, type DkrWorld } from './tracks.js';
 
 /*
- * What Diddy Kong Racing means to GameSlate: the adventure's balloons, keys, trophies, bosses and
+ * What Diddy Kong Racing means to Mabel: the adventure's balloons, keys, trophies, bosses and
  * amulet pieces, each track's win and silver-coin challenge as missions, and the racer's lap,
  * place and bananas. Every condition names an id this file or source.ts declares.
  */

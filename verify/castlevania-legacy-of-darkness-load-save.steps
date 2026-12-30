@@ -1,6 +1,6 @@
 # Castlevania: Legacy of Darkness (U) (ND4E.0): power-on to the player select with save file 1
 # loaded, Normal taken, the cursor on Cornell. Proven 2026-12-07 on BizHawk 2.9.1 (four runs,
-# `gameslate drive attract <rom> 7200 --every 120 --save <the fixed pak> --steps-file <this>`).
+# `mabel drive attract <rom> 7200 --every 120 --save <the fixed pak> --steps-file <this>`).
 # The save: a Controller Pak note shared on GameFAQs (22810), kept outside the repo. The shared
 # file's ID blocks (32 bytes at 0x20, 0x60, 0x80 and 0xC0 of the pak) carried the check word 0xFEFD
 # where the console wants 0xFFF2 minus the sum of the block's first 14 u16s (0xFEF1), and the game

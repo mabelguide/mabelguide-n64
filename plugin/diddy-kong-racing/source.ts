@@ -1,12 +1,12 @@
-import type { EnemyActor, GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { EnemyActor, GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { DKR_ARENAS, DKR_RACES, DOOR_WORLDS, placeByMapId, TROPHY_WORLDS, WORLD_IDS, type DkrPlace, type DkrWorld } from './tracks.js';
 
 /*
  * Diddy Kong Racing, US 1.1 (ROM header NDYE, version 1). The triage Diddy-Kong-Racing decomp
  * builds this ROM (`make REGION=us VERSION=v80`, sha1 6d96743d…); every address, offset and
- * constant comes from tools/dkr-addresses.json through `gameslate-plugin addresses`, run on that
+ * constant comes from tools/dkr-addresses.json through `mabel-plugin addresses`, run on that
  * build's linker map.
  *
  * - gGameMode (thread3_main.h): GAMEMODE_INTRO is the boot logos, GAMEMODE_MENU every menu and

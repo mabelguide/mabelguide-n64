@@ -1,4 +1,4 @@
-import type { CollectibleEntry, CollectibleSet, Condition } from '@gameslate/sdk';
+import type { CollectibleEntry, CollectibleSet, Condition } from '@mabelguide/sdk';
 import { storyReach } from './manual.js';
 import { SHARD_PLACES, type ShardPlace } from './shard-places.js';
 import { SHARDS_PER_STAGE, shardCollectedBy } from './shards.js';

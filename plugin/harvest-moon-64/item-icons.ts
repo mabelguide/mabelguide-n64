@@ -1,4 +1,4 @@
-import type { AssetOutput } from '@gameslate/sdk';
+import type { AssetOutput } from '@mabelguide/sdk';
 import { ci4ToRgba, iconOutput } from '../n64-texture.js';
 import { itemId, type Hm64ItemKind } from './inventory.js';
 import { HM64_KEY_ITEMS, HM64_TOOLS } from './items.js';

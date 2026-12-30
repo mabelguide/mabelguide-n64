@@ -1,4 +1,4 @@
-import { createEvaluationContext, getActiveChips, getMissionStatus, getReferenceVisibility, type GameState } from '@gameslate/sdk';
+import { createEvaluationContext, getActiveChips, getMissionStatus, getReferenceVisibility, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { goldenFor, goldenTotal, LEVEL_MISSIONS, LEVEL_REFERENCE } from './levels.js';
 import { dk64Pack } from './pack.js';

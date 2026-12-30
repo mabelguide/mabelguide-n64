@@ -1,10 +1,10 @@
 /*
  * Addresses from the mariogolf64 decompilation (commit e67090f2), by
- * gameslate-plugin addresses mg64-addresses.json:
+ * mabel-plugin addresses mg64-addresses.json:
  * - symbols from build/mariogolf64.map;
  * - offsets, sizes and constants from a probe of game/scene.h, round/game_state.h, round/player.h, course/course.h, characters/character.h, shot/current_shot.h, course/hole_setup.h, course/hole_loader.h, course/terrain.h, course/hole_triangles.h, shot/club.h, course/surface.h, course/hole_conditions.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -funsigned-char -D_LANGUAGE_C -D_MIPS_SZLONG=32 -D_MIPS_SZINT=32 -DF3DEX_GBI_2 -DNDEBUG -D_FINALROM -DBUILD_VERSION=VERSION_J -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

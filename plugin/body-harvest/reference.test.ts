@@ -1,4 +1,4 @@
-import { checkCatalogue } from '@gameslate/sdk';
+import { checkCatalogue } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { bodyHarvestPack } from './pack.js';
 import { PLACE_IDS, PLACES } from './places.js';

@@ -1,4 +1,4 @@
-import { evaluate, findCounterChecklist, progressCountProblems, type CollectibleEntry, type GameState } from '@gameslate/sdk';
+import { evaluate, findCounterChecklist, progressCountProblems, type CollectibleEntry, type GameState } from '@mabelguide/sdk';
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -75,7 +75,7 @@ describe("SSVREF-07: the lists Items' progress counts open (design rule 12)", ()
 });
 
 /*
- * On a full playthrough's snapshots, when given: SSSV_SNAPSHOTS=<a `gameslate drive tas` folder of
+ * On a full playthrough's snapshots, when given: SSSV_SNAPSHOTS=<a `mabel drive tas` folder of
  * the replay in README, Verification>, never committed. Read in the run's order.
  */
 const SNAPSHOTS = process.env.SSSV_SNAPSHOTS;

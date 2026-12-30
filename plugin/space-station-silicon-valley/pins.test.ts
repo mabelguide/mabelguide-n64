@@ -1,4 +1,4 @@
-import { evaluate, type GameState } from '@gameslate/sdk';
+import { evaluate, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { ssvExtractor } from './assets.js';
 import { CONSTANTS as C, SIZES } from './decomp.js';

@@ -1,10 +1,10 @@
 /*
  * Addresses from the conker decompilation (commit b7370dd), by
- * gameslate-plugin addresses conker-addresses.json:
+ * mabel-plugin addresses conker-addresses.json:
  * - symbols from symbol_addrs.us.txt;
  * - offsets, sizes and constants from a probe of version.h, ultra64.h, structs.h, conker/game.h, conker/rom.h, rombank.h, conker/level.h, conker/actor.h, conker/collision.h, conker/script.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -fsigned-char -D_LANGUAGE_C -D_FINALROM -DF3DEX_GBI_2 -D_MIPS_SZLONG=32 -DVERSION=VERSION_US -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

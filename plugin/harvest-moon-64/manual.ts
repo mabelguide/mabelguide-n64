@@ -1,5 +1,5 @@
 import { manualEntry } from '../manual-entry.js';
-import { guardNotNull, type Condition, type ReferenceSection } from '@gameslate/sdk';
+import { guardNotNull, type Condition, type ReferenceSection } from '@mabelguide/sdk';
 import { HM64_BACHELORETTES, HM64_BACKSTORY, HM64_HOW_TO_PLAY, HM64_STORY, HM64_TOWNSFOLK } from './manual-text.js';
 import { HM64_MILESTONES, milestoneFlag } from './milestones.js';
 

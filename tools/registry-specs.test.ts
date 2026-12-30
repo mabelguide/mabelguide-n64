@@ -15,7 +15,7 @@ import { conkerState, type ConkerRaw } from '../plugin/conkers-bad-fur-day/sourc
 import { LOADABLE_MAP_COUNT as DK64_MAP_COUNT, WORLDS as DK64_WORLDS } from '../plugin/donkey-kong-64/maps.js';
 import { dk64State, type Dk64Raw } from '../plugin/donkey-kong-64/source.js';
 import { SLOT_BUFFER_BYTES } from '../plugin/donkey-kong-64/save.js';
-import { Bytes } from '@gameslate/sdk';
+import { Bytes } from '@mabelguide/sdk';
 import { pplState, type PplRaw } from '../plugin/pokemon-puzzle-league/source.js';
 import { CONSTANTS as PPL } from '../plugin/pokemon-puzzle-league/addresses.js';
 import { cvlodSource, cvlodState } from '../plugin/castlevania-legacy-of-darkness/source.js';
@@ -34,7 +34,7 @@ import { CONSTANTS as MG } from '../plugin/mario-golf/addresses.js';
 import { mtSource, mtState, type MtRaw } from '../plugin/mario-tennis/source.js';
 import { MODES as STADIUM_MODES, stadiumSource, stadiumState } from '../plugin/pokemon-stadium/source.js';
 import { bodyHarvestSource, bodyHarvestState, LEVELS as BH_LEVELS, MODES as BH_MODES } from '../plugin/body-harvest/source.js';
-import type { GamePlugin } from '@gameslate/sdk/plugin';
+import type { GamePlugin } from '@mabelguide/sdk/plugin';
 import { NO_FIGHTS } from '../plugin/doom-64/monster-health.js';
 
 const DK64_RAW: Dk64Raw = {

@@ -1,5 +1,5 @@
-import type { GameState, NpcActor, PlacedActor, Position3D } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState, NpcActor, PlacedActor, Position3D } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { ADDRESSES as A, CONSTANTS as C, RAM_ANCHOR } from './addresses.js';
 import { characterName } from './characters.js';
 import { SURROUNDS } from './court.js';

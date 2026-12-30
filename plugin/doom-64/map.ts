@@ -1,8 +1,8 @@
-import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import { itemAt, lineActions, ML_TWOSIDED, type Level, type Line, type Sector, type Vertex } from './level.js';
 import { MS_SECRET } from './addresses.js';
 import { keyPin, pickupPin, secretPins } from './pins.js';
-import { extent } from '@gameslate/sdk';
+import { extent } from '@mabelguide/sdk';
 
 /*
  * A Doom 64 level as the automap draws it (DOOM64-RE `am_main.c`, `AM_DrawLine`): walls, the lines

@@ -1,4 +1,4 @@
-import { guard, guardNotNull, type Condition, type ReferenceSection } from '@gameslate/sdk';
+import { guard, guardNotNull, type Condition, type ReferenceSection } from '@mabelguide/sdk';
 import { bossFlag, Q64_BOSSES, type Q64Boss } from './bosses.js';
 import { Q64_BACKSTORY, Q64_HOW_TO_PLAY, Q64_PEOPLE, Q64_STORY, type Q64StoryPart } from './manual-text.js';
 

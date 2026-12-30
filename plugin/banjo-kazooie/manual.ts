@@ -1,4 +1,4 @@
-import type { Condition, ReferenceEntry, ReferenceSection } from '@gameslate/sdk';
+import type { Condition, ReferenceEntry, ReferenceSection } from '@mabelguide/sdk';
 import { BK_BACKSTORY, BK_ENEMIES, BK_FORMS, BK_HOW_TO_PLAY, BK_MOVES, BK_PEOPLE, BK_STORY, type BkPerson, type BkStoryStage } from './manual-text.js';
 import { DOOR_OF_GRUNTY_OPEN, NOTE_DOORS, noteDoorFlag, WORLD_ENTRANCES, worldOpenFlag } from './progress.js';
 import { MOVES } from './source.js';

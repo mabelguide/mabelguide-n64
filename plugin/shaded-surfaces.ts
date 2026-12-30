@@ -3,7 +3,7 @@
  * with (HEIGHTS-06 to HEIGHTS-09): the ground and slopes shaded, walls as lines at the player's
  * height, and what covers the ground (water, lava) in its own colour with no ground under it.
  */
-import type { FloorplanDrawingOutput, FloorplanLayer } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer } from '@mabelguide/sdk';
 import { fanOf, heightsOf, looseSides, outlineLayers, type Polygon, type WallLine } from './shaded-ground.js';
 import { svgAt, type Projection, type Vec3 } from './topdown.js';
 

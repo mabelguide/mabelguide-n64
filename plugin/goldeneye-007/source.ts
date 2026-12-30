@@ -1,5 +1,5 @@
-import { guard, guardNotNull, type Bytes, type GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import { guard, guardNotNull, type Bytes, type GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { classifyChrs, readChrs, readPropRoom, type GeChr } from './chrs.js';
 import { DIFFICULTIES, HELD_ITEMS, STAGES } from './data.js';
@@ -21,7 +21,7 @@ import { isComplete } from '../leads.js';
 /*
  * GoldenEye 007, US (ROM header NGEE, version 0). The n64decomp/007 decompilation (commit c435646)
  * builds this ROM byte-identical (sha1 abe01e4a…); addresses, offsets and constants come from
- * tools/ge-addresses.json through `gameslate-plugin addresses` (C89 probe; sizeof(struct player)
+ * tools/ge-addresses.json through `mabel-plugin addresses` (C89 probe; sizeof(struct player)
  * checked at 0x2A80, the size init_player_data_ptrs allocates). Every offset read here was also
  * found in the compiled code (README). The probe needs -DAIPARSE (skips chrobjdata.h, whose
  * incomplete-type externs IDO accepts and clang refuses) and -DPLAYERFLAG=s32 (an undeclared

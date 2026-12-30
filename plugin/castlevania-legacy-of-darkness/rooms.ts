@@ -1,4 +1,4 @@
-import { append } from '@gameslate/sdk';
+import { append } from '@mabelguide/sdk';
 import { listTriangles, multiply, type Matrix, type Triangle } from './dlist.js';
 import { inflateRaw } from '../inflate.js';
 import type { Rom } from '../rom.js';

@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { AssetOutputSchema, LocationMetaSchema, selectMapLayer, worldToMapPoint, type LocationMapConfig } from '@gameslate/sdk';
+import { AssetOutputSchema, LocationMetaSchema, selectMapLayer, worldToMapPoint, type LocationMapConfig } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { OFFSETS as O, SIZES } from './addresses.js';
 import { q64Extractor } from './assets.js';

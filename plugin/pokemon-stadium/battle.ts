@@ -1,5 +1,5 @@
-import type { Bytes } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import type { Bytes } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { OFFSETS as O, SIZES as Z, SYMBOLS } from './addresses.js';
 
 /*

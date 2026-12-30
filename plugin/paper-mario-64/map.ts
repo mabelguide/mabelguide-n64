@@ -1,6 +1,6 @@
-import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import type { FloorTri, Pm64Room, Point2 } from './hit.js';
-import { extent } from '@gameslate/sdk';
+import { extent } from '@mabelguide/sdk';
 import { itemPins } from './pins.js';
 
 /*

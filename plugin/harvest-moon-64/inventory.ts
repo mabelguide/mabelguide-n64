@@ -1,4 +1,4 @@
-import type { CatalogueItem } from '@gameslate/sdk';
+import type { CatalogueItem } from '@mabelguide/sdk';
 import { HM64_HELD_ITEMS, HM64_KEY_ITEMS, HM64_TOOLS } from './items.js';
 import { rawKeyName } from '../table-key.js';
 

@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { evaluate, type Condition, type GameState } from '@gameslate/sdk';
+import { evaluate, type Condition, type GameState } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { ADDRESSES } from './addresses.js';
 import { COUNTED_ITEMS } from './checklists.js';

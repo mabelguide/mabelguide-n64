@@ -1,4 +1,4 @@
-import { evaluate } from '@gameslate/sdk';
+import { evaluate } from '@mabelguide/sdk';
 import { describe, expect, it, vi } from 'vitest';
 import { ADDRESSES as A, MAP_KIND, MAP_RECORD, OBJECT, OBJECT_TYPE, SAVE_SLOT } from './addresses.js';
 import { GOLD_BOMB_SET, GOLD_BOMBS_SET, TREASURE_SET, TREASURES_PLACED, TREASURES_SET } from './collectibles.js';

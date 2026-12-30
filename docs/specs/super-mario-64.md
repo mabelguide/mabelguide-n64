@@ -2,7 +2,7 @@
 
 - **SM64REF-01** Ref reads like the game's manual, after the pack's own star doors and in a
   manual's order: Backstory, The Story So Far, Characters, How to Play and Enemies, in our own
-  words from three sources or more (`gameslate-plugin overlap` passes on the text before it is
+  words from three sources or more (`mabel-plugin overlap` passes on the text before it is
   committed); each person, enemy and cap with a Where line and a one-line summary; Mario pictured
   with the HUD's own head from the player's ROM, and nobody else (the pack draws no character
   models). _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like the
@@ -24,4 +24,4 @@
   caps' slots do) or the game's end (who waits on the roof, where the princess is).
 - **SM64REF-06** Items says where Mario's cap is, from the file: with him, on the ground in a named
   level, or held by Klepto, Ukiki or a Mr. Blizzard in a named course; left out before a file is
-  chosen. The chat is told only while it is lost. _(gameslate-n64#3, item 10)_
+  chosen. The chat is told only while it is lost. _(mabelguide-n64#3, item 10)_

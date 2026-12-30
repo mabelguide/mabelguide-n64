@@ -1,10 +1,10 @@
 /*
  * The Ref manual's text (manual.ts wires when each entry shows), in our own words from the
- * sources the commit names, written from a list of facts three of them agree on; `gameslate-plugin
+ * sources the commit names, written from a list of facts three of them agree on; `mabel-plugin
  * overlap` finds no run of 6 or more words shared with them. Names of people, places, weapons and
  * gadgets only; no game text (no briefing, objective or watch line).
  */
-import type { ReferenceRow } from '@gameslate/sdk';
+import type { ReferenceRow } from '@mabelguide/sdk';
 import type { STAGES } from './data.js';
 
 /** A mission, by the pack's stage id. */

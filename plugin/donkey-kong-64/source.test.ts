@@ -4,7 +4,7 @@ import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.j
 import { getMap, getWorld, ID_ONLY_PLACES, ID_SLUG, LOADABLE_MAP_COUNT, MAP_COUNT, MAPS, PLACES, WORLDS } from './maps.js';
 import { dk64Pack, placeName } from './pack.js';
 import { console64 } from '../fake-console.js';
-import { Bytes } from '@gameslate/sdk';
+import { Bytes } from '@mabelguide/sdk';
 import { KEY_FLAGS, KONG_FLAGS, SAVE_ITEMS, SLOT_BUFFER_BYTES } from './save.js';
 
 const JAPES = 0;

@@ -1,5 +1,5 @@
-import type { EnemyActor } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import type { EnemyActor } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 
 /*
  * Who else is flying: gActors[60] and gBosses[4] (include/sf64context.h), read whole each poll and

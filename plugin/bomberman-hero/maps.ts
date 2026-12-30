@@ -1,4 +1,4 @@
-import { append } from '@gameslate/sdk';
+import { append } from '@mabelguide/sdk';
 import { ADDRESSES as A, DATA_RAM_END, DATA_RAM_START, DATA_RAM_TO_ROM, MAP_COUNT, MAP_FILES, MAP_KIND, MAP_RECORD, NO_LAYER, STRAY_LAYERS, type MapRecord } from './addresses.js';
 import { unpackLzss } from './lzss.js';
 import { modelTriangles, type Triangle } from './model.js';

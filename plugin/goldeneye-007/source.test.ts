@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { gePack } from './pack.js';
 import { OBJECT, PROPDEF_WORDS, RUNTIMEBITFLAG_REMOVE } from './pickups.js';
-import { getCounterView, layoutCounterIds } from '@gameslate/sdk';
+import { getCounterView, layoutCounterIds } from '@mabelguide/sdk';
 import {
     bestTimeCounters,
     completedFromTimes,

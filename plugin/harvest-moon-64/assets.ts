@@ -1,5 +1,5 @@
-import type { AssetList, AssetOutput, InputFile } from '@gameslate/sdk';
-import type { AssetExtractor } from '@gameslate/sdk/plugin';
+import type { AssetList, AssetOutput, InputFile } from '@mabelguide/sdk';
+import type { AssetExtractor } from '@mabelguide/sdk/plugin';
 import { HM64_PLAYABLE_MAPS, readMapGrid, readMapRomRanges } from './grid.js';
 import { gridToLocation } from './map.js';
 import { peekBuildId, readRom, type Rom } from '../rom.js';

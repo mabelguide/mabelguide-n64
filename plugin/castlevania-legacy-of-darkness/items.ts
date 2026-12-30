@@ -1,4 +1,4 @@
-import type { CatalogueItem } from '@gameslate/sdk';
+import type { CatalogueItem } from '@mabelguide/sdk';
 import { ADDRESSES as A } from './addresses.js';
 
 /*

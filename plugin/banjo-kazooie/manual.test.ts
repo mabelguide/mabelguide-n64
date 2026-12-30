@@ -5,14 +5,14 @@ import {
     spoilerView,
     type GameState,
     type ReferenceEntry,
-} from '@gameslate/sdk';
+} from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { BK_ENEMIES, BK_FORMS, BK_PEOPLE, type BkStoryStage } from './manual-text.js';
 import { BK_STORY_ORDER, BK_STORY_SECTION_ID, storyEntryId } from './manual.js';
 import { bkPack } from './pack.js';
 import { DOOR_OF_GRUNTY_OPEN, WORLD_ENTRANCES } from './progress.js';
 import { MOVES } from './source.js';
-import { spoilerProblems } from '@gameslate/sdk';
+import { spoilerProblems } from '@mabelguide/sdk';
 
 const cat = bkPack.catalogue;
 const section = (id: string) => {

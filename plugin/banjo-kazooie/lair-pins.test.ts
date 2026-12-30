@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { evaluate, type Condition, type GameState, type MapLandmark } from '@gameslate/sdk';
+import { evaluate, type Condition, type GameState, type MapLandmark } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { readRom } from '../rom.js';
 import { CONSTANTS as C } from './addresses.js';

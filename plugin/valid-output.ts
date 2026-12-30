@@ -1,4 +1,4 @@
-import { AssetOutputSchema, isValidAssetOutput, type AssetOutput } from '@gameslate/sdk';
+import { AssetOutputSchema, isValidAssetOutput, type AssetOutput } from '@mabelguide/sdk';
 
 /* a stand-in for the binary reference the sandbox puts where an image's bytes were */
 const BINARY_REF = 0;

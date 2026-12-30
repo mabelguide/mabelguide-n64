@@ -1,4 +1,4 @@
-import { evaluate, type GameState } from '@gameslate/sdk';
+import { evaluate, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CELL_LEVELS, MISSIONS, TASKS_PER_LEVEL } from './missions.js';
 

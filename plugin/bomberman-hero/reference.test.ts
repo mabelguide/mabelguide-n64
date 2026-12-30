@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { ReferenceSectionSchema } from '@gameslate/sdk';
+import { ReferenceSectionSchema } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { ADDRESSES as A, CODE_RAM_TO_ROM, DATA_RAM_TO_ROM, PICKUP_CODE } from './addresses.js';
 import { decodeItype, itypeName } from '../mips.js';

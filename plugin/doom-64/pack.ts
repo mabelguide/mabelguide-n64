@@ -1,5 +1,5 @@
 import { mix, n64Theme } from '../n64-theme.js';
-import type { CatalogueItem, GamePack, GameState } from '@gameslate/sdk';
+import type { CatalogueItem, GamePack, GameState } from '@mabelguide/sdk';
 import { D64_CHECKLISTS } from './checklists.js';
 import { PIN_CATEGORIES } from './pin-categories.js';
 import { isSecretMap, mapId, mapNumber, MAPS, PLACES } from './places.js';
@@ -10,7 +10,7 @@ import { D64_ICON_SPRITES, type D64IconId } from './sprite.js';
 import { rawKeyName, rawValueOf } from '../table-key.js';
 
 /*
- * What Doom 64 means to GameSlate: the level and skill, the status bar, the keys and weapons held,
+ * What Doom 64 means to Mabel: the level and skill, the status bar, the keys and weapons held,
  * the level's kills, items and secrets as shares of its totals (source.ts), and the map's pins
  * (pins.ts). Every condition names an id this file declares.
  */

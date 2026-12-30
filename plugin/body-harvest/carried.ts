@@ -1,4 +1,4 @@
-import type { Bytes, CatalogueItem, CatalogueSlot } from '@gameslate/sdk';
+import type { Bytes, CatalogueItem, CatalogueSlot } from '@mabelguide/sdk';
 import type { LevelId } from './places.js';
 
 /*

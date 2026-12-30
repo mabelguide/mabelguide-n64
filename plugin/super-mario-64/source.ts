@@ -1,6 +1,6 @@
 /*! Derived from n64decomp/sm64 (CC0 1.0, n64decomp contributors) */
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { actorsOf, BEHAVIOUR_SEGMENT, checkBehaviourBase, placesMario, type Sm64Object } from './actors.js';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { CASTLE_PLACES, DONT_RESPAWN_MASK, recordsTaken, roomOf, takenFlag } from './levels.js';
@@ -10,7 +10,7 @@ import { cannonFlag, CASTLE_STARS, castleStarFlag, courseByNum, SM64_COURSES, st
 /*
  * Super Mario 64, US (ROM header NSME, version 0). The n64decomp/sm64 decomp builds this ROM
  * (`make VERSION=us COMPARE=1`, sha1 9bef1128…); every address, offset and constant comes from
- * tools/sm64-addresses.json through `gameslate-plugin addresses`, run on that build's linker map.
+ * tools/sm64-addresses.json through `mabel-plugin addresses`, run on that build's linker map.
  *
  * - In a level: gMarioObject is set. clear_objects() clears it whenever a level's pool is made or
  *   freed (level_script.c), and the title and file select spawn no Mario, so null means a menu,

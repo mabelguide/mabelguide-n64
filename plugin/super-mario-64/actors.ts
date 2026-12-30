@@ -1,4 +1,4 @@
-import type { EnemyActor, NpcActor } from '@gameslate/sdk';
+import type { EnemyActor, NpcActor } from '@mabelguide/sdk';
 import { CONSTANTS as C, SYMBOLS as S } from './addresses.js';
 
 /*

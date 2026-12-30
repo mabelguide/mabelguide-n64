@@ -1,5 +1,5 @@
-import type { AssetList, AssetOutput, InputFile } from '@gameslate/sdk';
-import type { AssetExtractor } from '@gameslate/sdk/plugin';
+import type { AssetList, AssetOutput, InputFile } from '@mabelguide/sdk';
+import type { AssetExtractor } from '@mabelguide/sdk/plugin';
 import { peekBuildId, readRom, type Rom } from '../rom.js';
 import { SSB_LOCATION_SPECS } from './data.js';
 import { ssbLocationToAssets } from './map.js';

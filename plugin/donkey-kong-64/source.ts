@@ -1,5 +1,5 @@
-import type { Bytes, GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { Bytes, GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { dk64Actors, readActorSlots, type Dk64ActorSlot } from './actors.js';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { getMap, getWorld, ID_ONLY_PLACES, LOBBY_MAPS, TEST_MAP, WORLD_ISLES, type DkWorld } from './maps.js';
@@ -9,7 +9,7 @@ import { FILE_FLAG_SET, fileFlags, fileSlot, levelCounters, saveProgress, SLOT_B
 /*
  * Donkey Kong 64, US (ROM header NDOE, version 0). The Unstripped/decomp_dk64 decompilation builds
  * this ROM byte for byte; addresses, offsets, sizes and the map and kong ids come from
- * tools/dk64-addresses.json through `gameslate-plugin addresses`.
+ * tools/dk64-addresses.json through `mabel-plugin addresses`.
  */
 
 export const GAME_ID = 'donkey-kong-64';

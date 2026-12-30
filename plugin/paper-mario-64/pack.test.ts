@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { checkCatalogue, evaluate, type GameState } from '@gameslate/sdk';
+import { checkCatalogue, evaluate, type GameState } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { describe, expect, it } from 'vitest';
 import { pm64Pack } from './pack.js';

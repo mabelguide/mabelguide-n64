@@ -1,4 +1,4 @@
-import type { CatalogueChip, CatalogueMission, Condition, ReferenceSection } from '@gameslate/sdk';
+import type { CatalogueChip, CatalogueMission, Condition, ReferenceSection } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { getMap } from './maps.js';
 import { BANANA_LEVELS, FILE_FLAG_SET, fileFlagBit, KEY_FLAGS, KONGS, LEVELS, SAVE_ITEMS } from './save.js';

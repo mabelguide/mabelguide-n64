@@ -1,7 +1,7 @@
 # Super Smash Bros.
 
 - **SSBREF-01** Ref reads like the game's manual, in a manual's order: Backstory, Fighters and
-  How to Play, in our own words from sources that agree (`gameslate-plugin overlap` passes on
+  How to Play, in our own words from sources that agree (`mabel-plugin overlap` passes on
   the text before it is committed); each fighter titled "Name, the description", with a line on
   the games they come from and how they fight, and their three special moves (B, up + B,
   down + B). _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like the

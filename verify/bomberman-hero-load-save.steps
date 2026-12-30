@@ -1,6 +1,6 @@
 # Bomberman Hero (U) (NBDE.0): power-on to the Score pages of save file 1: planet 1's, then
 # planet 2's. Proven 2026-12-07 on BizHawk 2.9.1 (run 5,
-# `gameslate drive attract <rom> 7800 --every 60 --save <file>.eep --steps-file <this>`).
+# `mabel drive attract <rom> 7800 --every 60 --save <file>.eep --steps-file <this>`).
 # The save: a 512-byte EEPROM shared on GameFAQs (1148), kept outside the repo.
 # The file screen reads only the stick: DPad D was ignored twice, Stick Down moved.
 wait 4560f

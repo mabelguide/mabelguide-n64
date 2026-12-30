@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack, GameState } from '@gameslate/sdk';
+import type { GamePack, GameState } from '@mabelguide/sdk';
 import { CELLS_CHECKLIST, SSV_CHECKLISTS } from './checklists.js';
 import { cellsSet, OPEN_SET, PROGRESS_SET, tasksSet } from './flag-sets.js';
 import { LEVELS, PLACES } from './levels.js';
@@ -9,7 +9,7 @@ import { PIN_CATEGORIES } from './pin-categories.js';
 import { ENERGY_MAX, GAME_ID, SUIT_PIECES } from './source.js';
 
 /*
- * What Space Station Silicon Valley means to GameSlate: the level, the score, how many levels are
+ * What Space Station Silicon Valley means to Mabel: the level, the score, how many levels are
  * open and the power cells still out in the level (source.ts, flag-sets.ts). Every condition names an id this file declares.
  */
 

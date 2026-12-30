@@ -1,4 +1,4 @@
-import type { CatalogueCounter, CatalogueMission } from '@gameslate/sdk';
+import type { CatalogueCounter, CatalogueMission } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { FIGHTER_SLUGS, FIGHTERS } from './data.js';
 import { fighterReveal } from './manual.js';

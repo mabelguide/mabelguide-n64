@@ -1,5 +1,5 @@
 import type { Rom } from '../rom.js';
-import type { Condition, MapLandmark } from '@gameslate/sdk';
+import type { Condition, MapLandmark } from '@mabelguide/sdk';
 import { categoryOf, eventFlagBit, GONE_ONCE_FLAGGED, hiddenWhenOf, ITEM_KINDS, notesOf, PICKUPS } from './pins.js';
 import { overlayOffset, readMapOverlay, viewOf, type SpawnEntry } from './rooms.js';
 

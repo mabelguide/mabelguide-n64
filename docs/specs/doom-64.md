@@ -1,7 +1,7 @@
 # Doom 64
 
 - **D64REF-01** Ref reads like the game's manual, after the pack's own Levels: Backstory, then
-  How to Play, in our own words from sources that agree (`gameslate-plugin overlap` passes on
+  How to Play, in our own words from sources that agree (`mabel-plugin overlap` passes on
   the text before it is committed); each entry draws more than its title, and its summary is one
   short line. _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like
   the manuals that used to come with some games"; the lead's brief, 2026-12-23)_
@@ -31,12 +31,12 @@
   chips, describeState, the asset build's labels, the plugin manifest's entry, the map's pins),
   but the registry's place names and a built level's own place name, which the app draws only for the player's own place and counts
   as unseen elsewhere (SPOILERS-07). The README's Limitations say a secret level's row closes
-  again on leaving it, and why. _(gameslate-n64#2, 2026-12-23)_
+  again on leaving it, and why. _(mabelguide-n64#2, 2026-12-23)_
 - **D64ITEMS-01** Items and Secrets this level, on Items, each open a list of the level's own:
   every thing the game counts as an item, every secret sector and every thing whose pickup counts
   as a secret, on the skill being played, ticked by what ticks its pin and in the list only in its
   level. A secret's row never says what it holds. Built from the player's ROM. Kills opens none:
-  the monsters alive are the Map's dots. _(design rule 12; gameslate-n64#3, 2026-12-23)_
+  the monsters alive are the Map's dots. _(design rule 12; mabelguide-n64#3, 2026-12-23)_
 - **D64FIGHT-01** Each live monster on the Map has the health it has left and what its kind begins
   with, from the game's own table, so the Map draws a bar under a hurt one. A dead one is off the Map.
   A read that fails gives no sample. _(the maintainer, 2026-12-24, asked of every game: health bars

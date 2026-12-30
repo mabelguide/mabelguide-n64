@@ -1,5 +1,5 @@
 /*! Derived from Unstripped/decomp_dk64 (CC0 1.0, its contributors); see THIRD_PARTY_NOTICES.md */
-import type { CollectibleEntry, CollectibleSet } from '@gameslate/sdk';
+import type { CollectibleEntry, CollectibleSet } from '@mabelguide/sdk';
 import { MAP_HOLDINGS, type GoldenHow, type GoldenKong, type MapHoldings } from './collectible-places.js';
 import type { Dk64IconId } from './hud-icons.js';
 import { goldenChecklist, held, heldFlag, levelReveal } from './levels.js';

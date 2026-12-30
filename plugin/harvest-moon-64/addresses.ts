@@ -1,10 +1,10 @@
 /*
  * Addresses from the hm64 decompilation (commit 9824b88), by
- * gameslate-plugin addresses hm64-addresses.json:
+ * mabel-plugin addresses hm64-addresses.json:
  * - symbols from config/us/symbol_addrs.txt;
  * - offsets, sizes and constants from a probe of common.h, mainLoop.h, system/entity.h, game/player.h, game/items.h, game/gameStatus.h, game/npc.h, game/cutscenes.h, game/time.h, game/weather.h, assetIndices/cutscenes.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -D_LANGUAGE_C -DF3DEX_GBI_2 -D_MIPS_SZLONG=32 -DVERSION_US -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

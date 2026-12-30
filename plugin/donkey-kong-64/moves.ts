@@ -1,5 +1,5 @@
 /*! Derived from Unstripped/decomp_dk64 (CC0 1.0, its contributors); see THIRD_PARTY_NOTICES.md */
-import type { CatalogueItem } from '@gameslate/sdk';
+import type { CatalogueItem } from '@mabelguide/sdk';
 import { kongFreed } from './manual.js';
 import { KONGS } from './save.js';
 

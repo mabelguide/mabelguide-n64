@@ -2,7 +2,7 @@
 
 - **BKREF-01** Ref reads like the game's manual, after the pack's own honeycomb page and in a
   manual's order: Backstory, The Story So Far, Characters, How to Play and Enemies, in our own
-  words from three sources or more (`gameslate-plugin overlap` passes on the text before it is
+  words from three sources or more (`mabel-plugin overlap` passes on the text before it is
   committed); each person, enemy and Mumbo spell with a Where line and a
   one-line summary; Banjo and the Jinjos pictured with the HUD's own sprites from the player's ROM.
   _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like the manuals

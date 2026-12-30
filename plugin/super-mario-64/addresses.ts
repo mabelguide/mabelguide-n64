@@ -1,11 +1,11 @@
 /*
  * Addresses from the sm64 decompilation (commit 9921382), by
- * gameslate-plugin addresses sm64-addresses.json:
+ * mabel-plugin addresses sm64-addresses.json:
  * - symbols from build/us/sm64.us.map, build/us/bin/segment2.elf.map;
  * - offsets, sizes and constants from a probe of ultra64.h, types.h, sm64.h, course_table.h, game/area.h, game/level_update.h, game/save_file.h, game/camera.h, level_table.h, object_fields.h, object_constants.h, game/object_list_processor.h, game/memory.h, macro_presets.h, dialog_ids.h,
  *   with struct KoopaTheQuickProperties lifted from src/game/behaviors/koopa.inc.c,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -D_LANGUAGE_C -D_MIPS_SZLONG=32 -DVERSION_US=1 -DF3D_OLD=1 -D_FINALROM=1 -DTARGET_N64=1 -DNON_MATCHING=1 -DAVOID_UB=1 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

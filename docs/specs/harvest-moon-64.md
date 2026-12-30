@@ -2,7 +2,7 @@
 
 - **HM64REF-01** Ref reads like the game's manual, in a manual's order: Backstory, The Story So
   Far, People and How to Play, in our own words from sources that agree
-  (`gameslate-plugin overlap` passes on the text before it is committed); each person titled
+  (`mabel-plugin overlap` passes on the text before it is committed); each person titled
   "Name, the description", by the name the map's dots give them, with a Where line and a one-line
   summary. The People lead with the five bachelorettes, which the old Bachelorettes section
   listed by name alone.

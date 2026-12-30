@@ -1,4 +1,4 @@
-import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import { goneBit, goneSet, type YsCourseSpec } from './courses.js';
 import type { YsRoom, YsTileKind } from './level.js';
 import type { Vec3 } from '../topdown.js';

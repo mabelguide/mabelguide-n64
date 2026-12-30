@@ -1,6 +1,6 @@
 /*! Derived from Unstripped/decomp_dk64 (CC0 1.0, its contributors), with actor names from Isotarge/ScriptHawk (MIT, Copyright (c) 2022 Isaac Miell); see THIRD_PARTY_NOTICES.md */
-import type { Bytes, EnemyActor, NpcActor } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import type { Bytes, EnemyActor, NpcActor } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { OFFSETS as O, SYMBOLS as S } from './addresses.js';
 
 /*

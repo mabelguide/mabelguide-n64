@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { Bytes, createEvaluationContext, layoutSlotViews, type GameState } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { Bytes, createEvaluationContext, layoutSlotViews, type GameState } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { describe, expect, it } from 'vitest';
 import { ALIEN_WEAPONS, CARRIED_GRID_SLOTS, CARRIED_ITEMS, CARRIED_NAMES, carriedItemIn, readCarried } from './carried.js';
 import { bodyHarvestPack } from './pack.js';
@@ -116,7 +116,7 @@ describe("Body Harvest's carried list", () => {
 });
 
 /*
- * Against a TAS replay's snapshots, when given: BH_SNAPSHOTS=<a `gameslate drive tas` folder of
+ * Against a TAS replay's snapshots, when given: BH_SNAPSHOTS=<a `mabel drive tas` folder of
  * WMJ's level-1 movie>. Nothing from it is committed. The README's Verification has what each
  * snapshot's screen showed; this pins that the pack reads only what the HUD showed there.
  */

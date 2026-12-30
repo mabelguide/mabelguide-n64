@@ -3,7 +3,7 @@ import { CONSTANTS as C } from './addresses.ts';
 /*
  * Banjo-Kazooie's places, by map id (gsworld_getMap: sGsWorldData.map). Each map's level is the
  * one the decomp's map table gives it (sGcSectionMapInfoList, gc/section.c: map_getLevel), and every
- * id is its enums.h value through `gameslate-plugin addresses`; nothing here is read from the ROM.
+ * id is its enums.h value through `mabel-plugin addresses`; nothing here is read from the ROM.
  * The test maps the game never loads (MAP_*_STUB_*) are left out. Names are written for players:
  * the table's own names are the developers'.
  */

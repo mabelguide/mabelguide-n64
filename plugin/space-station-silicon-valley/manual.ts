@@ -1,5 +1,5 @@
 import { manualEntry } from '../manual-entry.js';
-import { guardNotNull, type Condition, type ReferenceSection } from '@gameslate/sdk';
+import { guardNotNull, type Condition, type ReferenceSection } from '@mabelguide/sdk';
 import { SSV_BACKSTORY, SSV_CREATURES, SSV_HOW_TO_PLAY, SSV_PEOPLE, SSV_STORY, type SsvRegion, type SsvStoryPart } from './manual-text.js';
 import { levelOpen, PROGRESS_COMPLETED } from './missions.js';
 import { progressBit } from './flag-sets.js';

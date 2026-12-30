@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { Bytes, evaluate } from '@gameslate/sdk';
+import { Bytes, evaluate } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SIZES as Z, SYMBOLS } from './addresses.js';
 import { BATTLE_FRAGMENT_ID, partyMemberAt, pokemonFromBytes, readBattle, setupDone } from './battle.js';
@@ -234,12 +234,12 @@ describe("Pokémon Stadium's battles", () => {
 
 /*
  * Against BizHawk snapshots of the US ROM (nothing from them is committed):
- * PKS_TAS_SNAPSHOTS=<`gameslate drive tas` folder of TASVideos' 5014S, interpreter + GLideN64>,
- * PKS_ATTRACT_SNAPSHOTS=<`gameslate drive attract <rom> 9000 --every 300 --watch
+ * PKS_TAS_SNAPSHOTS=<`mabel drive tas` folder of TASVideos' 5014S, interpreter + GLideN64>,
+ * PKS_ATTRACT_SNAPSHOTS=<`mabel drive attract <rom> 9000 --every 300 --watch
  * 0x800a5a88:4,0x80075668:4 --video angrylion` folder>.
- * And RetroArch snapshots (mupen64plus-next): PKS_RA_TAS_SNAPSHOTS=<`gameslate drive tas <5014S .bk2>
+ * And RetroArch snapshots (mupen64plus-next): PKS_RA_TAS_SNAPSHOTS=<`mabel drive tas <5014S .bk2>
  * <rom> 2358,2400,3000,6000,7500,9000,13500,26500,27500,45000,58000,62000,68000,74000 --retroarch <exe>
- * --core <mupen64plus_next>` folder>, PKS_RA_ATTRACT_SNAPSHOTS=<`gameslate drive attract <rom> 12000
+ * --core <mupen64plus_next>` folder>, PKS_RA_ATTRACT_SNAPSHOTS=<`mabel drive attract <rom> 12000
  * --every 300 --retroarch <exe> --core <mupen64plus_next>` folder>, PKS_RA_TAS_LATE_SNAPSHOTS=<the
  * same replay of a 5014S copy with its five frames of opposing C buttons (74663-74665, 75023-75024)
  * released, which the RetroArch replay can't send, at 78000,83357,84000,122000,124000,126000,130000,217800,240000>.

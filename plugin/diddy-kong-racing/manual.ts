@@ -1,4 +1,4 @@
-import type { Condition, ReferenceSection } from '@gameslate/sdk';
+import type { Condition, ReferenceSection } from '@mabelguide/sdk';
 import { DKR_BACKSTORY, DKR_HOW_TO_PLAY, DKR_PEOPLE, DKR_STORY, type DkrStoryPart } from './manual-text.js';
 import { AMULET_PIECES, bossFlag, FIRST_PLACE, raceFlag, rematchFlag, silverFlag, trophyCounter } from './source.js';
 import { DKR_RACES, DOOR_WORLDS, type DkrWorld } from './tracks.js';

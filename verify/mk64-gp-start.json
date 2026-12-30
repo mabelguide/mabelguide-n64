@@ -1,6 +1,6 @@
 {
   "game": "mario-kart-64",
-  "gameslate": "${GAMESLATE}",
+  "mabel": "${MABEL}",
   "emulator": {
     "command": [
       "${GOPHER64}",

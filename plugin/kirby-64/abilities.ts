@@ -9,7 +9,7 @@
  * 2 Stone (26440), 3 Ice (219434), 4 Needle (168342), 5 Bomb (99787) and 6 Spark (203408), which
  * leaves 7 for Cutter.
  *
- * The one-line notes are written for GameSlate from how each power plays, not copied from a guide.
+ * The one-line notes are written for Mabel from how each power plays, not copied from a guide.
  */
 
 export const BASES = ['Burning', 'Stone', 'Ice', 'Needle', 'Bomb', 'Spark', 'Cutter'] as const;

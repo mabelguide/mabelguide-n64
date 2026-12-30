@@ -1,10 +1,10 @@
 /*
  * Addresses from the goldeneye decompilation (commit c435646), by
- * gameslate-plugin addresses ge-addresses.json:
+ * mabel-plugin addresses ge-addresses.json:
  * - symbols from build/u/ge007.u.map;
  * - offsets, sizes and constants from a probe of <ultra64.h>, bondconstants.h, bondtypes.h, game/bondview.h, game/gun.h, game/file.h, game/bg.h, game/ob.h,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -std=gnu89 -funsigned-char -D_LANGUAGE_C -DLANGUAGE_C -D_MIPS_SZINT=32 -D_MIPS_SZLONG=32 -D_MIPS_SZPTR=32 -DTARGET_N64 -DVERSION_US -DLANG_US -DREFRESH_NTSC -DLEFTOVERDEBUG -DLEFTOVERSPECTRUM -DBUGFIX_R0 -DBYTEMATCH -DAIPARSE -DPLAYERFLAG=s32 -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {

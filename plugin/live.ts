@@ -1,4 +1,4 @@
-import type { PluginModule } from '@gameslate/sdk/plugin';
+import type { PluginModule } from '@mabelguide/sdk/plugin';
 import { dm64Pack } from './dr-mario-64/pack.js';
 import { dm64Source } from './dr-mario-64/source.js';
 import { fzxSource } from './f-zero-x/source.js';

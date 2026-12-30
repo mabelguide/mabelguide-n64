@@ -1,6 +1,6 @@
 /*! Derived from sholdee/conker-decomp (MIT, Copyright (c) 2026 sholdee); see THIRD_PARTY_NOTICES.md */
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { chapterProgress, isDone, SEEN_TEXT_BYTES, SEEN_TEXT_FLAG_SET, TASK_BYTES, TASKS_FLAG_SET, type SaveBits } from './chapters.js';
 

@@ -1,4 +1,4 @@
-import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark, MapLayer } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark, MapLayer } from '@mabelguide/sdk';
 import { CONSTANTS as C } from './addresses.js';
 import { UNDRAWN_KIND, type Hole, type HoleTriangle, type Vec3 } from './hole.js';
 import { padWithCorners } from '../topdown.js';

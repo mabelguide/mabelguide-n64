@@ -1,4 +1,4 @@
-import type { CollectibleSet } from '@gameslate/sdk';
+import type { CollectibleSet } from '@mabelguide/sdk';
 import { COURSES, CUPS, RACES_PER_CUP } from './data.js';
 import { hasRecordFlag, RECORDS_SET } from './records.js';
 

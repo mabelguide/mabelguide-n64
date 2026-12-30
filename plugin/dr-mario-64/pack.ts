@@ -1,9 +1,9 @@
 import { n64Theme } from '../n64-theme.js';
-import type { GamePack } from '@gameslate/sdk';
+import type { GamePack } from '@mabelguide/sdk';
 import { GAME_ID, RIVALS, RULES, SPEEDS } from './source.js';
 
 /*
- * What Dr. Mario 64 means to GameSlate: the bottle being played (score, viruses left, virus level,
+ * What Dr. Mario 64 means to Mabel: the bottle being played (score, viruses left, virus level,
  * speed), the player mode and rules, and a reference to the rules. Every condition names an id
  * this file declares.
  */

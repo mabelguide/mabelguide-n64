@@ -1,6 +1,6 @@
 import fs from 'node:fs';
-import { evaluate } from '@gameslate/sdk';
-import type { GameMemory } from '@gameslate/sdk/plugin';
+import { evaluate } from '@mabelguide/sdk';
+import type { GameMemory } from '@mabelguide/sdk/plugin';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { geExtractor } from './assets.js';

@@ -1,4 +1,4 @@
-import type { AssetOutput } from '@gameslate/sdk';
+import type { AssetOutput } from '@mabelguide/sdk';
 
 /*
  * The N64's texture formats, decoded to 8-bit RGBA for the app's icons. The pictures come from the

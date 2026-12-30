@@ -1,10 +1,10 @@
-import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@gameslate/sdk';
+import type { FloorplanDrawingOutput, FloorplanLayer, LocalManifest, MapLandmark } from '@mabelguide/sdk';
 import { PLATFORMS_FIRST, type SsbLocationSpec } from './data.js';
 import { GRKIND_RACE_TO_FINISH, type SsbStageRoom, type SsbSegment } from './stage.js';
 
 /*
  * 2D stage floorplan generator for Super Smash Bros. (`NALE.0`):
- * - Projects Smash 2D `(x, y)` (`+Y` up) to GameSlate world `[x, y, -y]` so higher platforms sit
+ * - Projects Smash 2D `(x, y)` (`+Y` up) to Mabel world `[x, y, -y]` so higher platforms sit
  *   higher on screen (`v = world.z * scale + dz = -y * scale + dz`).
  * - Renders camera arena mat + reference grid, clipped true-scale KO blast-zone border, stitched
  *   solid terrain bodies + structural floor slabs, walkable cyan floor caps, amber pass-through

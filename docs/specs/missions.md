@@ -1,6 +1,6 @@
 # Missions
 
-The core says how Missions looks (`gameslate/docs/specs/missions.md`); these are what these games'
+The core says how Missions looks (`mabel/docs/specs/missions.md`); these are what these games'
 missions say.
 
 - **SECTIONS-01** No section's missions all repeat one sentence: a rule true of the whole section

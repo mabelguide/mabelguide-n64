@@ -1,10 +1,10 @@
 /*
  * The Ref manual's text (manual.ts wires when each part of the story shows), in our own words,
  * written from a list of facts two or more of the sources the commit names agree on;
- * `gameslate-plugin overlap` finds no run of 6 or more words shared with them. Names of people,
+ * `mabel-plugin overlap` finds no run of 6 or more words shared with them. Names of people,
  * craft and places only; no game text (no line of radio chatter, no briefing, no booklet sentence).
  */
-import type { ReferenceRow } from '@gameslate/sdk';
+import type { ReferenceRow } from '@mabelguide/sdk';
 import type { SaveSlotId } from './data.js';
 
 /** A part of The Story So Far: the start, a planet cleared on the way from Corneria, and Venom ahead. */

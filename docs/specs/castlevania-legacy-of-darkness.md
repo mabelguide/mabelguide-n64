@@ -2,7 +2,7 @@
 
 - **CVLODREF-01** Ref reads like the game's manual, after the pack's own Stages and in a
   manual's order: Backstory, People and How to Play, in our own words from sources that agree
-  (`gameslate-plugin overlap` passes on the text before it is committed); each person titled
+  (`mabel-plugin overlap` passes on the text before it is committed); each person titled
   "Name, the description", with a Where line and a one-line summary. No story so far: the pack
   reads no stage cleared, boss beaten or character unlocked.
   _(the maintainer's Ref trial, 2026-12-21: "think of [the Ref page] a little like the manuals

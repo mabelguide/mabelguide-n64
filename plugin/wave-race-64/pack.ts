@@ -1,12 +1,12 @@
 import { n64Theme } from '../n64-theme.js';
 import { findHeldName, keyedIdName } from '../table-key.js';
-import { formatDuration, type CatalogueMission, type GamePack } from '@gameslate/sdk';
+import { formatDuration, type CatalogueMission, type GamePack } from '@mabelguide/sdk';
 import { PIN_CATEGORIES } from './pin-categories.js';
 import { GAME_ID } from './source.js';
 import { COURSES, DIFFICULTIES, MODES, RIDERS } from './data.js';
 
 /*
- * What Wave Race 64 means to GameSlate: the rider, place, lap and race clock while racing, the
+ * What Wave Race 64 means to Mabel: the rider, place, lap and race clock while racing, the
  * Championship won on each difficulty (the save's flags byte, source.ts) as missions, and a
  * reference to the courses, modes and difficulties.
  */

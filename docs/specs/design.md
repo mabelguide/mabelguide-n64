@@ -1,6 +1,6 @@
 # Design rules
 
-How these games' entries read under the app's design rules (`gameslate/docs/game-skins.md`, design
+How these games' entries read under the app's design rules (`mabel/docs/game-skins.md`, design
 rules 1-11), from the design audit of 2026-12-16. _(the maintainer, 2026-12-16: "just go address
 all comments")_
 

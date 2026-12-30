@@ -1,5 +1,5 @@
-import type { EnemyActor, GameState, NpcActor } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { EnemyActor, GameState, NpcActor } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './addresses.js';
 import { BOSSES_BEATEN, bossFlag, Q64_BOSSES } from './bosses.js';
 import { EMPTY_SLOT, pouchCounts, pouchItemId } from './items.js';
@@ -8,7 +8,7 @@ import { Q64_MAPS } from './maps.js';
 /*
  * Quest 64, US (ROM header NETE, version 0). The Rainchus/Quest64-Decomp decompilation builds this
  * ROM (sha1 91b96e93…); addresses, offsets and the player struct's size (0x4C) come from
- * tools/q64-addresses.json through `gameslate-plugin addresses`, map names from
+ * tools/q64-addresses.json through `mabel-plugin addresses`, map names from
  * tools/gen-q64-maps.mjs. Checked live on 2026-11-30 against the status screen (README).
  */
 

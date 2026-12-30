@@ -1,4 +1,4 @@
-import { decodeHeights, type FloorplanDrawingOutput, type FloorplanLayer } from '@gameslate/sdk';
+import { decodeHeights, type FloorplanDrawingOutput, type FloorplanLayer } from '@mabelguide/sdk';
 
 /** For the tests: the layers of a shaded map that a device that can't shade draws over the rest (HEIGHTS-09). */
 export const flatLayers = (drawing: Pick<FloorplanDrawingOutput, 'layers'>): FloorplanLayer[] => drawing.layers.filter(l => l.ground ?? l.walls);

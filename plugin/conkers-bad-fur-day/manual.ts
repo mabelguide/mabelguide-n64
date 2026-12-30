@@ -1,4 +1,4 @@
-import type { ReferenceEntry, ReferenceSection } from '@gameslate/sdk';
+import type { ReferenceEntry, ReferenceSection } from '@mabelguide/sdk';
 import { chapterReveal, PLAY_ORDER, type ChapterSlug } from './chapters.js';
 import { CONKER_BACKSTORY, CONKER_HOW_TO_PLAY, CONKER_PEOPLE, CONKER_STORY, type ConkerPerson } from './manual-text.js';
 

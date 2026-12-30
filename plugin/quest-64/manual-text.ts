@@ -1,10 +1,10 @@
 /*
  * The Ref manual's text (manual.ts wires when each entry shows), in our own words, written from a
- * list of facts two or more of the sources the commit names agree on; `gameslate-plugin overlap`
+ * list of facts two or more of the sources the commit names agree on; `mabel-plugin overlap`
  * finds no run of 6 or more words shared with them. Names of people, places and items only; no
  * game text (no line of dialogue, no booklet sentence).
  */
-import type { ReferenceRow } from '@gameslate/sdk';
+import type { ReferenceRow } from '@mabelguide/sdk';
 
 /** A part of the story: the start, or the road to a boss (manual.ts PART_BOSS), then what follows the castle. */
 export type Q64StoryPart = 'start' | 'connor' | 'windward' | 'lake' | 'tunnel' | 'boil-hole' | 'castle' | 'throne' | 'beyond';

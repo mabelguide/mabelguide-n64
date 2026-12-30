@@ -3,7 +3,7 @@ import { CONSTANTS as C } from './addresses.ts';
 /*
  * Diddy Kong Racing's places, by map id (the level header table's index: gMapId, and the index
  * into Settings.courseFlagsPtr). Each id is the decomp's ASSET_LEVEL_* enum value (asset_enums.h,
- * through `gameslate-plugin addresses`); nothing here is read from the ROM. Each place's world is
+ * through `mabel-plugin addresses`); nothing here is read from the ROM. Each place's world is
  * the one the game's hubs put it in, as the decomp's extracted level headers record it (the
  * bosses Bluey in Snowflake Mountain and Bubbler in Sherbet Island included). Names are the
  * tracks' own titles.

@@ -1,5 +1,5 @@
-import type { GameState } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { isComplete, raNote, readField, symbol, type Field } from '../leads.js';
 import { withBossBar } from './boss-bar.js';
 import { classifyActors, readActors, type RawActor } from './actors.js';

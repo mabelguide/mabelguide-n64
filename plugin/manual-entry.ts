@@ -1,4 +1,4 @@
-import type { Condition, ReferenceEntry, ReferenceRow } from '@gameslate/sdk';
+import type { Condition, ReferenceEntry, ReferenceRow } from '@mabelguide/sdk';
 
 /*
  * One Ref manual entry's text (a game's manual-text.ts) and its mapping to the sdk's

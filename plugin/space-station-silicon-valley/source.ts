@@ -1,5 +1,5 @@
-import type { GameState, NpcActor, Position3D } from '@gameslate/sdk';
-import type { GameMemory, GamePlugin } from '@gameslate/sdk/plugin';
+import type { GameState, NpcActor, Position3D } from '@mabelguide/sdk';
+import type { GameMemory, GamePlugin } from '@mabelguide/sdk/plugin';
 import { ADDRESSES as A, LEVELS_OPEN_BYTES } from './addresses.js';
 import { ANIMALS } from './animals.js';
 import { CONSTANTS as C, OFFSETS as O, SIZES, SYMBOLS as S } from './decomp.js';

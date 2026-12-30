@@ -1,4 +1,4 @@
-import { Bytes, evaluate, findCounterChecklist, progressCountProblems, type CollectibleEntry } from '@gameslate/sdk';
+import { Bytes, evaluate, findCounterChecklist, progressCountProblems, type CollectibleEntry } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { CONSTANTS as C } from './addresses.js';
 import { DK64_CHECKLISTS } from './checklists.js';

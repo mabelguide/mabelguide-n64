@@ -1,4 +1,4 @@
-import type { CollectibleEntry, CollectibleSet, Condition, MapLandmark } from '@gameslate/sdk';
+import type { CollectibleEntry, CollectibleSet, Condition, MapLandmark } from '@mabelguide/sdk';
 import type { Level, Thing } from './level.js';
 import { keyPin, MTF_SECRET, pickupPin, secretPins } from './pins.js';
 

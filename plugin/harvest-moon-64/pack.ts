@@ -1,5 +1,5 @@
 import { n64Theme } from '../n64-theme.js';
-import { evaluate, type GamePack } from '@gameslate/sdk';
+import { evaluate, type GamePack } from '@mabelguide/sdk';
 import { BACHELORETTES, GAME_ID, UPGRADABLE_TOOLS, WEATHER } from './source.js';
 import { HM64_ITEMS, KEY_ITEM_IDS, ownedNamesOf, TOOL_IDS } from './inventory.js';
 import { HM64_HELD_ITEMS, HM64_TOOLS } from './items.js';
@@ -8,7 +8,7 @@ import { HM64_MAPS } from './maps.js';
 import { HM64_MISSIONS } from './milestones.js';
 
 /*
- * What Harvest Moon 64 means to GameSlate: the calendar and clock, weather, gold and stamina, and
+ * What Harvest Moon 64 means to Mabel: the calendar and clock, weather, gold and stamina, and
  * how each bachelorette feels about you, the tools, key items and goods Pete owns, and his milestones. Every condition names an id this file declares.
  */
 

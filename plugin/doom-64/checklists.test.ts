@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { AssetOutputSchema, CollectibleEntrySchema, collectibleRowStatus, evaluate, findCounterChecklist, progressCountProblems, type CollectibleEntry, type GameState } from '@gameslate/sdk';
+import { AssetOutputSchema, CollectibleEntrySchema, collectibleRowStatus, evaluate, findCounterChecklist, progressCountProblems, type CollectibleEntry, type GameState } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { z } from 'zod';
 import { buildLists, d64Extractor } from './assets.js';

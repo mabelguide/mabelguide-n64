@@ -1,4 +1,4 @@
-import { evaluate, padProblems, padSets, padUses, type GamePack, type GameState } from '@gameslate/sdk';
+import { evaluate, padProblems, padSets, padUses, type GamePack, type GameState } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import plugin from './live.js';
 

@@ -1,4 +1,4 @@
-import { encodeHeights } from '@gameslate/sdk';
+import { encodeHeights } from '@mabelguide/sdk';
 import { describe, expect, it } from 'vitest';
 import { validOutput } from './valid-output.js';
 

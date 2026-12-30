@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { AssetOutputSchema, FloorplanDrawingSchema, floorplanToSvg, LocationMetaSchema, type GameState } from '@gameslate/sdk';
+import { AssetOutputSchema, FloorplanDrawingSchema, floorplanToSvg, LocationMetaSchema, type GameState } from '@mabelguide/sdk';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { readRom } from '../rom.js';
 import { classifyActors, type RawActor } from './actors.js';
@@ -432,7 +432,7 @@ describe('Fox on the map, read live', () => {
 
 /*
  * Against the player's own ROMs and a replay's snapshots, when given: SF64_ROM=<US 1.0 .z64>,
- * SF64_SNAPSHOTS=<a `gameslate drive tas` or `drive attract` snapshot folder of it>, and for US 1.1
+ * SF64_SNAPSHOTS=<a `mabel drive tas` or `drive attract` snapshot folder of it>, and for US 1.1
  * SF64_REV1_ROM and SF64_REV1_SNAPSHOTS. Nothing from any of them is committed. Every level's map
  * builds from the ROM, and Fox, read from each snapshot taken mid-level by the build's own reader,
  * lands on his level's map within reach of the objects it draws.
@@ -517,7 +517,7 @@ for (const { build, buildId, romPath, snapshots, source } of ROMS) {
 }
 
 /*
- * SF64_ATTRACT_SNAPSHOTS / SF64_REV1_ATTRACT_SNAPSHOTS=<a `gameslate drive attract` folder of that ROM,
+ * SF64_ATTRACT_SNAPSHOTS / SF64_REV1_ATTRACT_SNAPSHOTS=<a `mabel drive attract` folder of that ROM,
  * no input>: the attract loop (boot logo, opening, title, ranking) has no gameplay demo, so every
  * snapshot reads as the title with no position, and gGameState, at the build's own address, holds
  * the decomp's boot states (GSTATE_BOOT 100 to GSTATE_SHOW_LOGO 105 behind "Nintendo presents"),

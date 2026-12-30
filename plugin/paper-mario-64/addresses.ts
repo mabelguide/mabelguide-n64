@@ -1,11 +1,11 @@
 /*
  * Addresses from the papermario decompilation (commit 222af07), by
- * gameslate-plugin addresses pm64-addresses.json:
+ * mabel-plugin addresses pm64-addresses.json:
  * - symbols from ver/us/symbol_addrs.txt;
  * - offsets, sizes and constants from a probe of common.h, game_modes.h, npc.h, entity.h,
  *   with FoliageModelList, FoliageDropList, FoliageVectorList, SearchBushConfig, ShakeTreeConfig lifted from src/common/FoliageTransform.inc.c,
  *   compiled by clang-18 --target=mips-unknown-linux-gnu -mabi=32 -fno-pic -D_LANGUAGE_C -DF3DEX_GBI_2 -D_MIPS_SZLONG=32 -DVERSION_US -DM2CTX -ffreestanding -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Wno-everything.
- * Generated: rerun `gameslate-plugin addresses` rather than editing.
+ * Generated: rerun `mabel-plugin addresses` rather than editing.
  */
 
 export const SYMBOLS = {
